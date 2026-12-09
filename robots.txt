@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiravsl2018.github.io/cinco-webs/sitemap.xml

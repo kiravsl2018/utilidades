@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Qué planta de interior es para ti? Test de 5 preguntas | Planta Perfecta</title>
+<meta name="description" content="Test gratuito: responde 5 preguntas sobre tu luz, tu tiempo y tus mascotas y descubre la planta de interior que no se te va a morir, con su guía de cuidados.">
+<link rel="canonical" href="https://kiravsl2018.github.io/cinco-webs/planta-perfecta/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Descubre la planta que no se te va a morir">
+<meta property="og:description" content="5 preguntas. Una planta hecha para tu casa y tu ritmo de vida.">
+<meta property="og:url" content="https://kiravsl2018.github.io/cinco-webs/planta-perfecta/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1f3d2b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Planta Perfecta","url":"https://kiravsl2018.github.io/cinco-webs/planta-perfecta/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Cuál es la planta de interior más difícil de matar?","acceptedAnswer":{"@type":"Answer","text":"La zamioculca y la sansevieria aguantan poca luz y semanas sin riego. Son las más recomendadas para principiantes, aunque no son seguras si tienes gatos o perros que muerden plantas."}},
+{"@type":"Question","name":"¿Qué plantas de interior son seguras para gatos y perros?","acceptedAnswer":{"@type":"Answer","text":"La cinta, la calathea, la peperomia, la pilea, la kentia, el helecho de Boston y la hoya se consideran no tóxicas para gatos y perros según la ASPCA."}},
+{"@type":"Question","name":"¿Por qué se me mueren las plantas?","acceptedAnswer":{"@type":"Answer","text":"La causa más común es el exceso de riego, que pudre las raíces. La segunda es poner la planta en una luz que no es la suya. Elegir una planta adecuada para la luz de tu casa evita la mayoría de problemas."}}
+]}]}
+</script>
+<style>
+:root{--forest:#1f3d2b;--leaf:#3f7d4f;--mint:#e7f0e3;--cream:#fbf8f1;--clay:#c96f4a;--ink:#1b241e;--mute:#5d6b61}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif}
+a{color:var(--leaf)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{background:var(--forest);color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:22px;color:#fff;text-decoration:none}
+header a.s{color:#cfe5d2;text-decoration:none;font-size:15px}
+.hero{background:var(--forest);color:#fff;padding:36px 0 120px;text-align:center}
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.05;max-width:16ch;margin:0 auto}
+.hero h1 i{color:#a8d5a2}
+.hero p{color:#cfe5d2;font-size:18px;max-width:50ch;margin:14px auto 0}
+.quiz{background:#fff;border-radius:24px;box-shadow:0 20px 50px rgba(31,61,43,.18);padding:32px;margin:-90px auto 40px;max-width:720px;position:relative}
+.prog{height:6px;background:var(--mint);border-radius:9px;overflow:hidden;margin-bottom:22px}
+.prog i{display:block;height:100%;background:var(--leaf);width:0;transition:width .35s}
+.step{font-size:13px;color:var(--mute);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.q{font-size:clamp(24px,4vw,32px);margin:6px 0 20px;line-height:1.15}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;font:inherit;font-size:16px;background:var(--cream);border:2px solid transparent;border-radius:14px;padding:14px 16px;cursor:pointer;color:var(--ink);transition:border-color .15s,transform .15s}
+.opt:hover{border-color:var(--leaf);transform:translateX(3px)}
+.opt span{font-size:26px}
+.opt small{display:block;color:var(--mute);font-size:14px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+.back{background:none;border:0;color:var(--mute);font:inherit;cursor:pointer;margin-top:16px;text-decoration:underline}
+.res{display:none}
+.res.on{display:block}
+.match{display:inline-block;background:var(--mint);color:var(--forest);font-weight:600;border-radius:999px;padding:4px 12px;font-size:14px}
+.pname{font-size:clamp(32px,5vw,46px);margin:10px 0 2px}
+.latin{font-style:italic;color:var(--mute)}
+.pemoji{font-size:72px;float:right;line-height:1}
+.why{margin:16px 0;font-size:17px}
+.care{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0;clear:both}
+.care div{background:var(--cream);border-radius:12px;padding:12px;text-align:center}
+.care b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.pet{padding:10px 14px;border-radius:12px;font-weight:600}
+.pet.safe{background:#e3f4e1;color:#245a2f}
+.pet.warn{background:#fbe6dc;color:#8a3a19}
+.alts{margin-top:18px;color:var(--mute)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{font:inherit;font-weight:600;background:var(--leaf);color:#fff;border:0;border-radius:12px;padding:12px 18px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--forest);border:2px solid var(--forest)}
+.ad{min-height:100px;border:1px dashed #cdd6c9;border-radius:14px;display:grid;place-items:center;color:#9aa598;font-size:12px;margin:0 auto 40px;max-width:720px}
+section.block{padding:48px 0}
+section.block h2{font-size:clamp(26px,4vw,38px);margin-bottom:16px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.card{background:#fff;border-radius:16px;padding:16px;border:1px solid #e6e2d6}
+.card h3{font-size:19px}
+.card p{font-size:14px;color:var(--mute)}
+.tag{font-size:12px;font-weight:600;border-radius:999px;padding:2px 8px;display:inline-block;margin-top:6px}
+details{border-top:1px solid #e1dccd;padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px}
+details p{color:var(--mute);margin-top:6px}
+footer{background:var(--forest);color:#cfe5d2;padding:26px 0;font-size:14px}
+footer a{color:#fff}
+@media (max-width:640px){.care{grid-template-columns:repeat(2,1fr)}.quiz{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="./">Planta Perfecta</a><a class="s" href="#catalogo">Ver todas las plantas</a></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<h1>La planta que <i>no se te va a morir</i> existe</h1>
+<p>Cinco preguntas sobre tu casa y tu forma de vida. Al final, tu planta ideal con todo lo que necesita.</p>
+</div></section>
+
+<div class="wrap">
+<section class="quiz" aria-live="polite">
+<div class="prog" aria-hidden="true"><i id="bar"></i></div>
+<div id="qbox"></div>
+<div class="res" id="res"></div>
+</section>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+</div>
+
+<section class="block" id="catalogo"><div class="wrap">
+<h2>Las 14 plantas del test</h2>
+<p style="color:var(--mute);margin-bottom:18px">Toxicidad para mascotas según la base de datos de la ASPCA. Si tu animal mordisquea plantas, elige siempre una marcada como segura.</p>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<section class="block"><div class="wrap">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cuál es la planta de interior más difícil de matar?</summary><p>La zamioculca y la sansevieria aguantan poca luz y semanas sin riego. Son las favoritas para principiantes, aunque no son seguras si tienes gatos o perros que muerden plantas.</p></details>
+<details><summary>¿Qué plantas de interior son seguras para gatos y perros?</summary><p>La cinta, la calathea, la peperomia, la pilea, la kentia, el helecho de Boston y la hoya se consideran no tóxicas para gatos y perros según la ASPCA.</p></details>
+<details><summary>¿Por qué se me mueren las plantas?</summary><p>La causa más común es regar de más, lo que pudre las raíces. La segunda es tener la planta con una luz que no es la suya. Antes de regar, mete un dedo en la tierra: si los primeros 2–3 cm están húmedos, espera.</p></details>
+<details><summary>¿Qué significa «luz indirecta brillante»?</summary><p>Mucha claridad pero sin sol directo sobre las hojas. Por ejemplo, a uno o dos metros de una ventana orientada al sur o al oeste, o detrás de una cortina fina.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Planta Perfecta · Algunos enlaces pueden ser de afiliado. · <a href="../">Más herramientas</a></div></footer>
+
+<script>
+const P={
+zz:{n:'Zamioculca',l:'Zamioculcas zamiifolia',e:'🌿',luz:'Poca a media',riego:'Cada 2–3 semanas',dif:'Muy fácil',tam:'Mediana',pet:false,why:'Aguanta rincones con poca luz y que te olvides de regarla durante semanas. Es casi indestructible.',t:{light:[0,1],time:[0,1],space:[1,2],exp:[0,1]}},
+sa:{n:'Sansevieria',l:'Dracaena trifasciata',e:'🪴',luz:'Cualquiera',riego:'Cada 3 semanas',dif:'Muy fácil',tam:'Mediana',pet:false,why:'Crece en vertical y ocupa poco suelo. Soporta casi cualquier luz y prefiere que la riegues poco.',t:{light:[0,1,2],time:[0],space:[0,1],exp:[0]}},
+po:{n:'Poto',l:'Epipremnum aureum',e:'🍃',luz:'Media',riego:'Semanal',dif:'Muy fácil',tam:'Colgante',pet:false,why:'Crece rápido y queda espectacular colgando de una estantería. Te avisa cuando tiene sed porque sus hojas se ponen lacias.',t:{light:[0,1],time:[1],space:[0,3],exp:[0]}},
+ci:{n:'Cinta',l:'Chlorophytum comosum',e:'🌱',luz:'Media a brillante',riego:'Semanal',dif:'Muy fácil',tam:'Colgante',pet:true,why:'Segura para mascotas, muy resistente y además da hijuelos que puedes plantar y regalar.',t:{light:[1,2],time:[0,1],space:[0,3],exp:[0]}},
+ca:{n:'Calathea',l:'Goeppertia spp.',e:'🌀',luz:'Media, sin sol directo',riego:'Cada 4–5 días',dif:'Exigente',tam:'Mediana',pet:true,why:'Hojas con dibujos espectaculares que se mueven de día a noche. Necesita humedad y agua sin cal: es para quien disfruta cuidando.',t:{light:[1],time:[2],space:[1],exp:[2]}},
+pe:{n:'Peperomia',l:'Peperomia obtusifolia',e:'🍀',luz:'Media',riego:'Cada 10 días',dif:'Fácil',tam:'Pequeña',pet:true,why:'Pequeña, compacta y segura para mascotas. Perfecta para una mesa o un escritorio.',t:{light:[1],time:[0,1],space:[0],exp:[0,1]}},
+pi:{n:'Pilea',l:'Pilea peperomioides',e:'🪙',luz:'Brillante indirecta',riego:'Semanal',dif:'Fácil',tam:'Pequeña',pet:true,why:'Sus hojas redondas como monedas la hacen muy fotogénica. Segura para mascotas y fácil de multiplicar.',t:{light:[2],time:[1],space:[0],exp:[0,1]}},
+mo:{n:'Monstera',l:'Monstera deliciosa',e:'🌴',luz:'Brillante indirecta',riego:'Semanal',dif:'Fácil',tam:'Grande',pet:false,why:'La reina de las plantas de interior. Llena un salón entero con sus hojas abiertas y crece rápido con buena luz.',t:{light:[2],time:[1],space:[2],exp:[0,1]}},
+fi:{n:'Ficus lyrata',l:'Ficus lyrata',e:'🌳',luz:'Brillante, algo de sol',riego:'Semanal',dif:'Exigente',tam:'Grande',pet:false,why:'Aspecto de árbol de revista. Odia los cambios de sitio y las corrientes: para quien quiere un reto con recompensa.',t:{light:[2,3],time:[2],space:[2],exp:[2]}},
+ke:{n:'Kentia',l:'Howea forsteriana',e:'🌴',luz:'Poca a media',riego:'Cada 10 días',dif:'Fácil',tam:'Grande',pet:true,why:'Una palmera elegante que tolera poca luz y es segura para mascotas. Ideal para llenar un rincón grande.',t:{light:[0,1],time:[0,1],space:[2],exp:[0,1]}},
+he:{n:'Helecho de Boston',l:'Nephrolepis exaltata',e:'🌾',luz:'Media',riego:'Cada 3–4 días',dif:'Media',tam:'Colgante',pet:true,why:'Frondoso y muy verde. Le encantan los baños con luz natural por la humedad. Seguro para mascotas.',t:{light:[1],time:[2],space:[3,1],exp:[1]}},
+ho:{n:'Hoya',l:'Hoya carnosa',e:'🌸',luz:'Brillante indirecta',riego:'Cada 2 semanas',dif:'Fácil',tam:'Colgante',pet:true,why:'Hojas carnosas que guardan agua y flores perfumadas en forma de estrella. Segura para mascotas.',t:{light:[2],time:[0,1],space:[3],exp:[0,1]}},
+al:{n:'Aloe vera',l:'Aloe barbadensis',e:'🌵',luz:'Sol directo',riego:'Cada 2–3 semanas',dif:'Muy fácil',tam:'Pequeña',pet:false,why:'Si tienes una ventana con sol, es tu planta. Apenas pide agua y es útil para pequeñas quemaduras de la piel.',t:{light:[3],time:[0],space:[0],exp:[0]}},
+es:{n:'Espatifilo',l:'Spathiphyllum wallisii',e:'🤍',luz:'Poca a media',riego:'Semanal',dif:'Fácil',tam:'Mediana',pet:false,why:'Da flores blancas incluso con poca luz y te avisa cuando tiene sed doblando las hojas. Se recupera enseguida al regarla.',t:{light:[0,1],time:[1],space:[1],exp:[0]}}
+};
+const Q=[
+{k:'light',q:'¿Cuánta luz entra donde la pondrías?',o:[['🌑','Poca','Pasillo, rincón o ventana al norte'],['⛅','Media','Habitación clara, lejos de la ventana'],['☀️','Mucha, sin sol directo','Cerca de una ventana luminosa'],['🔥','Sol directo varias horas','Junto a una ventana al sur o terraza']]},
+{k:'time',q:'¿Cuánto te vas a acordar de ella?',o:[['😴','Poco, viajo o me olvido','Quiero algo que aguante solo'],['🙂','Un vistazo a la semana','Riego cuando me acuerdo'],['🧑‍🌾','Me encanta cuidar','Pulverizar, girar, mimar']]},
+{k:'pets',q:'¿Hay gatos o perros en casa?',o:[['🐱','Sí','Necesito una planta segura'],['🚫','No','Puede ser cualquiera']]},
+{k:'space',q:'¿Qué hueco tienes?',o:[['📚','Una mesa o estantería','Algo pequeño'],['🪑','Un rincón del suelo','Tamaño mediano'],['🛋️','Un buen espacio libre','Quiero una planta protagonista'],['⛓️','Algo para colgar','Una maceta colgante o en alto']]},
+{k:'exp',q:'¿Qué tal se te dan las plantas?',o:[['🥀','Se me mueren todas','Empiezo de cero'],['🌱','Alguna sobrevive','Me defiendo'],['🏆','Tengo buena mano','Quiero un reto']]}
+];
+let i=0,ans={};
+const $=id=>document.getElementById(id);
+function show(){
+  $('bar').style.width=(i/Q.length*100)+'%';
+  const q=Q[i];
+  $('qbox').innerHTML=`<div class="step">Pregunta ${i+1} de ${Q.length}</div><h2 class="q">${q.q}</h2><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-j="${j}"><span aria-hidden="true">${o[0]}</span><div><b>${o[1]}</b><small>${o[2]}</small></div></button>`).join('')}</div>${i?'<button class="back" id="back">← Volver atrás</button>':''}`;
+  $('qbox').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{ans[q.k]=+b.dataset.j;i++;i<Q.length?show():result()});
+  if(i)$('back').onclick=()=>{i--;show()};
+  $('qbox').querySelector('.opt').focus({preventScroll:true});
+}
+function score(p){
+  let s=0;const t=p.t;
+  s+=t.light.includes(ans.light)?4:(Math.min(...t.light.map(x=>Math.abs(x-ans.light)))===1?1:-3);
+  s+=t.time.includes(ans.time)?3:(t.time.some(x=>x<ans.time)?1:-2);
+  s+=t.space.includes(ans.space)?2:0;
+  s+=t.exp.includes(ans.exp)?2:(t.exp.some(x=>x<ans.exp)?1:-2);
+  if(ans.pets===0&&!p.pet)s-=100;
+  return s;
+}
+function result(){
+  $('bar').style.width='100%';
+  const ranked=Object.entries(P).map(([k,p])=>[k,p,score(p)]).sort((a,b)=>b[2]-a[2]);
+  const [k,p,s]=ranked[0];const pct=Math.max(62,Math.min(98,Math.round(60+s*3.5)));
+  history.replaceState(null,'','#'+k);
+  $('qbox').innerHTML='';
+  $('res').className='res on';
+  $('res').innerHTML=`<span class="pemoji" aria-hidden="true">${p.e}</span><span class="match">${pct} % compatible contigo</span>
+  <h2 class="pname">${p.n}</h2><div class="latin">${p.l}</div>
+  <p class="why">${p.why}</p>
+  <div class="care"><div><b>Luz</b>${p.luz}</div><div><b>Riego</b>${p.riego}</div><div><b>Dificultad</b>${p.dif}</div><div><b>Tamaño</b>${p.tam}</div></div>
+  <div class="pet ${p.pet?'safe':'warn'}">${p.pet?'✓ No tóxica para gatos y perros':'⚠ Tóxica si la mordisquean gatos o perros'}</div>
+  <p class="alts">También te irían bien: <b>${ranked[1][1].n}</b> y <b>${ranked[2][1].n}</b>.</p>
+  <div class="cta"><a class="btn" href="#" rel="sponsored nofollow" data-affiliate="${k}">Ver ${p.n} en tiendas online</a><button class="btn ghost" id="sh">Compartir</button><button class="btn ghost" id="again">Repetir test</button></div>`;
+  $('again').onclick=()=>{i=0;ans={};$('res').className='res';history.replaceState(null,'',location.pathname);show()};
+  $('sh').onclick=async()=>{const t=`Mi planta perfecta es la ${p.n} ${p.e} (${pct} % compatible). Descubre la tuya:`;const url=location.href.split('#')[0];if(navigator.share){try{await navigator.share({title:'Planta Perfecta',text:t,url})}catch(e){}}else{navigator.clipboard.writeText(t+' '+url);$('sh').textContent='¡Copiado!'}};
+}
+$('gal').innerHTML=Object.values(P).map(p=>`<article class="card"><div style="font-size:34px" aria-hidden="true">${p.e}</div><h3>${p.n}</h3><p><i>${p.l}</i><br>Luz: ${p.luz} · Riego: ${p.riego}</p><span class="tag" style="background:${p.pet?'#e3f4e1':'#fbe6dc'}">${p.pet?'Segura para mascotas':'Tóxica para mascotas'}</span></article>`).join('');
+show();
+</script>
+</body>
+</html>

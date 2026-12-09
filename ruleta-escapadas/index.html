@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruleta de Escapadas: ¿a dónde me voy este fin de semana? | Destino aleatorio en España</title>
+<meta name="description" content="¿No sabes a dónde ir este finde? Elige desde dónde sales, cuánto quieres conducir y qué te apetece. La ruleta te da una escapada por España con plan incluido.">
+<link rel="canonical" href="https://kiravsl2018.github.io/cinco-webs/ruleta-escapadas/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿A dónde me voy este finde? Que decida la ruleta">
+<meta property="og:description" content="35 escapadas por España según tu ciudad, tu tiempo y tus ganas.">
+<meta property="og:url" content="https://kiravsl2018.github.io/cinco-webs/ruleta-escapadas/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#ff6b35">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Ruleta de Escapadas","url":"https://kiravsl2018.github.io/cinco-webs/ruleta-escapadas/","applicationCategory":"TravelApplication","operatingSystem":"Web","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿A dónde ir de escapada un fin de semana desde Madrid?","acceptedAnswer":{"@type":"Answer","text":"A menos de dos horas tienes Segovia, Toledo, Cuenca o Sigüenza. Con tres horas llegas a Salamanca, la Sierra de Gredos o Albarracín."}},
+{"@type":"Question","name":"¿Cómo calcula la ruleta el tiempo de viaje?","acceptedAnswer":{"@type":"Answer","text":"Usa la distancia en línea recta entre ciudades, la ajusta por el trazado real de las carreteras y supone una velocidad media de 85 km/h. Es una estimación: comprueba la ruta antes de salir."}}
+]}]}
+</script>
+<style>
+:root{--sun:#ff6b35;--sky:#004e64;--sand:#fff4e6;--ink:#1d1a17;--mute:#6e655c;--card:#fff}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--sand);color:var(--ink);line-height:1.5}
+a{color:var(--sky)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:66px}
+.logo{font-weight:800;font-size:21px;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--sun)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center;padding:28px 0 48px}
+h1{font-size:clamp(36px,6vw,66px);line-height:.98;font-weight:800;letter-spacing:-.03em}
+h1 span{color:var(--sun)}
+.lead{font-size:18px;color:var(--mute);margin-top:14px;max-width:46ch}
+.panel{background:var(--card);border-radius:26px;padding:24px;box-shadow:0 18px 40px rgba(0,78,100,.12)}
+fieldset{border:0;padding:0;margin:0 0 16px}
+legend{font-weight:600;margin-bottom:8px;font-size:15px}
+select{width:100%;font:inherit;font-size:17px;padding:12px;border:2px solid #e6dccd;border-radius:12px;background:#fff}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{border:2px solid #e6dccd;border-radius:999px;padding:7px 14px;cursor:pointer;font-weight:600;font-size:15px;user-select:none}
+.seg input:checked+label{background:var(--sky);border-color:var(--sky);color:#fff}
+.seg input:focus-visible+label,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.spin{width:100%;font:inherit;font-weight:800;font-size:20px;background:var(--sun);color:#fff;border:0;border-radius:16px;padding:16px;cursor:pointer;box-shadow:0 6px 0 #c94a1a;transition:transform .1s,box-shadow .1s}
+.spin:active{transform:translateY(4px);box-shadow:0 2px 0 #c94a1a}
+.spin:disabled{opacity:.7;cursor:wait}
+.out{margin:0 0 56px;display:none}
+.out.on{display:block}
+.ticket{display:grid;grid-template-columns:1.3fr 1fr;background:var(--card);border-radius:26px;overflow:hidden;box-shadow:0 18px 40px rgba(0,78,100,.12)}
+.ticket .l{padding:28px}
+.ticket .r{background:var(--sky);color:#fff;padding:28px;display:flex;flex-direction:column;gap:12px;border-left:3px dashed var(--sand)}
+.kicker{font-weight:600;color:var(--sun);text-transform:uppercase;letter-spacing:.08em;font-size:13px}
+.dest{font-size:clamp(38px,6vw,62px);font-weight:800;line-height:1;letter-spacing:-.02em;margin:6px 0}
+.dest.rolling{color:#bbb}
+.region{color:var(--mute);font-weight:600}
+.desc{margin:14px 0;font-size:17px}
+.plan{list-style:none;padding:0}
+.plan li{padding:8px 0;border-top:1px solid #f0e6d8}
+.plan b{color:var(--sky)}
+.r .m b{display:block;font-size:30px;line-height:1.1}
+.r .m small{color:#a9d6e5}
+.r .btn{background:#fff;color:var(--sky)}
+.btn{font:inherit;font-weight:800;border:0;border-radius:12px;padding:12px 16px;cursor:pointer;text-decoration:none;display:block;text-align:center}
+.btn.o{background:transparent;border:2px solid #fff;color:#fff}
+.none{background:#fff;border-radius:20px;padding:24px;text-align:center}
+.ad{min-height:100px;border:1px dashed #e0cfb8;border-radius:16px;display:grid;place-items:center;color:#b3a28c;font-size:12px;margin-bottom:48px}
+section.block{padding:44px 0;border-top:2px solid #f0e2cf}
+section.block h2{font-size:clamp(26px,4vw,38px);margin-bottom:14px;letter-spacing:-.02em}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.mini div{background:#fff;border-radius:16px;padding:14px}
+.mini b{display:block;font-size:18px}
+.mini small{color:var(--mute)}
+details{border-top:1px solid #f0e2cf;padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px}
+details p{color:var(--mute);margin-top:6px}
+footer{background:var(--ink);color:#bdb3a6;padding:26px 0;font-size:14px}
+footer a{color:#fff}
+@media (max-width:820px){.hero,.ticket{grid-template-columns:1fr}.ticket .r{border-left:0;border-top:3px dashed var(--sand)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="./">Ruleta de <span>Escapadas</span></a><a href="#lista">Ver los 35 destinos</a></div></header>
+<main>
+<div class="wrap">
+<section class="hero">
+<div><h1>¿A dónde me voy <span>este finde</span>? Que decida la ruleta.</h1>
+<p class="lead">Dinos desde dónde sales, cuánto quieres conducir y qué te apetece. Te damos un destino por España con un plan de 48 horas.</p></div>
+<form class="panel" id="f" aria-label="Preferencias de la escapada">
+<fieldset><legend><label for="from">Salgo desde</label></legend><select id="from"></select></fieldset>
+<fieldset><legend>Quiero conducir como mucho</legend><div class="seg" id="time"></div></fieldset>
+<fieldset><legend>Me apetece</legend><div class="seg" id="mood"></div></fieldset>
+<fieldset><legend>Presupuesto</legend><div class="seg" id="bud"></div></fieldset>
+<button class="spin" id="go" type="submit">🎲 Girar la ruleta</button>
+</form>
+</section>
+
+<section class="out" id="out" aria-live="polite"></section>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+</div>
+
+<section class="block" id="lista"><div class="wrap">
+<h2>Los 35 destinos de la ruleta</h2>
+<div class="mini" id="mini"></div>
+</div></section>
+
+<section class="block"><div class="wrap">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿A dónde ir de escapada un fin de semana desde Madrid?</summary><p>A menos de dos horas tienes Segovia, Toledo, Cuenca o Sigüenza. Con tres horas llegas a Salamanca, la Sierra de Gredos o Albarracín.</p></details>
+<details><summary>¿Cómo calcula la ruleta el tiempo de viaje?</summary><p>Usa la distancia en línea recta entre ciudades, la ajusta por el trazado real de las carreteras y supone una velocidad media de 85 km/h. Es una estimación: comprueba la ruta en el mapa antes de salir.</p></details>
+<details><summary>¿Qué significan los niveles de presupuesto?</summary><p>Es una orientación del precio medio del alojamiento: «ajustado» suele rondar los 60–80 € por noche para dos personas, «medio» 80–120 € y «darse un capricho» más de 120 €. Varía mucho según la temporada.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Ruleta de Escapadas · Tiempos y precios orientativos. Algunos enlaces pueden ser de afiliado. · <a href="../">Más herramientas</a></div></footer>
+
+<script>
+const O={'Madrid':[40.42,-3.70],'Barcelona':[41.39,2.17],'Valencia':[39.47,-0.38],'Sevilla':[37.39,-5.98],'Bilbao':[43.26,-2.93],'Zaragoza':[41.65,-0.89],'Málaga':[36.72,-4.42],'A Coruña':[43.36,-8.41],'Murcia':[37.98,-1.13],'Valladolid':[41.65,-4.72],'Alicante':[38.35,-0.48],'Granada':[37.18,-3.60]};
+// [nombre, región, lat, lon, tipos, precio 1-3, descripción, plan sáb, plan dom]
+const D=[
+['Cuenca','Castilla-La Mancha',40.07,-2.13,'ciudad rural',1,'Casas colgadas sobre la hoz del Huécar y un casco antiguo que parece no tener fin.','Paseo por el puente de San Pablo al atardecer y cena de morteruelo.','Excursión a la Ciudad Encantada, a 30 minutos.'],
+['Albarracín','Teruel',40.41,-1.44,'rural ciudad',1,'Un pueblo rosado colgado de la roca, de los más bonitos de España.','Murallas al atardecer y callejeo sin mapa.','Pinturas rupestres del Rodeno y pinares.'],
+['Segovia','Castilla y León',40.95,-4.12,'ciudad gastro',2,'El acueducto, el Alcázar y el cochinillo asado.','Acueducto, catedral y Alcázar a pie.','Escapada a La Granja de San Ildefonso y sus jardines.'],
+['Toledo','Castilla-La Mancha',39.86,-4.02,'ciudad',2,'La ciudad de las tres culturas, con vistas de postal desde el mirador del Valle.','Catedral, judería y mazapán.','Ruta en coche por la carretera del Valle al amanecer.'],
+['Sigüenza','Guadalajara',41.07,-2.64,'rural',1,'Villa medieval con castillo-parador y una catedral que sorprende.','Plaza Mayor y castillo.','Ruta al cañón del río Dulce.'],
+['Cangas de Onís','Asturias',43.35,-5.13,'montaña rural',2,'Puerta de los Picos de Europa: lagos, montaña y sidra.','Lagos de Covadonga por la mañana.','Ruta del Cares (tramo corto) y sidrería.'],
+['Cudillero','Asturias',43.56,-6.15,'playa rural',2,'Pueblo marinero de casas de colores en anfiteatro sobre el puerto.','Miradores del pueblo y pescado del día.','Playa del Silencio, una de las más salvajes del norte.'],
+['Llanes','Asturias',43.42,-4.75,'playa montaña',2,'Playas escondidas con la sierra del Cuera detrás.','Paseo de San Pedro y Cubos de la Memoria.','Playa de Gulpiyuri, una playa en mitad de un prado.'],
+['San Sebastián','Gipuzkoa',43.32,-1.98,'gastro playa ciudad',3,'Pintxos, la bahía de La Concha y una ciudad hecha para pasear.','Ruta de pintxos por la Parte Vieja.','Subida al monte Igueldo y paseo por La Concha.'],
+['Laguardia','Rioja Alavesa',42.55,-2.58,'gastro rural',2,'Villa amurallada rodeada de viñedos y bodegas excavadas bajo sus calles.','Visita a una bodega con cata.','Ruta entre viñedos hasta Elciego.'],
+['Aínsa','Huesca',42.42,0.14,'montaña rural',2,'Pueblo medieval con el Pirineo de fondo.','Plaza Mayor y castillo.','Excursión a Ordesa o al cañón de Añisclo.'],
+['Vielha','Val d\'Aran',42.70,0.80,'montaña',3,'Valle pirenaico con cocina propia y montaña todo el año.','Ruta por los pueblos de piedra del valle.','Olla aranesa y paseo por el Plan de Beret.'],
+['Cadaqués','Girona',42.29,3.28,'playa',3,'Pueblo blanco frente al Mediterráneo que enamoró a Dalí.','Callejeo y casa museo de Portlligat.','Faro del Cap de Creus.'],
+['Besalú','Girona',42.20,2.70,'rural',2,'Puente medieval, judería y la Garrotxa volcánica cerca.','Puente y barrio judío.','Volcanes de Olot y hayedo de la Fageda d\'en Jordà.'],
+['Peñíscola','Castellón',40.36,0.40,'playa ciudad',2,'Un castillo templario sobre una península rodeada de mar.','Castillo del Papa Luna.','Playa y ruta por la Serra d\'Irta.'],
+['Morella','Castellón',40.62,-0.10,'rural',1,'Ciudad amurallada en lo alto de un cerro, con trufa y cecina.','Murallas y castillo.','Croquetas morellanas y ruta por Els Ports.'],
+['Altea','Alicante',38.60,-0.05,'playa',2,'Casco antiguo blanco con cúpula azul mirando al mar.','Casco antiguo y atardecer en el mirador.','Faro de l\'Albir y cala.'],
+['Cabo de Gata','Almería',36.76,-2.11,'playa',2,'Playas vírgenes de paisaje volcánico, como de otro planeta.','Playa de Mónsul.','Cala de San Pedro o Los Genoveses.'],
+['Granada','Andalucía',37.18,-3.60,'ciudad gastro',2,'La Alhambra, el Albaicín y tapas gratis con cada caña.','Alhambra (reserva con antelación).','Mirador de San Nicolás y ruta de tapas.'],
+['Las Alpujarras','Granada',36.96,-3.36,'montaña rural',1,'Pueblos blancos colgados de Sierra Nevada.','Pampaneira, Bubión y Capileira.','Ruta por el barranco del Poqueira.'],
+['Ronda','Málaga',36.74,-5.17,'ciudad rural',2,'Una ciudad partida por un tajo de 100 metros.','Puente Nuevo y baños árabes.','Ruta por los pueblos blancos de la serranía.'],
+['Cádiz','Andalucía',36.53,-6.29,'playa gastro ciudad',2,'La ciudad más antigua de Occidente, con playa en pleno centro.','Barrio de la Viña y pescaíto frito.','Playa de la Caleta al atardecer.'],
+['Vejer de la Frontera','Cádiz',36.25,-5.97,'playa rural',2,'Pueblo blanco en lo alto con playas salvajes a 10 minutos.','Callejeo y cena con vistas.','Playa del Palmar o Caños de Meca.'],
+['Úbeda y Baeza','Jaén',38.01,-3.37,'ciudad',1,'Renacimiento puro rodeado de olivos.','Plaza Vázquez de Molina en Úbeda.','Baeza y cata de aceite.'],
+['Mérida','Extremadura',38.92,-6.34,'ciudad',1,'El mayor conjunto romano de España.','Teatro y anfiteatro romanos.','Museo de Arte Romano y puente romano.'],
+['Trujillo','Cáceres',39.46,-5.88,'rural ciudad',1,'Plaza Mayor monumental y castillo con vistas infinitas.','Plaza Mayor y castillo.','Escapada a Cáceres, a 45 minutos.'],
+['Salamanca','Castilla y León',40.97,-5.66,'ciudad',1,'Piedra dorada, ambiente universitario y una Plaza Mayor única.','Busca la rana de la fachada de la universidad.','Catedrales y Huerto de Calixto y Melibea.'],
+['La Alberca','Salamanca',40.49,-6.11,'rural montaña',1,'Pueblo serrano de entramado de madera en la Sierra de Francia.','Plaza y callejeo.','Mirador de la Peña de Francia y Las Batuecas.'],
+['Santiago de Compostela','Galicia',42.88,-8.54,'ciudad gastro',2,'La meta del Camino, con mercados y tapeo excelentes.','Catedral y Plaza del Obradoiro.','Mercado de Abastos y Alameda.'],
+['Cambados','Rías Baixas',42.51,-8.81,'gastro playa',2,'Capital del albariño, con marisco y rías.','Bodega de albariño.','Isla de A Toxa y mariscada.'],
+['Ribeira Sacra','Lugo / Ourense',42.52,-7.51,'rural',1,'Cañones del Sil con viñedos imposibles y monasterios.','Catamarán por el cañón del Sil.','Monasterio de Santo Estevo y miradores.'],
+['Logroño','La Rioja',42.47,-2.45,'gastro',2,'La calle Laurel: la ruta de pinchos más famosa del norte.','Calle Laurel y San Juan.','Bodegas de Haro o Briones.'],
+['Sierra de Gredos','Ávila',40.21,-5.09,'montaña',1,'Gargantas de agua cristalina y cumbres de más de 2.500 metros.','Ruta a la Laguna Grande (exigente).','Arenas de San Pedro y Cuevas del Águila.'],
+['Delta del Ebro','Tarragona',40.72,0.71,'rural gastro',1,'Arrozales, flamencos y puestas de sol infinitas.','Bicicleta por los arrozales.','Arroz en Deltebre y playa del Trabucador.'],
+['Tarifa','Cádiz',36.01,-5.60,'playa',2,'El punto más al sur de Europa, con viento, kitesurf y África a la vista.','Playa de Valdevaqueros y duna.','Ruinas romanas de Baelo Claudia en Bolonia.']
+];
+const T=[[1.5,'1 h 30'],[3,'3 horas'],[5,'5 horas'],[99,'Me da igual']];
+const M=[['todo','Sorpréndeme'],['playa','Playa'],['montaña','Montaña'],['ciudad','Ciudad'],['rural','Pueblo con encanto'],['gastro','Comer bien']];
+const B=[[3,'Me da igual'],[1,'Ajustado'],[2,'Medio']];
+const $=id=>document.getElementById(id);
+$('from').innerHTML=Object.keys(O).map(c=>`<option>${c}</option>`).join('');
+const seg=(el,name,arr,def)=>$(el).innerHTML=arr.map(([v,t],i)=>`<input type="radio" name="${name}" id="${name}${i}" value="${v}" ${i===def?'checked':''}><label for="${name}${i}">${t}</label>`).join('');
+seg('time','t',T,1);seg('mood','m',M,0);seg('bud','b',B,0);
+try{const s=localStorage.getItem('re_from');if(s&&O[s])$('from').value=s}catch(e){}
+function km(a,b){const R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r;const x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(x))*1.3}
+const hfmt=h=>{const H=Math.floor(h),m=Math.round((h-H)*60/5)*5;return H?`${H} h ${m?m+' min':''}`:`${m} min`};
+let last='';
+$('f').onsubmit=e=>{
+  e.preventDefault();
+  const from=$('from').value,o=O[from];localStorage.setItem('re_from',from);
+  const t=+document.querySelector('[name=t]:checked').value,m=document.querySelector('[name=m]:checked').value,b=+document.querySelector('[name=b]:checked').value;
+  let pool=D.map(d=>({d,k:km(o,[d[2],d[3]])})).map(x=>({...x,h:x.k/85})).filter(x=>x.k>25&&x.h<=t&&(m==='todo'||x.d[4].includes(m))&&x.d[5]<=b);
+  if(pool.length>1)pool=pool.filter(x=>x.d[0]!==last);
+  const out=$('out');out.className='out on';
+  if(!pool.length){out.innerHTML=`<div class="none"><h2>Ningún destino encaja… todavía</h2><p>Prueba a ampliar el tiempo de viaje o elige «Sorpréndeme».</p></div>`;return}
+  const pick=pool[Math.floor(Math.random()*pool.length)];last=pick.d[0];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  $('go').disabled=true;
+  out.innerHTML=`<div class="ticket"><div class="l"><div class="kicker">Tu escapada</div><div class="dest rolling" id="dn">…</div></div><div class="r"></div></div>`;
+  out.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+  let n=0;const steps=reduce?0:14;
+  (function roll(){
+    if(n<steps){$('dn').textContent=D[Math.floor(Math.random()*D.length)][0];n++;setTimeout(roll,50+n*12);return}
+    const [name,reg,,,tipos,pr,desc,s1,s2]=pick.d;
+    const q=encodeURIComponent(name+', España');
+    out.innerHTML=`<article class="ticket"><div class="l"><div class="kicker">Tu escapada desde ${from}</div><h2 class="dest">${name}</h2><div class="region">${reg} · ${tipos.split(' ').join(' · ')}</div>
+    <p class="desc">${desc}</p><ul class="plan"><li><b>Sábado:</b> ${s1}</li><li><b>Domingo:</b> ${s2}</li></ul></div>
+    <div class="r"><div class="m"><small>En coche, aprox.</small><b>${hfmt(pick.h)}</b></div><div class="m"><small>Distancia aprox.</small><b>${Math.round(pick.k)} km</b></div><div class="m"><small>Alojamiento</small><b>${'€'.repeat(pr)}<span style="opacity:.35">${'€'.repeat(3-pr)}</span></b></div>
+    <a class="btn" href="https://www.booking.com/searchresults.es.html?ss=${q}" target="_blank" rel="sponsored nofollow noopener">Ver alojamientos</a>
+    <a class="btn o" href="https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}&destination=${q}" target="_blank" rel="noopener">Ver ruta en el mapa</a>
+    <button class="btn o" type="button" id="again">🎲 Otra vez</button></div></article>`;
+    $('again').onclick=()=>$('f').requestSubmit();
+    $('go').disabled=false;
+  })();
+};
+$('mini').innerHTML=D.map(d=>`<div><b>${d[0]}</b><small>${d[1]} · ${d[4].split(' ').join(', ')}</small></div>`).join('');
+</script>
+</body>
+</html>

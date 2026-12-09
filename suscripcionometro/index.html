@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suscripcionómetro: cuánto gastas al año en suscripciones (calculadora gratis)</title>
+<meta name="description" content="Marca tus suscripciones (series, música, gimnasio, nube…) y descubre cuánto pagas al año y en 10 años. Detecta las que no usas y ahorra cientos de euros.">
+<link rel="canonical" href="https://kiravsl2018.github.io/cinco-webs/suscripcionometro/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿Cuánto te cuestan tus suscripciones de verdad?">
+<meta property="og:description" content="Marca las que pagas. El total anual suele asustar.">
+<meta property="og:url" content="https://kiravsl2018.github.io/cinco-webs/suscripcionometro/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#14101f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23c6ff4a'/><text x='50' y='67' font-size='50' text-anchor='middle' font-family='Arial' font-weight='bold' fill='%2314101f'>€</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Suscripcionómetro","url":"https://kiravsl2018.github.io/cinco-webs/suscripcionometro/","applicationCategory":"FinanceApplication","operatingSystem":"Web","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Cuánto gasta de media una persona en suscripciones?","acceptedAnswer":{"@type":"Answer","text":"Depende mucho de cada hogar, pero es habitual sumar entre 30 y 80 euros al mes entre plataformas de vídeo, música, almacenamiento en la nube, gimnasio y aplicaciones. Al año son entre 360 y 960 euros."}},
+{"@type":"Question","name":"¿Cómo sé qué suscripciones tengo activas?","acceptedAnswer":{"@type":"Answer","text":"Revisa los cargos recurrentes de los últimos tres meses en tu banco, la sección de suscripciones de tu móvil (App Store o Google Play) y los correos con la palabra factura o renovación."}},
+{"@type":"Question","name":"¿Son exactos los precios?","acceptedAnswer":{"@type":"Answer","text":"Son orientativos y pueden cambiar. Cada precio se puede editar para que pongas exactamente lo que pagas tú."}}
+]}]}
+</script>
+<style>
+:root{--bg:#14101f;--panel:#1f1930;--panel2:#2a2240;--txt:#f3effc;--mute:#a89fc0;--lime:#c6ff4a;--pink:#ff5d8f;--line:#3a3054}
+*{box-sizing:border-box;margin:0}
+body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.5}
+a{color:var(--lime)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--lime)}
+.hero{padding:40px 0 28px;text-align:center}
+h1{font-size:clamp(32px,5.5vw,58px);line-height:1.05;font-weight:800;letter-spacing:-.02em;max-width:18ch;margin:0 auto}
+h1 em{font-style:normal;color:var(--lime)}
+.lead{color:var(--mute);font-size:18px;max-width:52ch;margin:14px auto 0}
+.app{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;align-items:start;margin-bottom:48px}
+.cats h2{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--mute);margin:22px 0 10px}
+.cats h2:first-child{margin-top:0}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.sub{display:flex;align-items:center;gap:10px;background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:10px 12px;cursor:pointer;transition:border-color .15s,background .15s}
+.sub:hover{border-color:#5a4c80}
+.sub.on{border-color:var(--lime);background:var(--panel2)}
+.sub input[type=checkbox]{width:20px;height:20px;accent-color:var(--lime);flex:none}
+.sub .n{flex:1;font-weight:600;font-size:15px}
+.sub .p{display:flex;align-items:center;gap:2px;color:var(--mute);font-size:14px}
+.sub .p input{width:62px;background:transparent;border:1px solid transparent;border-radius:6px;color:var(--txt);font:inherit;text-align:right;padding:2px 4px}
+.sub .p input:hover,.sub .p input:focus{border-color:var(--line);background:var(--bg)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.add{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.add input{flex:1;min-width:120px;background:var(--panel);border:2px solid var(--line);border-radius:12px;color:var(--txt);font:inherit;padding:10px 12px}
+.btn{font:inherit;font-weight:800;background:var(--lime);color:var(--bg);border:0;border-radius:12px;padding:11px 18px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--txt);border:2px solid var(--line)}
+.total{position:sticky;top:16px;background:linear-gradient(160deg,#2c2148,#1a1428);border:2px solid var(--line);border-radius:20px;padding:24px}
+.total .lbl{color:var(--mute);font-size:14px}
+.year{font-size:clamp(48px,7vw,72px);font-weight:800;color:var(--lime);line-height:1;margin:6px 0}
+.row{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}
+.row b{font-size:18px}
+.equiv{margin-top:14px;background:var(--bg);border-radius:14px;padding:14px}
+.equiv p{font-size:15px;margin:4px 0}
+.equiv p::before{content:"→ ";color:var(--pink);font-weight:800}
+.count{display:inline-block;background:var(--pink);color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+.tools{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+section.block{padding:52px 0;border-top:1px solid var(--line)}
+section.block h2{font-size:clamp(26px,4vw,36px);margin-bottom:14px}
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tip{background:var(--panel);border-radius:16px;padding:20px}
+.tip h3{font-size:18px;margin-bottom:6px}
+.tip p{color:var(--mute)}
+.ad{min-height:100px;border:1px dashed var(--line);border-radius:14px;display:grid;place-items:center;color:#6d6388;font-size:12px;margin:8px 0 40px}
+details{background:var(--panel);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer;font-size:17px}
+details p{color:var(--mute);margin-top:8px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--lime);color:var(--bg);font-weight:600;padding:10px 16px;border-radius:10px;opacity:0;transition:opacity .3s;pointer-events:none}
+.toast.on{opacity:1}
+@media (max-width:860px){.app{grid-template-columns:1fr}.total{position:static;order:-1}.tips{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="./">Suscripció<span>nómetro</span></a><a class="btn ghost" href="#consejos">Cómo ahorrar</a></div></header>
+<main>
+<div class="wrap">
+<section class="hero">
+<h1>Ese «solo son 9,99 al mes» te cuesta <em>más de lo que crees</em></h1>
+<p class="lead">Marca lo que pagas cada mes. Verás el total al año, en 10 años y qué podrías hacer con ese dinero.</p>
+</section>
+
+<div class="app">
+<div class="cats" id="cats" aria-label="Lista de suscripciones"></div>
+<aside class="total" aria-live="polite" aria-label="Total">
+<span class="lbl">Pagas al año</span>
+<div class="year" id="yr">0 €</div>
+<span class="count" id="cnt">0 suscripciones</span>
+<div class="row" style="margin-top:14px"><span>Al mes</span><b id="mo">0 €</b></div>
+<div class="row"><span>En 10 años</span><b id="ten">0 €</b></div>
+<div class="row"><span>Invertido al 4 % en 10 años</span><b id="inv">0 €</b></div>
+<div class="equiv" id="eq"><p>Marca tus suscripciones para ver equivalencias.</p></div>
+<div class="tools"><button class="btn" id="share" type="button">Compartir mi total</button><button class="btn ghost" id="reset" type="button">Empezar de cero</button></div>
+</aside>
+</div>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+</div>
+
+<section class="block" id="consejos"><div class="wrap">
+<h2>Tres formas de recortar sin renunciar a nada</h2>
+<div class="tips">
+<div class="tip"><h3>Rota, no acumules</h3><p>Ten una plataforma de series cada vez. Cuando termines lo que querías ver, cancela y pasa a otra. Ahorras sin perderte nada.</p></div>
+<div class="tip"><h3>Comparte en plan familiar</h3><p>Muchos servicios tienen planes familiares que, divididos entre varias personas, salen mucho más baratos por cabeza.</p></div>
+<div class="tip"><h3>Pasa a pago anual lo que sí usas</h3><p>Si un servicio lo usas a diario, el pago anual suele ahorrar entre uno y dos meses frente al mensual.</p></div>
+</div>
+<div class="tip" style="margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+<div><h3>¿Te ha sorprendido el total?</h3><p>Una app de finanzas detecta los cargos recurrentes de tu banco y te avisa antes de cada renovación.</p></div>
+<a class="btn" href="#" rel="sponsored nofollow" data-affiliate="app-finanzas">Ver apps recomendadas</a>
+</div>
+</div></section>
+
+<section class="block"><div class="wrap">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cuánto gasta de media una persona en suscripciones?</summary><p>Depende mucho de cada hogar, pero es habitual sumar entre 30 y 80 € al mes entre vídeo, música, nube, gimnasio y apps. Al año son entre 360 y 960 €.</p></details>
+<details><summary>¿Cómo sé qué suscripciones tengo activas?</summary><p>Revisa los cargos recurrentes de los últimos tres meses en tu banco, la sección de suscripciones de tu móvil (App Store o Google Play) y busca en tu correo «factura» o «renovación».</p></details>
+<details><summary>¿Son exactos los precios?</summary><p>Son orientativos y cambian con frecuencia. Toca cualquier precio para editarlo y poner exactamente lo que pagas tú.</p></details>
+<details><summary>¿Se guardan mis datos?</summary><p>Solo en tu navegador, para que no tengas que volver a marcarlo todo. No se envía nada a ningún servidor.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Suscripcionómetro · Precios orientativos. Las marcas citadas pertenecen a sus dueños.</span><span>Algunos enlaces pueden ser de afiliado · <a href="../">Más herramientas</a></span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const DATA={
+ 'Series y cine':[['Netflix',12.99],['Prime Video',4.99],['Disney+',9.99],['HBO Max',9.99],['Movistar Plus+',12],['Filmin',8.99],['Apple TV+',9.99]],
+ 'Música y audio':[['Spotify',11.99],['Apple Music',10.99],['YouTube Premium',13.99],['Audible',9.99]],
+ 'Nube y software':[['iCloud+',2.99],['Google One',1.99],['Microsoft 365',10],['ChatGPT / IA',22],['VPN',5.99]],
+ 'Juegos':[['Xbox Game Pass',14.99],['PlayStation Plus',8.99],['Nintendo Online',3.99]],
+ 'Vida diaria':[['Gimnasio',35],['Comida a domicilio (plan)',5.99],['Periódico digital',9.99],['Apps de citas',14.99],['Seguro del móvil',6.99]]
+};
+const $=id=>document.getElementById(id);
+const eur=(n,d=0)=>n.toLocaleString('es-ES',{style:'currency',currency:'EUR',maximumFractionDigits:d,minimumFractionDigits:d});
+let state={};try{state=JSON.parse(localStorage.getItem('ssm')||'{}')}catch(e){}
+let custom=[];try{custom=JSON.parse(localStorage.getItem('ssm_c')||'[]')}catch(e){}
+function item(name,price){
+  const id='s_'+name.replace(/\W+/g,'_');
+  const st=state[id]||{on:false,p:price};
+  const el=document.createElement('label');el.className='sub'+(st.on?' on':'');
+  el.innerHTML=`<input type="checkbox" ${st.on?'checked':''} aria-label="${name}"><span class="n"></span><span class="p"><input type="number" step="0.01" min="0" value="${st.p}" aria-label="Precio al mes de ${name}">€</span>`;
+  el.querySelector('.n').textContent=name;
+  const cb=el.querySelector('input[type=checkbox]'),pr=el.querySelector('.p input');
+  cb.onchange=()=>{el.classList.toggle('on',cb.checked);state[id]={on:cb.checked,p:+pr.value||0};upd()};
+  pr.onclick=e=>e.preventDefault();
+  pr.oninput=()=>{state[id]={on:cb.checked,p:+pr.value||0};upd()};
+  state[id]=st;return el;
+}
+function render(){
+  const c=$('cats');c.innerHTML='';
+  const all={...DATA};if(custom.length)all['Mis añadidas']=custom;
+  for(const [cat,items] of Object.entries(all)){
+    const h=document.createElement('h2');h.textContent=cat;c.appendChild(h);
+    const l=document.createElement('div');l.className='list';items.forEach(([n,p])=>l.appendChild(item(n,p)));c.appendChild(l);
+  }
+  const f=document.createElement('form');f.className='add';
+  f.innerHTML='<input id="nn" placeholder="Añade otra (ej. revista, app…)" aria-label="Nombre de la suscripción" required maxlength="40"><input id="np" type="number" step="0.01" min="0" placeholder="€/mes" aria-label="Precio al mes" required style="max-width:110px"><button class="btn" type="submit">Añadir</button>';
+  f.onsubmit=e=>{e.preventDefault();const n=$('nn').value.trim(),p=+$('np').value;if(!n)return;custom.push([n,p]);state['s_'+n.replace(/\W+/g,'_')]={on:true,p};localStorage.setItem('ssm_c',JSON.stringify(custom));render();upd()};
+  c.appendChild(f);
+}
+const EQ=[[25,'cenas para dos'],[180,'escapadas de fin de semana'],[450,'vuelos ida y vuelta por Europa'],[1100,'móviles de gama media'],[2500,'viajes a Japón']];
+function upd(){
+  const on=Object.values(state).filter(s=>s.on);
+  const m=on.reduce((a,s)=>a+(+s.p||0),0),y=m*12;
+  let fv=0;for(let i=0;i<120;i++)fv=(fv+m)*(1+0.04/12);
+  $('mo').textContent=eur(m,2);$('yr').textContent=eur(y);$('ten').textContent=eur(y*10);$('inv').textContent=eur(fv);
+  $('cnt').textContent=on.length+(on.length===1?' suscripción':' suscripciones');
+  const eq=$('eq');
+  if(!y){eq.innerHTML='<p>Marca tus suscripciones para ver equivalencias.</p>'}
+  else{eq.innerHTML='<b style="font-size:14px;color:var(--mute)">Con lo de un año podrías pagar…</b>'+EQ.filter(([p])=>y/p>=0.5).slice(-3).map(([p,t])=>`<p>${(y/p).toLocaleString('es-ES',{maximumFractionDigits:1})} ${t}</p>`).join('')}
+  try{localStorage.setItem('ssm',JSON.stringify(state))}catch(e){}
+}
+function toast(t){$('toast').textContent=t;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1800)}
+$('share').onclick=async()=>{const t=`Acabo de descubrir que pago ${$('yr').textContent} al año en suscripciones 😱 Calcula lo tuyo:`;const url=location.href.split('#')[0];if(navigator.share){try{await navigator.share({title:'Suscripcionómetro',text:t,url})}catch(e){}}else{navigator.clipboard.writeText(t+' '+url);toast('Copiado al portapapeles')}};
+$('reset').onclick=()=>{state={};custom=[];localStorage.removeItem('ssm');localStorage.removeItem('ssm_c');render();upd()};
+render();upd();
+</script>
+</body>
+</html>
