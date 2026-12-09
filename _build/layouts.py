@@ -54,7 +54,7 @@ def render(t, sid, sname, siblings, faq, tiles):
         links = "".join(f'<a href="../{x["slug"]}/"><span aria-hidden="true">{x["emoji"]}</span>{e(x["name"])}</a>' for x in siblings)
         return f'''<div class="L-side">
 <nav class="sb" aria-label="Navegación">{logo}<span class="sb-sec">{e(sname)}</span><div class="sb-links"><a class="on" href="./" aria-current="page"><span aria-hidden="true">{emoji}</span>{name}</a>{links}</div>{home}</nav>
-<div class="sm"><main><div class="sm-hero">{hero}</div>{body}{AD}{faqs}</main>
+<div class="sm"><main><div class="sm-hero">{hero}</div>{body}{AD}{faqs}<div class="sm-more">{more}</div></main>
 <footer class="sm-foot">© 2026 {name} · {NOTE} · <a href="../">Todas las herramientas</a></footer></div></div>'''
 
     if L == "band":
@@ -77,8 +77,8 @@ def render(t, sid, sname, siblings, faq, tiles):
         tabs = "".join(f'<a href="../{x["slug"]}/"><span aria-hidden="true">{x["emoji"]}</span><small>{e(x["name"].split()[0])}</small></a>' for x in siblings[:3])
         return f'''<div class="L-app">
 <header class="ap-bar"><div class="wrap">{logo}<a class="ap-home" href="../" aria-label="Todas las herramientas">⌂</a></div></header>
-<main class="wrap ap-main"><div class="ap-hero">{hero}</div>{body}{AD}{faqs}{more}</main>{foot}
-<nav class="ap-tabs" aria-label="Accesos rápidos"><a class="on" href="./" aria-current="page"><span aria-hidden="true">{emoji}</span><small>{e(t["name"].split()[0])}</small></a>{tabs}<a href="../"><span aria-hidden="true">☰</span><small>Todas</small></a></nav></div>'''
+<main class="wrap ap-main"><div class="ap-hero">{hero}</div>{body}{AD}{faqs}{more}</main>
+<nav class="ap-tabs" aria-label="Accesos rápidos"><a class="on" href="./" aria-current="page"><span aria-hidden="true">{emoji}</span><small>{e(t["name"].split()[0])}</small></a>{tabs}<a href="../"><span aria-hidden="true">☰</span><small>Todas</small></a></nav>{foot}</div>'''
 
     if L == "poster":
         words = " ✦ ".join([t["name"]] + [x["name"] for x in siblings] + [t["name"]])

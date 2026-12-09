@@ -12,7 +12,7 @@ css=r""".bars div{display:grid;grid-template-columns:120px 1fr 80px;gap:8px;alig
 .bud{height:14px;border-radius:9px;background:var(--soft);overflow:hidden;margin:8px 0}.bud i{display:block;height:100%;background:var(--acc)}
 .exp{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.exp span{flex:1;min-width:0;overflow-wrap:anywhere}.exp b{white-space:nowrap}
 .mnav{display:flex;align-items:center;gap:8px}.mnav h2{min-width:170px;text-align:center}
-@media(max-width:500px){.bars div{grid-template-columns:90px 1fr 70px}}""",
+@media(max-width:500px){.bars div{grid-template-columns:118px 1fr 52px;font-size:13px}.bars div>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}""",
 body=r"""<div class="cols">
 <form class="card stack" id="f"><h2>Nuevo gasto</h2><div class="row"><input type="number" id="am" step="0.01" min="0.01" placeholder="Importe €" required inputmode="decimal" aria-label="Importe" style="font-size:22px;font-weight:700"></div>
 <div class="chips" id="cats" role="group" aria-label="Categoría"></div><input id="no" placeholder="Nota (opcional)" maxlength="60" aria-label="Nota"><div class="row"><input type="date" id="dt" aria-label="Fecha"><button class="btn">Guardar gasto</button></div></form>

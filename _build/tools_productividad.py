@@ -120,7 +120,7 @@ h1="Generador de contraseñas seguras",
 lead="Se generan en tu dispositivo con el generador criptográfico del navegador. Nunca viajan por internet.",
 css=r""".pw{font-family:ui-monospace,Consolas,monospace;font-size:clamp(20px,4vw,28px);background:var(--soft);border-radius:12px;padding:16px;overflow-wrap:anywhere;min-height:64px}
 .meter{height:8px;border-radius:9px;background:var(--soft);overflow:hidden;margin:10px 0 4px}.meter i{display:block;height:100%;width:0;transition:width .3s}
-.opt{display:flex;align-items:center;gap:8px;font-weight:500}.opt input{width:20px;height:20px;accent-color:var(--acc)}
+.opt{display:flex;align-items:center;gap:8px;font-weight:500}.opt input{width:20px;height:20px;accent-color:var(--acc)}.opt:last-child{grid-column:1/-1}
 input[type=range]{padding:0;border:0;accent-color:var(--acc)}""",
 body=r"""<section class="card"><div class="chips" role="group" aria-label="Tipo"><button class="chip" data-t="r" aria-pressed="true">Aleatoria</button><button class="chip" data-t="f" aria-pressed="false">Frase fácil de recordar</button></div>
 <div class="pw" id="pw" aria-live="polite" style="margin-top:14px"></div><div class="meter" aria-hidden="true"><i id="mt"></i></div><p class="muted" id="sv" style="font-size:14px"></p>

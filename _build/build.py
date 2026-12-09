@@ -1,7 +1,7 @@
 """Genera las páginas de herramientas, la portada, el sitemap y el manifest.
 Uso: python _build/build.py   (desde la raíz del repo)
 """
-import json, pathlib, html, sys
+import json, pathlib, html, sys, hashlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from tools_productividad import TOOLS as T1
 from tools_dinero import TOOLS as T2
@@ -10,6 +10,7 @@ from themes import THEMES
 from layouts import render
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+VER = hashlib.md5((ROOT / "assets" / "app.css").read_bytes() + (ROOT / "assets" / "app.js").read_bytes()).hexdigest()[:8]
 BASE = "https://kiravsl2018.github.io/utilidades/"
 BRAND = "Utilidades"
 DATE = "2026-12-09"
@@ -83,7 +84,7 @@ def page(t):
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{fonts}&display=swap">
-<link rel="stylesheet" href="../assets/app.css">
+<link rel="stylesheet" href="../assets/app.css?v={VER}">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>
 :root{{{th["v"]}}}
@@ -93,7 +94,7 @@ def page(t):
 </head>
 <body>
 {render(t, sid, sname, siblings, faq, tiles(siblings))}
-<script src="../assets/app.js"></script>
+<script src="../assets/app.js?v={VER}"></script>
 <script>
 {t["js"]}
 </script>
@@ -133,7 +134,7 @@ def hub():
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2316181d'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>U</text></svg>">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="sw" content="sw.js">
-<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/app.css?v={VER}">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>
 .hero{{padding:46px 0 18px}}
@@ -167,7 +168,7 @@ def hub():
 </section>
 </main>
 <footer><div class="wrap"><span>© 2026 {BRAND}</span><span>Algunos enlaces pueden ser de afiliado</span></div></footer>
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v={VER}"></script>
 <script>
 const norm=s=>s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();
 $('q').addEventListener('input',()=>{{const v=norm($('q').value.trim());let any=0;

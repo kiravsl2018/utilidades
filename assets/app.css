@@ -168,3 +168,22 @@ footer a{color:var(--mute)}
 .ed-mast .wrap{display:block;height:auto}
 .ed-name{overflow-wrap:anywhere}
 @media(max-width:560px){.home{font-size:0!important}.home::before{content:'← Todas';font-size:14px}.ed-name{font-size:clamp(32px,10vw,56px)}}
+
+/* ---------- Arreglos de verificación ---------- */
+input[type=checkbox],input[type=radio]{width:18px;height:18px;padding:0;flex:none;accent-color:var(--acc);vertical-align:middle}
+input[type=range]{padding:0;border:0;background:none}
+.row>input,.row>select{flex:1 1 120px}
+.row>input[type=checkbox],.row>input[type=radio]{flex:none}
+label.row{flex-wrap:nowrap;font-weight:500}
+footer{background:var(--foot,var(--top));color:var(--foot-ink,var(--mute))}
+footer a{color:inherit}
+.sm-more{display:none}
+@media(max-width:860px){.sb-links{display:none}.sm-more{display:block}}
+@media(max-width:560px){.lg{font-size:17px}.lg span{font-size:19px}}
+/* barra lateral a toda altura */
+@media(min-width:861px){.L-side{background:linear-gradient(90deg,var(--top) 0 250px,transparent 250px)}.sb{border-right:0;box-shadow:inset calc(-1*var(--bw)) 0 0 var(--line)}}
+/* barra de pestañas tipo app */
+@media(min-width:861px){.L-app{padding-bottom:0}.ap-tabs{position:static;transform:none;margin:10px auto 34px;width:max-content;box-shadow:none}}
+@media(max-width:860px){.L-app{padding-bottom:calc(84px + env(safe-area-inset-bottom))}.ap-tabs{left:0;right:0;bottom:0;transform:none;border-radius:0;border-width:var(--bw) 0 0;justify-content:space-around;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(0,0,0,.08)}}
+@media(min-width:861px){.L-side{background:linear-gradient(90deg,var(--top) 0 calc(250px - var(--bw)),var(--line) 0 250px,transparent 0)}.sb{box-shadow:none;background:transparent}}
+@media(max-width:860px){.sb{flex-wrap:nowrap;gap:12px}.sb .lg{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:flex}.sb .home{flex:none;white-space:nowrap}}

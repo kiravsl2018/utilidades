@@ -34,7 +34,7 @@ h1::before{content:'> ';color:var(--acc)}.card{border-color:#1f3a29;box-shadow:0
 
 # Calendario de pared
 "calculadora-fechas": dict(fonts=["Manrope:wght@400;600;800"], tile=("#eef3ff", "#3b5bdb"),
- v="--bg:#eef3ff;--card:#fff;--soft:#f3f6ff;--top:#3b5bdb;--ink:#1b2340;--mute:#5d6685;--line:#d7def5;--acc:#3b5bdb;--bfont:Manrope,sans-serif;--r:18px;",
+ v="--bg:#eef3ff;--card:#fff;--soft:#f3f6ff;--top:#3b5bdb;--foot:#fff;--ink:#1b2340;--mute:#5d6685;--line:#d7def5;--acc:#3b5bdb;--bfont:Manrope,sans-serif;--r:18px;",
  css=""".top .lg,.top .sec{color:#fff}.top .lg i{background:#fff;color:#3b5bdb}.top .sec{background:rgba(255,255,255,.18)}
 .card{border-top:10px solid #e8590c;box-shadow:0 10px 30px rgba(59,91,219,.10)}.crumbs,.crumbs a{color:#5d6685}"""),
 
