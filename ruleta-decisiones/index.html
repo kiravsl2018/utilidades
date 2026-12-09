@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruleta de decisiones online: gira y deja que decida por ti | Ruleta personalizada</title>
+<meta name="description" content="Escribe tus opciones y gira la ruleta: qué cenar, quién friega, qué peli ver o a quién le toca. Ruleta aleatoria personalizable, gratis y para compartir pantalla.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/ruleta-decisiones/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Ruleta de decisiones online: gira y deja que decida por ti | Ruleta personalizada">
+<meta property="og:description" content="Escribe tus opciones y gira la ruleta: qué cenar, quién friega, qué peli ver o a quién le toca. Ruleta aleatoria personalizable, gratis y para compartir pantalla.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/ruleta-decisiones/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#7a3fc2">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎡</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Ruleta de decisiones", "url": "https://kiravsl2018.github.io/utilidades/ruleta-decisiones/", "description": "Escribe tus opciones y gira la ruleta: qué cenar, quién friega, qué peli ver o a quién le toca. Ruleta aleatoria personalizable, gratis y para compartir pantalla.", "applicationCategory": "GameApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Ocio y planes", "item": "https://kiravsl2018.github.io/utilidades/#ocio"}, {"@type": "ListItem", "position": 3, "name": "Ruleta de decisiones", "item": "https://kiravsl2018.github.io/utilidades/ruleta-decisiones/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿La ruleta es realmente aleatoria?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El resultado se elige con el generador criptográfico de tu navegador antes de girar, y todas las opciones tienen la misma probabilidad."}}, {"@type": "Question", "name": "¿Cuántas opciones puedo poner?", "acceptedAnswer": {"@type": "Answer", "text": "Hasta 40. Con muchas opciones los textos se hacen más pequeños, así que para listas largas usa nombres cortos."}}, {"@type": "Question", "name": "¿Se guardan mis opciones?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, la última lista que escribiste se queda guardada en tu navegador para la próxima vez."}}]}]}</script>
+<style>.wheel{position:relative;max-width:420px;margin:0 auto}.wheel canvas{width:100%;height:auto;display:block}
+.ptr{position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:16px solid transparent;border-right:16px solid transparent;border-top:30px solid var(--ink);z-index:2}
+.win{text-align:center;font-size:clamp(26px,5vw,38px);font-weight:800;color:var(--acc);min-height:50px;margin-top:12px}</style>
+</head>
+<body style="--acc:#7a3fc2">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#ocio">Ocio y planes</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#ocio">Ocio y planes</a> › Ruleta de decisiones</nav>
+<h1>Ruleta de decisiones</h1>
+<p class="lead">¿Pizza o sushi? ¿Quién friega hoy? Escribe las opciones y deja que la suerte decida.</p>
+<div class="cols"><section class="card"><div class="wheel"><div class="ptr" aria-hidden="true"></div><canvas id="cv" width="600" height="600" role="img" aria-label="Ruleta"></canvas></div><div class="win" id="win" aria-live="polite"></div>
+<div class="row" style="justify-content:center;margin-top:8px"><button class="btn" id="go" type="button" style="font-size:18px;padding:14px 28px">🎡 Girar</button></div></section>
+<section class="card stack"><label for="op">Opciones (una por línea)</label><textarea id="op" rows="8"></textarea><label class="row" style="font-weight:500"><input type="checkbox" id="rm" style="width:18px;height:18px">Quitar la opción que salga (para sorteos por turnos)</label>
+<div><small class="muted">Plantillas:</small><div class="chips" id="tp" style="margin-top:6px"></div></div></section></div>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de ocio y planes</h2><div class="tiles"><a class="tile" href="../amigo-invisible/"><span aria-hidden="true">🎁</span><div><b>Amigo invisible</b><small>Sorteo online con un enlace secreto por persona.</small></div></a><a class="tile" href="../ruleta-escapadas/"><span aria-hidden="true">🧭</span><div><b>Ruleta de Escapadas</b><small>Una escapada por España con plan de 48 h.</small></div></a><a class="tile" href="../nombres-con-huella/"><span aria-hidden="true">🐾</span><div><b>Nombres con Huella</b><small>Nombres para perros y gatos con significado.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿La ruleta es realmente aleatoria?</summary><p>Sí. El resultado se elige con el generador criptográfico de tu navegador antes de girar, y todas las opciones tienen la misma probabilidad.</p></details><details><summary>¿Cuántas opciones puedo poner?</summary><p>Hasta 40. Con muchas opciones los textos se hacen más pequeños, así que para listas largas usa nombres cortos.</p></details><details><summary>¿Se guardan mis opciones?</summary><p>Sí, la última lista que escribiste se queda guardada en tu navegador para la próxima vez.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+const TP={'¿Qué cenamos?':'Pizza\nSushi\nHamburguesa\nTortilla\nEnsalada\nTacos','Sí o no':'Sí\nNo','¿Quién friega?':'Ana\nLuis\nMarta\nPablo','Plan de finde':'Cine\nPaseo por el campo\nNetflix y manta\nComida fuera\nJuegos de mesa\nVisitar a la familia','Número 1-10':'1\n2\n3\n4\n5\n6\n7\n8\n9\n10'};
+const COL=['#7a3fc2','#e05780','#ff8c42','#f6c90e','#2bb673','#2b8cc3','#5b5fc7','#c2417a','#1d7a4f','#b8641c'];
+const cv=$('cv'),cx=cv.getContext('2d');let rot=0,spin=false;$('op').value=store.get('wheel',TP['¿Qué cenamos?']);
+$('tp').innerHTML=Object.keys(TP).map(k=>`<button class="chip" type="button">${k}</button>`).join('');$('tp').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('op').value=TP[b.textContent];upd()});
+const opts=()=>$('op').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,40);
+function draw(){const o=opts(),n=Math.max(o.length,1),a=2*Math.PI/n;cx.clearRect(0,0,600,600);
+ o.forEach((t,i)=>{cx.beginPath();cx.moveTo(300,300);cx.arc(300,300,290,rot+i*a,rot+(i+1)*a);cx.fillStyle=COL[i%COL.length===0&&i===n-1&&n>1?1:i%COL.length];cx.fill();
+  cx.save();cx.translate(300,300);cx.rotate(rot+(i+.5)*a);cx.fillStyle='#fff';cx.font=`700 ${n>16?18:n>8?22:28}px system-ui,sans-serif`;cx.textAlign='right';cx.textBaseline='middle';cx.fillText(t.length>18?t.slice(0,17)+'…':t,270,0);cx.restore()});
+ if(!o.length){cx.fillStyle='#eee';cx.beginPath();cx.arc(300,300,290,0,7);cx.fill()}
+ cx.beginPath();cx.arc(300,300,40,0,7);cx.fillStyle='#fff';cx.fill();cx.lineWidth=6;cx.strokeStyle='#16181d';cx.stroke()}
+function upd(){store.set('wheel',$('op').value);if(!spin)draw()}
+$('go').onclick=()=>{const o=opts();if(o.length<2)return toast('Escribe al menos dos opciones');if(spin)return;spin=true;$('win').textContent='';
+ const n=o.length,a=2*Math.PI/n,pick=crypto.getRandomValues(new Uint32Array(1))[0]%n,start=rot,
+ target=-Math.PI/2-(pick+.15+Math.random()*.7)*a,cur=((start%(2*Math.PI))+2*Math.PI)%(2*Math.PI),end=start+(((target-cur)%(2*Math.PI))+2*Math.PI)%(2*Math.PI)+2*Math.PI*(5+Math.floor(Math.random()*3)),
+ dur=matchMedia('(prefers-reduced-motion: reduce)').matches?10:4200,t0=performance.now();
+ (function f(t){const p=Math.min(1,(t-t0)/dur);rot=start+(end-start)*(1-Math.pow(1-p,4));draw();if(p<1)return requestAnimationFrame(f);
+  spin=false;$('win').textContent='🎉 '+o[pick];beep(988,120,2);if($('rm').checked){const l=$('op').value.split('\n');const k=l.findIndex(x=>x.trim()===o[pick]);l.splice(k,1);setTimeout(()=>{$('op').value=l.join('\n');upd()},1200)}})(t0)};
+$('op').oninput=upd;draw();
+</script>
+</body>
+</html>

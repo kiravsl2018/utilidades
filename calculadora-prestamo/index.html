@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de cuota de préstamo e hipoteca: cuánto pagarás al mes</title>
+<meta name="description" content="Calcula la cuota mensual de tu hipoteca, préstamo personal o del coche, el total de intereses y el cuadro de amortización año a año. Gratis y con sistema francés.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/calculadora-prestamo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Calculadora de cuota de préstamo e hipoteca: cuánto pagarás al mes">
+<meta property="og:description" content="Calcula la cuota mensual de tu hipoteca, préstamo personal o del coche, el total de intereses y el cuadro de amortización año a año. Gratis y con sistema francés.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/calculadora-prestamo/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1d7a4f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏦</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Cuota de préstamo", "url": "https://kiravsl2018.github.io/utilidades/calculadora-prestamo/", "description": "Calcula la cuota mensual de tu hipoteca, préstamo personal o del coche, el total de intereses y el cuadro de amortización año a año. Gratis y con sistema francés.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Dinero y finanzas", "item": "https://kiravsl2018.github.io/utilidades/#dinero"}, {"@type": "ListItem", "position": 3, "name": "Cuota de préstamo", "item": "https://kiravsl2018.github.io/utilidades/calculadora-prestamo/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se calcula la cuota de un préstamo?", "acceptedAnswer": {"@type": "Answer", "text": "Con el sistema de amortización francés, el más usado en España: la cuota es igual todos los meses, pero al principio pagas sobre todo intereses y al final sobre todo capital."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre TIN y TAE?", "acceptedAnswer": {"@type": "Answer", "text": "El TIN es el interés puro que se aplica al dinero prestado y es el que se usa para calcular la cuota. La TAE incluye además comisiones y gastos, y sirve para comparar ofertas."}}, {"@type": "Question", "name": "¿Es exacta la cuota?", "acceptedAnswer": {"@type": "Answer", "text": "Es una estimación con interés fijo. Las hipotecas variables cambian con el euríbor y el banco puede añadir seguros o comisiones. Confirma siempre la oferta vinculante."}}]}]}</script>
+<style>table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:7px 6px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+.split{display:flex;height:16px;border-radius:9px;overflow:hidden;margin:12px 0 6px}.split i{background:var(--acc)}.split s{background:#e6a23c}
+.tbl{max-height:360px;overflow:auto}</style>
+</head>
+<body style="--acc:#1d7a4f">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#dinero">Dinero y finanzas</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#dinero">Dinero y finanzas</a> › Cuota de préstamo</nav>
+<h1>Calculadora de cuota de préstamo e hipoteca</h1>
+<p class="lead">Importe, interés y plazo. Te decimos cuánto pagarás al mes y, sobre todo, cuánto pagarás de más en intereses.</p>
+<div class="cols">
+<section class="card stack"><label>Importe del préstamo<input type="number" id="c" value="150000" step="1000" min="0"></label><label>Interés anual (TIN, %)<input type="number" id="i" value="3" step="0.05" min="0"></label>
+<div class="row"><label style="flex:1">Plazo<input type="number" id="n" value="25" min="1"></label><label style="flex:1">&nbsp;<select id="u"><option value="12">años</option><option value="1">meses</option></select></label></div>
+<div class="chips" role="group" aria-label="Ejemplos"><button class="chip" data-x="150000,3,25,12">Hipoteca</button><button class="chip" data-x="20000,6.5,7,12">Coche</button><button class="chip" data-x="6000,8,36,1">Personal</button></div></section>
+<section class="card" aria-live="polite"><span class="muted">Cuota mensual</span><div class="big" id="q">0 €</div>
+<div class="split" aria-hidden="true"><i id="sc"></i><s id="si"></s></div><p class="muted" style="font-size:14px"><span style="color:var(--acc)">■</span> Capital <span style="color:#e6a23c">■</span> Intereses</p>
+<div class="stats" style="margin-top:10px"><div class="stat"><b id="ti">0</b><small>total de intereses</small></div><div class="stat"><b id="tt">0</b><small>pagarás en total</small></div></div></section></div>
+<section class="card" style="margin-top:14px"><h2>Cuadro de amortización por años</h2><div class="tbl"><table><thead><tr><th>Año</th><th>Pagado</th><th>Intereses</th><th>Capital</th><th>Pendiente</th></tr></thead><tbody id="tb"></tbody></table></div></section>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de dinero y finanzas</h2><div class="tiles"><a class="tile" href="../gastos-del-mes/"><span aria-hidden="true">📊</span><div><b>Gastos del mes</b><small>Apunta lo que gastas y controla tu presupuesto.</small></div></a><a class="tile" href="../dividir-gastos/"><span aria-hidden="true">🤝</span><div><b>Dividir gastos</b><small>Quién debe a quién en viajes y cenas.</small></div></a><a class="tile" href="../calculadora-porcentajes/"><span aria-hidden="true">➗</span><div><b>Porcentajes e IVA</b><small>IVA, descuentos y porcentajes sin errores.</small></div></a><a class="tile" href="../horas-de-vida/"><span aria-hidden="true">⏳</span><div><b>Horas de Vida</b><small>Cuántas horas de trabajo te cuesta lo que compras.</small></div></a><a class="tile" href="../suscripcionometro/"><span aria-hidden="true">💸</span><div><b>Suscripcionómetro</b><small>Lo que pagas al año en suscripciones.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se calcula la cuota de un préstamo?</summary><p>Con el sistema de amortización francés, el más usado en España: la cuota es igual todos los meses, pero al principio pagas sobre todo intereses y al final sobre todo capital.</p></details><details><summary>¿Qué diferencia hay entre TIN y TAE?</summary><p>El TIN es el interés puro que se aplica al dinero prestado y es el que se usa para calcular la cuota. La TAE incluye además comisiones y gastos, y sirve para comparar ofertas.</p></details><details><summary>¿Es exacta la cuota?</summary><p>Es una estimación con interés fijo. Las hipotecas variables cambian con el euríbor y el banco puede añadir seguros o comisiones. Confirma siempre la oferta vinculante.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+function upd(){const C=+$('c').value||0,r=(+$('i').value||0)/1200,n=Math.max(1,Math.round((+$('n').value||1)*+$('u').value));
+ const q=r?C*r/(1-Math.pow(1+r,-n)):C/n,tot=q*n,int=tot-C;$('q').textContent=eur(q);$('ti').textContent=eur(int,0);$('tt').textContent=eur(tot,0);
+ $('sc').style.width=(tot?C/tot*100:0)+'%';$('si').style.width=(tot?int/tot*100:0)+'%';
+ let s=C,rows='',y={p:0,i:0,k:0};for(let m=1;m<=n;m++){const im=s*r,k=q-im;s=Math.max(0,s-k);y.p+=q;y.i+=im;y.k+=k;if(m%12===0||m===n){rows+=`<tr><td>${Math.ceil(m/12)}</td><td>${eur(y.p,0)}</td><td>${eur(y.i,0)}</td><td>${eur(y.k,0)}</td><td>${eur(s,0)}</td></tr>`;y={p:0,i:0,k:0}}}
+ $('tb').innerHTML=rows}
+document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{const [c,i,n,u]=b.dataset.x.split(',');$('c').value=c;$('i').value=i;$('n').value=n;$('u').value=u;upd()});
+document.querySelectorAll('input,select').forEach(x=>x.addEventListener('input',upd));upd();
+</script>
+</body>
+</html>

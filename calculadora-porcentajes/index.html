@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de IVA, descuentos y porcentajes online | Añadir o quitar IVA</title>
+<meta name="description" content="Añade o quita el IVA (21 %, 10 %, 4 %), calcula descuentos, el porcentaje de una cantidad y cuánto ha subido o bajado un precio. Rápido, gratis y con explicación.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/calculadora-porcentajes/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Calculadora de IVA, descuentos y porcentajes online | Añadir o quitar IVA">
+<meta property="og:description" content="Añade o quita el IVA (21 %, 10 %, 4 %), calcula descuentos, el porcentaje de una cantidad y cuánto ha subido o bajado un precio. Rápido, gratis y con explicación.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/calculadora-porcentajes/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1d7a4f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>➗</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Porcentajes e IVA", "url": "https://kiravsl2018.github.io/utilidades/calculadora-porcentajes/", "description": "Añade o quita el IVA (21 %, 10 %, 4 %), calcula descuentos, el porcentaje de una cantidad y cuánto ha subido o bajado un precio. Rápido, gratis y con explicación.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Dinero y finanzas", "item": "https://kiravsl2018.github.io/utilidades/#dinero"}, {"@type": "ListItem", "position": 3, "name": "Porcentajes e IVA", "item": "https://kiravsl2018.github.io/utilidades/calculadora-porcentajes/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se quita el IVA de un precio?", "acceptedAnswer": {"@type": "Answer", "text": "Se divide el precio final entre 1 más el tipo de IVA. Con el 21 %: precio ÷ 1,21. Restar el 21 % al total es un error habitual y da un resultado más bajo del real."}}, {"@type": "Question", "name": "¿Qué tipos de IVA hay en España?", "acceptedAnswer": {"@type": "Answer", "text": "El general del 21 %, el reducido del 10 % (por ejemplo, hostelería o transporte) y el superreducido del 4 % (por ejemplo, pan, leche, libros o medicamentos)."}}, {"@type": "Question", "name": "¿Un 30 % y luego un 10 % es un 40 % de descuento?", "acceptedAnswer": {"@type": "Answer", "text": "No. El segundo descuento se aplica sobre el precio ya rebajado, así que el total es un 37 %."}}]}]}</script>
+<style>.res{font-size:26px;font-weight:800;color:var(--acc);margin-top:10px}.ex{font-size:14px;color:var(--mute)}</style>
+</head>
+<body style="--acc:#1d7a4f">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#dinero">Dinero y finanzas</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#dinero">Dinero y finanzas</a> › Porcentajes e IVA</nav>
+<h1>Calculadora de IVA, descuentos y porcentajes</h1>
+<p class="lead">Las cuentas de porcentajes que haces cada semana, con el resultado explicado para que no haya dudas.</p>
+<div class="cols">
+<section class="card stack"><h2>🧾 IVA</h2><div class="row"><input type="number" id="ia" value="100" step="0.01" aria-label="Importe"><select id="ir" aria-label="Tipo de IVA" style="max-width:120px"><option value="21">21 %</option><option value="10">10 %</option><option value="4">4 %</option></select></div>
+<div class="chips" role="group" aria-label="Operación"><button class="chip" data-iv="add" aria-pressed="true">Añadir IVA</button><button class="chip" data-iv="rem" aria-pressed="false">Quitar IVA</button></div><div class="res" id="ir1"></div><div class="ex" id="ie"></div></section>
+<section class="card stack"><h2>🏷️ Descuento</h2><div class="row"><input type="number" id="da" value="59.99" step="0.01" aria-label="Precio"><input type="number" id="dp" value="30" aria-label="Descuento %" style="max-width:100px"><span>%</span></div><label class="row" style="font-weight:500"><input type="checkbox" id="d2" style="width:18px;height:18px">Segundo descuento encadenado de <input type="number" id="dp2" value="10" style="max-width:80px"> %</label><div class="res" id="dr"></div><div class="ex" id="de"></div></section>
+<section class="card stack"><h2>% de una cantidad</h2><div class="row"><span>El</span><input type="number" id="pa" value="15" style="max-width:100px" aria-label="Porcentaje"><span>% de</span><input type="number" id="pb" value="250" aria-label="Cantidad"></div><div class="res" id="pr"></div>
+<div class="row" style="margin-top:8px"><input type="number" id="qa" value="45" aria-label="Parte"><span>¿qué % es de</span><input type="number" id="qb" value="180" aria-label="Total"></div><div class="res" id="qr"></div></section>
+<section class="card stack"><h2>📈 Subida o bajada</h2><div class="row"><label style="flex:1">Antes<input type="number" id="va" value="1.20" step="0.01"></label><label style="flex:1">Ahora<input type="number" id="vb" value="1.45" step="0.01"></label></div><div class="res" id="vr"></div><div class="ex" id="ve"></div></section>
+</div>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de dinero y finanzas</h2><div class="tiles"><a class="tile" href="../gastos-del-mes/"><span aria-hidden="true">📊</span><div><b>Gastos del mes</b><small>Apunta lo que gastas y controla tu presupuesto.</small></div></a><a class="tile" href="../dividir-gastos/"><span aria-hidden="true">🤝</span><div><b>Dividir gastos</b><small>Quién debe a quién en viajes y cenas.</small></div></a><a class="tile" href="../calculadora-prestamo/"><span aria-hidden="true">🏦</span><div><b>Cuota de préstamo</b><small>Cuota mensual de hipoteca o préstamo e intereses.</small></div></a><a class="tile" href="../horas-de-vida/"><span aria-hidden="true">⏳</span><div><b>Horas de Vida</b><small>Cuántas horas de trabajo te cuesta lo que compras.</small></div></a><a class="tile" href="../suscripcionometro/"><span aria-hidden="true">💸</span><div><b>Suscripcionómetro</b><small>Lo que pagas al año en suscripciones.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se quita el IVA de un precio?</summary><p>Se divide el precio final entre 1 más el tipo de IVA. Con el 21 %: precio ÷ 1,21. Restar el 21 % al total es un error habitual y da un resultado más bajo del real.</p></details><details><summary>¿Qué tipos de IVA hay en España?</summary><p>El general del 21 %, el reducido del 10 % (por ejemplo, hostelería o transporte) y el superreducido del 4 % (por ejemplo, pan, leche, libros o medicamentos).</p></details><details><summary>¿Un 30 % y luego un 10 % es un 40 % de descuento?</summary><p>No. El segundo descuento se aplica sobre el precio ya rebajado, así que el total es un 37 %.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+let iv='add';document.querySelectorAll('[data-iv]').forEach(b=>b.onclick=()=>{iv=b.dataset.iv;document.querySelectorAll('[data-iv]').forEach(x=>x.setAttribute('aria-pressed',x===b));upd()});
+const v=id=>+$(id).value||0,p=(n,d=2)=>n.toLocaleString('es-ES',{maximumFractionDigits:d});
+function upd(){const a=v('ia'),r=v('ir');
+ if(iv==='add'){const t=a*(1+r/100);$('ir1').textContent=eur(t);$('ie').textContent=`Base ${eur(a)} + IVA ${r} % (${eur(t-a)}) = ${eur(t)}`}
+ else{const b=a/(1+r/100);$('ir1').textContent=eur(b)+' sin IVA';$('ie').textContent=`${eur(a)} ÷ ${1+r/100} = ${eur(b)} de base. El IVA era ${eur(a-b)}`}
+ let pr=v('da')*(1-v('dp')/100);if($('d2').checked)pr*=1-v('dp2')/100;const sv=v('da')-pr;
+ $('dr').textContent=eur(pr);$('de').textContent=`Ahorras ${eur(sv)} (${p(v('da')?sv/v('da')*100:0,1)} % en total)`+($('d2').checked?'. Ojo: dos descuentos encadenados no se suman.':'');
+ $('pr').textContent=p(v('pa')*v('pb')/100);$('qr').textContent=v('qb')?p(v('qa')/v('qb')*100)+' %':'—';
+ const c=v('va')?(v('vb')-v('va'))/v('va')*100:0;$('vr').textContent=(c>0?'+':'')+p(c)+' %';$('vr').style.color=c>0?'#c0392b':'var(--acc)';$('ve').textContent=`${c>=0?'Ha subido':'Ha bajado'} ${p(Math.abs(v('vb')-v('va')))} (de ${p(v('va'))} a ${p(v('vb'))})`}
+document.querySelectorAll('input,select').forEach(i=>i.addEventListener('input',upd));upd();
+</script>
+</body>
+</html>

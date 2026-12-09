@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dividir gastos entre amigos: quién debe a quién | Calculadora gratis</title>
+<meta name="description" content="Apunta quién pagó qué en un viaje, una cena o el piso compartido y calcula al instante quién debe a quién con el menor número de pagos. Gratis y sin registro.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/dividir-gastos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Dividir gastos entre amigos: quién debe a quién | Calculadora gratis">
+<meta property="og:description" content="Apunta quién pagó qué en un viaje, una cena o el piso compartido y calcula al instante quién debe a quién con el menor número de pagos. Gratis y sin registro.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/dividir-gastos/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1d7a4f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤝</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Dividir gastos", "url": "https://kiravsl2018.github.io/utilidades/dividir-gastos/", "description": "Apunta quién pagó qué en un viaje, una cena o el piso compartido y calcula al instante quién debe a quién con el menor número de pagos. Gratis y sin registro.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Dinero y finanzas", "item": "https://kiravsl2018.github.io/utilidades/#dinero"}, {"@type": "ListItem", "position": 3, "name": "Dividir gastos", "item": "https://kiravsl2018.github.io/utilidades/dividir-gastos/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se calcula quién debe a quién?", "acceptedAnswer": {"@type": "Answer", "text": "Se suma lo que ha pagado cada persona y lo que le corresponde pagar. Después se emparejan a quienes deben con quienes han puesto de más para que haya el menor número de transferencias posible."}}, {"@type": "Question", "name": "¿Puedo repartir un gasto solo entre algunas personas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Al añadir un gasto, desmarca a quien no participó. Por ejemplo, si alguien no fue a una cena."}}, {"@type": "Question", "name": "¿Se guarda el grupo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en tu navegador, para que puedas ir añadiendo gastos durante todo el viaje. Comparte el resumen con el grupo cuando terminéis."}}]}]}</script>
+<style>.pp{display:inline-flex;align-items:center;gap:4px;background:var(--bg);border-radius:999px;padding:4px 6px 4px 12px;margin:3px}
+.pay{display:flex;align-items:center;gap:10px;padding:12px;border-radius:12px;background:color-mix(in srgb,var(--acc) 8%,#fff);margin-bottom:8px;font-size:17px}.pay b{color:var(--acc)}
+.exp{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.exp span{flex:1;min-width:0}
+.who{display:flex;flex-wrap:wrap;gap:6px}.who label{font-weight:500;display:flex;gap:4px;align-items:center;background:var(--bg);padding:4px 10px;border-radius:999px;margin:0}.who input{width:16px;height:16px;accent-color:var(--acc)}</style>
+</head>
+<body style="--acc:#1d7a4f">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#dinero">Dinero y finanzas</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#dinero">Dinero y finanzas</a> › Dividir gastos</nav>
+<h1>Dividir gastos entre amigos</h1>
+<p class="lead">Apunta quién pagó cada cosa. Te decimos quién debe a quién con el mínimo de transferencias.</p>
+<div class="cols">
+<section class="card stack"><h2>1. ¿Quiénes sois?</h2><form class="row" id="pf"><input id="pn" placeholder="Nombre" maxlength="20" required aria-label="Nombre"><button class="btn">Añadir</button></form><div id="pl"></div>
+<h2 style="margin-top:18px">2. ¿Qué se ha pagado?</h2>
+<form class="stack" id="ef"><input id="ed" placeholder="Concepto (ej. cena, gasolina…)" maxlength="40" required aria-label="Concepto"><div class="row"><input id="ea" type="number" step="0.01" min="0.01" placeholder="Importe €" required aria-label="Importe" inputmode="decimal"><select id="ep" aria-label="Quién pagó"></select></div>
+<div><small class="muted">Entre quiénes se reparte:</small><div class="who" id="ew"></div></div><button class="btn">Añadir gasto</button></form></section>
+<section class="card"><h2>3. Cuentas claras</h2><div id="res" style="margin-top:10px"></div><div class="stats" id="bal" style="margin-top:10px"></div>
+<div class="row" style="margin-top:14px"><button class="btn" id="sh" type="button">Enviar al grupo</button><button class="btn ghost" id="rs" type="button">Empezar de nuevo</button></div>
+<h2 style="margin-top:20px">Gastos</h2><div id="el"></div></section></div>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de dinero y finanzas</h2><div class="tiles"><a class="tile" href="../gastos-del-mes/"><span aria-hidden="true">📊</span><div><b>Gastos del mes</b><small>Apunta lo que gastas y controla tu presupuesto.</small></div></a><a class="tile" href="../calculadora-porcentajes/"><span aria-hidden="true">➗</span><div><b>Porcentajes e IVA</b><small>IVA, descuentos y porcentajes sin errores.</small></div></a><a class="tile" href="../calculadora-prestamo/"><span aria-hidden="true">🏦</span><div><b>Cuota de préstamo</b><small>Cuota mensual de hipoteca o préstamo e intereses.</small></div></a><a class="tile" href="../horas-de-vida/"><span aria-hidden="true">⏳</span><div><b>Horas de Vida</b><small>Cuántas horas de trabajo te cuesta lo que compras.</small></div></a><a class="tile" href="../suscripcionometro/"><span aria-hidden="true">💸</span><div><b>Suscripcionómetro</b><small>Lo que pagas al año en suscripciones.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se calcula quién debe a quién?</summary><p>Se suma lo que ha pagado cada persona y lo que le corresponde pagar. Después se emparejan a quienes deben con quienes han puesto de más para que haya el menor número de transferencias posible.</p></details><details><summary>¿Puedo repartir un gasto solo entre algunas personas?</summary><p>Sí. Al añadir un gasto, desmarca a quien no participó. Por ejemplo, si alguien no fue a una cena.</p></details><details><summary>¿Se guarda el grupo?</summary><p>Sí, en tu navegador, para que puedas ir añadiendo gastos durante todo el viaje. Comparte el resumen con el grupo cuando terminéis.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+let g=store.get('split',{p:[],e:[]});const save=()=>store.set('split',g);
+function settle(){const b={};g.p.forEach(p=>b[p]=0);g.e.forEach(e=>{if(!e.w.length)return;b[e.p]+=e.a;e.w.forEach(w=>b[w]-=e.a/e.w.length)});
+ const cr=Object.entries(b).filter(x=>x[1]>0.005).map(x=>[...x]).sort((a,c)=>c[1]-a[1]),db=Object.entries(b).filter(x=>x[1]<-0.005).map(x=>[x[0],-x[1]]).sort((a,c)=>c[1]-a[1]),t=[];
+ let i=0,j=0;while(i<db.length&&j<cr.length){const m=Math.min(db[i][1],cr[j][1]);t.push([db[i][0],cr[j][0],m]);db[i][1]-=m;cr[j][1]-=m;if(db[i][1]<0.005)i++;if(cr[j][1]<0.005)j++}return {b,t}}
+function draw(){
+ $('pl').innerHTML=g.p.map((p,i)=>`<span class="pp">${esc(p)}<button class="x" data-rp="${i}" aria-label="Quitar ${esc(p)}">✕</button></span>`).join('')||'<p class="muted">Añade al menos dos personas.</p>';
+ $('ep').innerHTML=g.p.map(p=>`<option>${esc(p)}</option>`).join('');$('ew').innerHTML=g.p.map(p=>`<label><input type="checkbox" value="${esc(p)}" checked>${esc(p)}</label>`).join('');
+ $('ef').querySelector('button').disabled=g.p.length<2;
+ const {b,t}=settle(),tot=g.e.reduce((a,e)=>a+e.a,0);
+ $('res').innerHTML=!g.e.length?'<p class="empty">Aquí verás quién paga a quién.</p>':t.length?t.map(([a,c,m])=>`<div class="pay">💸 <span><b>${esc(a)}</b> paga <b>${eur(m)}</b> a <b>${esc(c)}</b></span></div>`).join(''):'<div class="pay">✅ Estáis en paz</div>';
+ $('bal').innerHTML=g.e.length?`<div class="stat"><b>${eur(tot)}</b><small>gasto total</small></div>`+g.p.map(p=>`<div class="stat"><b style="color:${b[p]>=0?'var(--acc)':'#c0392b'}">${b[p]>=0?'+':''}${eur(b[p])}</b><small>${esc(p)}</small></div>`).join(''):'';
+ $('el').innerHTML=g.e.map((e,i)=>`<div class="exp"><span><b>${esc(e.d)}</b> · ${eur(e.a)}<br><small class="muted">Pagó ${esc(e.p)} · entre ${e.w.length===g.p.length?'todos':e.w.map(esc).join(', ')}</small></span><button class="x" data-re="${i}" aria-label="Borrar gasto">✕</button></div>`).join('')||'<p class="empty">Sin gastos todavía</p>';
+ document.querySelectorAll('[data-rp]').forEach(x=>x.onclick=()=>{const p=g.p[x.dataset.rp];if(g.e.some(e=>e.p===p||e.w.includes(p))&&!confirm(p+' tiene gastos. ¿Quitarlo y borrar sus gastos?'))return;g.e=g.e.filter(e=>e.p!==p).map(e=>({...e,w:e.w.filter(w=>w!==p)}));g.p.splice(x.dataset.rp,1);save();draw()});
+ document.querySelectorAll('[data-re]').forEach(x=>x.onclick=()=>{g.e.splice(x.dataset.re,1);save();draw()})}
+$('pf').onsubmit=e=>{e.preventDefault();const n=$('pn').value.trim();if(n&&!g.p.includes(n)){g.p.push(n);save();draw()}$('pn').value='';$('pn').focus()};
+$('ef').onsubmit=e=>{e.preventDefault();const w=[...$('ew').querySelectorAll('input:checked')].map(x=>x.value);if(!w.length)return toast('Marca al menos una persona');g.e.push({d:$('ed').value.trim(),a:+$('ea').value,p:$('ep').value,w});$('ed').value='';$('ea').value='';save();draw()};
+$('rs').onclick=()=>{if(confirm('¿Borrar personas y gastos?')){g={p:[],e:[]};save();draw()}};
+$('sh').onclick=()=>{const {t}=settle();share('Cuentas claras 🤝\n'+(t.length?t.map(([a,c,m])=>`• ${a} → ${c}: ${eur(m)}`).join('\n'):'Estamos en paz')+'\nCalculado con')};
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temporizador Pomodoro online gratis | 25 minutos de concentración</title>
+<meta name="description" content="Temporizador Pomodoro gratis: bloques de 25 minutos de trabajo y 5 de descanso, con aviso sonoro, tiempos personalizables y recuento de sesiones del día.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/pomodoro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Temporizador Pomodoro online gratis | 25 minutos de concentración">
+<meta property="og:description" content="Temporizador Pomodoro gratis: bloques de 25 minutos de trabajo y 5 de descanso, con aviso sonoro, tiempos personalizables y recuento de sesiones del día.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/pomodoro/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2b59c3">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍅</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Pomodoro", "url": "https://kiravsl2018.github.io/utilidades/pomodoro/", "description": "Temporizador Pomodoro gratis: bloques de 25 minutos de trabajo y 5 de descanso, con aviso sonoro, tiempos personalizables y recuento de sesiones del día.", "applicationCategory": "ProductivityApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Productividad y día a día", "item": "https://kiravsl2018.github.io/utilidades/#dia-a-dia"}, {"@type": "ListItem", "position": 3, "name": "Pomodoro", "item": "https://kiravsl2018.github.io/utilidades/pomodoro/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es la técnica Pomodoro?", "acceptedAnswer": {"@type": "Answer", "text": "Un método de gestión del tiempo creado por Francesco Cirillo: trabajas en bloques de 25 minutos sin interrupciones, seguidos de 5 minutos de descanso. Cada cuatro bloques haces un descanso más largo, de 15 a 30 minutos."}}, {"@type": "Question", "name": "¿Suena si cambio de pestaña?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El temporizador sigue contando aunque estés en otra pestaña y te avisa con un sonido y, si lo permites, con una notificación."}}, {"@type": "Question", "name": "¿Puedo cambiar los 25 minutos?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en «Ajustar tiempos». Mucha gente prefiere bloques de 50 minutos con 10 de descanso para tareas que piden más concentración."}}]}]}</script>
+<style>.timer{text-align:center;padding:30px 20px}
+.clock{font-size:clamp(72px,18vw,140px);font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1}
+.mode{display:flex;justify-content:center;gap:6px;margin-bottom:20px}
+.ring{height:8px;background:var(--bg);border-radius:9px;overflow:hidden;margin:20px auto;max-width:420px}.ring i{display:block;height:100%;background:var(--acc);width:0}
+.ctl{display:flex;justify-content:center;gap:10px}.ctl .btn{min-width:130px;font-size:18px}
+.dots{font-size:22px;letter-spacing:4px;margin-top:16px}</style>
+</head>
+<body style="--acc:#2b59c3">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#dia-a-dia">Productividad y día a día</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#dia-a-dia">Productividad y día a día</a> › Pomodoro</nav>
+<h1>Temporizador Pomodoro</h1>
+<p class="lead">Trabaja 25 minutos sin distracciones, descansa 5. Cada 4 bloques, un descanso largo. Así de simple.</p>
+<section class="card timer" aria-live="polite">
+<div class="mode chips" role="group" aria-label="Modo"><button class="chip" data-m="w">Concentración</button><button class="chip" data-m="s">Descanso</button><button class="chip" data-m="l">Descanso largo</button></div>
+<div class="clock" id="clk">25:00</div>
+<div class="ring" aria-hidden="true"><i id="rg"></i></div>
+<div class="ctl"><button class="btn" id="go" type="button">▶ Empezar</button><button class="btn ghost" id="rs" type="button">↺ Reiniciar</button></div>
+<div class="dots" id="dots" aria-label="Sesiones de hoy"></div><p class="muted" id="cnt"></p>
+</section>
+<details class="card" style="margin-top:14px"><summary>⚙️ Ajustar tiempos</summary><div class="stats" style="margin-top:12px">
+<label>Concentración (min)<input type="number" id="cw" min="1" max="120"></label><label>Descanso (min)<input type="number" id="cs" min="1" max="60"></label><label>Descanso largo (min)<input type="number" id="cl" min="1" max="60"></label></div></details>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de productividad y día a día</h2><div class="tiles"><a class="tile" href="../mi-dia/"><span aria-hidden="true">✅</span><div><b>Mi Día</b><small>Lista de tareas diaria con tus 3 prioridades.</small></div></a><a class="tile" href="../contador-palabras/"><span aria-hidden="true">🔤</span><div><b>Contador de palabras</b><small>Palabras, caracteres y límites de redes.</small></div></a><a class="tile" href="../generador-contrasenas/"><span aria-hidden="true">🔐</span><div><b>Generador de contraseñas</b><small>Contraseñas seguras y frases fáciles de recordar.</small></div></a><a class="tile" href="../calculadora-fechas/"><span aria-hidden="true">📅</span><div><b>Calculadora de fechas</b><small>Días entre fechas, laborables y cuentas atrás.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Qué es la técnica Pomodoro?</summary><p>Un método de gestión del tiempo creado por Francesco Cirillo: trabajas en bloques de 25 minutos sin interrupciones, seguidos de 5 minutos de descanso. Cada cuatro bloques haces un descanso más largo, de 15 a 30 minutos.</p></details><details><summary>¿Suena si cambio de pestaña?</summary><p>Sí. El temporizador sigue contando aunque estés en otra pestaña y te avisa con un sonido y, si lo permites, con una notificación.</p></details><details><summary>¿Puedo cambiar los 25 minutos?</summary><p>Sí, en «Ajustar tiempos». Mucha gente prefiere bloques de 50 minutos con 10 de descanso para tareas que piden más concentración.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+let cfg=store.get('pomo_cfg',{w:25,s:5,l:15}),st=store.get('pomo_day',{date:today(),n:0});if(st.date!==today())st={date:today(),n:0};
+let mode='w',left=cfg.w*60,total=left,run=false,end=0,tick;
+['w','s','l'].forEach(k=>{$('c'+k).value=cfg[k];$('c'+k).oninput=()=>{cfg[k]=Math.max(1,+$('c'+k).value||1);store.set('pomo_cfg',cfg);if(!run&&mode===k)set(k)}});
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const label={w:'Concentración',s:'Descanso',l:'Descanso largo'};
+function draw(){$('clk').textContent=fmt(left);document.title=(run?fmt(left)+' · ':'')+label[mode]+' | Pomodoro';$('rg').style.width=(100-left/total*100)+'%';
+ document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode));$('go').textContent=run?'⏸ Pausa':'▶ Empezar';
+ $('dots').textContent='🍅'.repeat(st.n%4||(st.n?4:0))||'·';$('cnt').textContent=st.n?`${st.n} bloques de concentración hoy (${Math.round(st.n*cfg.w/60*10)/10} h)`:'Aún no has completado ningún bloque hoy'}
+function set(m){mode=m;left=total=cfg[m]*60;run=false;clearInterval(tick);draw()}
+function step(){left=Math.max(0,Math.round((end-Date.now())/1000));if(!left){clearInterval(tick);run=false;beep(mode==='w'?880:660);
+ if(mode==='w'){st.n++;store.set('pomo_day',st);toast('¡Bloque terminado! Toca descansar');set(st.n%4?'s':'l')}else{toast('Descanso terminado. ¡A por otro!');set('w')}
+ if(Notification?.permission==='granted')new Notification(mode==='w'?'¡A concentrarse!':'¡Hora de descansar!');return}draw()}
+$('go').onclick=()=>{if(run){run=false;clearInterval(tick)}else{run=true;end=Date.now()+left*1000;tick=setInterval(step,250);if(window.Notification&&Notification.permission==='default')Notification.requestPermission()}draw()};
+$('rs').onclick=()=>set(mode);
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>set(b.dataset.m));
+draw();
+</script>
+</body>
+</html>

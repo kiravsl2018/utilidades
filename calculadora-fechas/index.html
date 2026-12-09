@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcular días entre dos fechas, días laborables y sumar días | Calculadora de fechas</title>
+<meta name="description" content="Calcula cuántos días hay entre dos fechas, cuántos son laborables, suma o resta días a una fecha y crea cuentas atrás para vacaciones o eventos. Gratis y al instante.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/calculadora-fechas/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Calcular días entre dos fechas, días laborables y sumar días | Calculadora de fechas">
+<meta property="og:description" content="Calcula cuántos días hay entre dos fechas, cuántos son laborables, suma o resta días a una fecha y crea cuentas atrás para vacaciones o eventos. Gratis y al instante.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/calculadora-fechas/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2b59c3">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📅</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculadora de fechas", "url": "https://kiravsl2018.github.io/utilidades/calculadora-fechas/", "description": "Calcula cuántos días hay entre dos fechas, cuántos son laborables, suma o resta días a una fecha y crea cuentas atrás para vacaciones o eventos. Gratis y al instante.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Productividad y día a día", "item": "https://kiravsl2018.github.io/utilidades/#dia-a-dia"}, {"@type": "ListItem", "position": 3, "name": "Calculadora de fechas", "item": "https://kiravsl2018.github.io/utilidades/calculadora-fechas/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se calculan los días entre dos fechas?", "acceptedAnswer": {"@type": "Answer", "text": "Se cuentan los días naturales desde la primera fecha hasta la segunda sin incluir el último día. Si marcas «Incluir el último día», se suma uno, que es lo habitual en contratos o reservas."}}, {"@type": "Question", "name": "¿Los días laborables tienen en cuenta los festivos?", "acceptedAnswer": {"@type": "Answer", "text": "No. Cuenta de lunes a viernes. Como los festivos cambian según la comunidad autónoma y el municipio, réstalos a mano si los hay en ese periodo."}}, {"@type": "Question", "name": "¿Se guardan mis cuentas atrás?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en tu navegador. Cada vez que entres verás cuántos días faltan."}}]}]}</script>
+<style>.cd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.cd b{font-size:22px;color:var(--acc)}</style>
+</head>
+<body style="--acc:#2b59c3">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#dia-a-dia">Productividad y día a día</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#dia-a-dia">Productividad y día a día</a> › Calculadora de fechas</nav>
+<h1>Calculadora de fechas</h1>
+<p class="lead">Días entre dos fechas, días laborables, sumar o restar días y tus cuentas atrás guardadas.</p>
+<div class="cols">
+<section class="card stack"><h2>Días entre dos fechas</h2><div class="row"><label style="flex:1">Desde<input type="date" id="a"></label><label style="flex:1">Hasta<input type="date" id="b"></label></div>
+<label class="row" style="font-weight:500"><input type="checkbox" id="inc" style="width:18px;height:18px">Incluir el último día</label>
+<div class="big" id="dd">0</div><p class="muted" id="dx"></p></section>
+<section class="card stack"><h2>Sumar o restar días</h2><label>Fecha de partida<input type="date" id="c"></label><div class="row"><select id="op" style="max-width:110px" aria-label="Operación"><option value="1">Sumar</option><option value="-1">Restar</option></select><input type="number" id="n" value="30" aria-label="Cantidad"><select id="u" aria-label="Unidad"><option value="d">días naturales</option><option value="l">días laborables</option><option value="w">semanas</option><option value="m">meses</option></select></div>
+<div class="big" id="rs" style="font-size:clamp(26px,5vw,36px)"></div></section>
+</div>
+<section class="card" style="margin-top:14px"><h2>⏳ Mis cuentas atrás</h2><form class="row" id="cf" style="margin:10px 0"><input id="cn" placeholder="Ej.: Vacaciones" maxlength="40" required aria-label="Nombre"><input type="date" id="cdt" required style="max-width:190px" aria-label="Fecha"><button class="btn">Añadir</button></form><div id="cl"></div></section>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de productividad y día a día</h2><div class="tiles"><a class="tile" href="../mi-dia/"><span aria-hidden="true">✅</span><div><b>Mi Día</b><small>Lista de tareas diaria con tus 3 prioridades.</small></div></a><a class="tile" href="../pomodoro/"><span aria-hidden="true">🍅</span><div><b>Pomodoro</b><small>Temporizador para concentrarte por bloques.</small></div></a><a class="tile" href="../contador-palabras/"><span aria-hidden="true">🔤</span><div><b>Contador de palabras</b><small>Palabras, caracteres y límites de redes.</small></div></a><a class="tile" href="../generador-contrasenas/"><span aria-hidden="true">🔐</span><div><b>Generador de contraseñas</b><small>Contraseñas seguras y frases fáciles de recordar.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se calculan los días entre dos fechas?</summary><p>Se cuentan los días naturales desde la primera fecha hasta la segunda sin incluir el último día. Si marcas «Incluir el último día», se suma uno, que es lo habitual en contratos o reservas.</p></details><details><summary>¿Los días laborables tienen en cuenta los festivos?</summary><p>No. Cuenta de lunes a viernes. Como los festivos cambian según la comunidad autónoma y el municipio, réstalos a mano si los hay en ese periodo.</p></details><details><summary>¿Se guardan mis cuentas atrás?</summary><p>Sí, en tu navegador. Cada vez que entres verás cuántos días faltan.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+const D=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const diff=(a,b)=>Math.round((Date.UTC(b.getFullYear(),b.getMonth(),b.getDate())-Date.UTC(a.getFullYear(),a.getMonth(),a.getDate()))/864e5);
+const long=d=>d.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const t=today();$('a').value=t;const nx=new Date();nx.setMonth(nx.getMonth()+1);$('b').value=iso(nx);$('c').value=t;
+function f1(){if(!$('a').value||!$('b').value)return;let a=D($('a').value),b=D($('b').value);if(b<a)[a,b]=[b,a];
+ let n=diff(a,b)+($('inc').checked?1:0),lab=0;const x=new Date(a);const end=diff(a,b)+($('inc').checked?1:0);for(let i=0;i<end;i++){const w=x.getDay();if(w&&w<6)lab++;x.setDate(x.getDate()+1)}
+ $('dd').textContent=n.toLocaleString('es-ES')+(n===1?' día':' días');
+ $('dx').textContent=`${lab} laborables (lunes a viernes, sin contar festivos) · ${Math.floor(n/7)} semanas y ${n%7} días · ${(n/30.44).toLocaleString('es-ES',{maximumFractionDigits:1})} meses`}
+function f2(){if(!$('c').value)return;const d=D($('c').value),k=+$('op').value,n=+$('n').value||0,u=$('u').value;
+ if(u==='d')d.setDate(d.getDate()+k*n);else if(u==='w')d.setDate(d.getDate()+k*n*7);else if(u==='m')d.setMonth(d.getMonth()+k*n);else{let c=0;while(c<n){d.setDate(d.getDate()+k);const w=d.getDay();if(w&&w<6)c++}}
+ $('rs').textContent=long(d)}
+let cds=store.get('countdowns',[]);
+function f3(){const now=D(today());cds.sort((x,y)=>x.d.localeCompare(y.d));$('cl').innerHTML=cds.length?cds.map((c,i)=>{const n=diff(now,D(c.d));return `<div class="cd"><span><b>${n>0?n:n===0?'¡Hoy!':'✔'}</b> ${n>0?(n===1?'día':'días'):''} para <strong>${esc(c.n)}</strong><br><small class="muted">${long(D(c.d))}</small></span><button class="x" data-i="${i}" aria-label="Borrar ${esc(c.n)}">✕</button></div>`}).join(''):'<p class="empty">Añade tus vacaciones, un cumpleaños o un examen.</p>';
+ $('cl').querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{cds.splice(b.dataset.i,1);store.set('countdowns',cds);f3()})}
+$('cf').onsubmit=e=>{e.preventDefault();cds.push({n:$('cn').value.trim(),d:$('cdt').value});store.set('countdowns',cds);$('cn').value='';f3()};
+['a','b','inc'].forEach(i=>$(i).addEventListener('input',f1));['c','op','n','u'].forEach(i=>$(i).addEventListener('input',f2));f1();f2();f3();
+</script>
+</body>
+</html>

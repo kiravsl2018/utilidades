@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Control de gastos mensual gratis y sin registro | Gastos del mes</title>
+<meta name="description" content="Apunta tus gastos en 5 segundos, ponte un presupuesto y mira en qué se va tu dinero cada mes por categorías. Gratis, sin registro y sin conectar el banco. Exporta a Excel.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/gastos-del-mes/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Control de gastos mensual gratis y sin registro | Gastos del mes">
+<meta property="og:description" content="Apunta tus gastos en 5 segundos, ponte un presupuesto y mira en qué se va tu dinero cada mes por categorías. Gratis, sin registro y sin conectar el banco. Exporta a Excel.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/gastos-del-mes/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1d7a4f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Gastos del mes", "url": "https://kiravsl2018.github.io/utilidades/gastos-del-mes/", "description": "Apunta tus gastos en 5 segundos, ponte un presupuesto y mira en qué se va tu dinero cada mes por categorías. Gratis, sin registro y sin conectar el banco. Exporta a Excel.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Dinero y finanzas", "item": "https://kiravsl2018.github.io/utilidades/#dinero"}, {"@type": "ListItem", "position": 3, "name": "Gastos del mes", "item": "https://kiravsl2018.github.io/utilidades/gastos-del-mes/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Necesito conectar mi banco?", "acceptedAnswer": {"@type": "Answer", "text": "No. Apuntas los gastos tú, lo que además te hace más consciente de lo que gastas. No hace falta dar datos bancarios ni registrarse."}}, {"@type": "Question", "name": "¿Dónde se guardan mis gastos?", "acceptedAnswer": {"@type": "Answer", "text": "En el almacenamiento de tu navegador, solo en ese dispositivo. Para tener una copia, usa «Exportar a Excel». Si borras los datos del navegador, se pierden."}}, {"@type": "Question", "name": "¿Cómo funciona el presupuesto diario?", "acceptedAnswer": {"@type": "Answer", "text": "Resta lo gastado a tu presupuesto del mes y lo divide entre los días que quedan. Así sabes cuánto puedes gastar al día sin pasarte."}}]}]}</script>
+<style>.bars div{display:grid;grid-template-columns:120px 1fr 80px;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.bars i{display:block;height:12px;border-radius:6px;background:var(--acc)}.bars em{font-style:normal;text-align:right;font-weight:600}
+.bud{height:14px;border-radius:9px;background:var(--bg);overflow:hidden;margin:8px 0}.bud i{display:block;height:100%;background:var(--acc)}
+.exp{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.exp span{flex:1;min-width:0;overflow-wrap:anywhere}.exp b{white-space:nowrap}
+.mnav{display:flex;align-items:center;gap:8px}.mnav h2{min-width:170px;text-align:center}
+@media(max-width:500px){.bars div{grid-template-columns:90px 1fr 70px}}</style>
+</head>
+<body style="--acc:#1d7a4f">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#dinero">Dinero y finanzas</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#dinero">Dinero y finanzas</a> › Gastos del mes</nav>
+<h1>Control de gastos del mes</h1>
+<p class="lead">Apunta cada gasto en 5 segundos. Al final de mes sabrás exactamente a dónde se fue tu dinero.</p>
+<div class="cols">
+<form class="card stack" id="f"><h2>Nuevo gasto</h2><div class="row"><input type="number" id="am" step="0.01" min="0.01" placeholder="Importe €" required inputmode="decimal" aria-label="Importe" style="font-size:22px;font-weight:700"></div>
+<div class="chips" id="cats" role="group" aria-label="Categoría"></div><input id="no" placeholder="Nota (opcional)" maxlength="60" aria-label="Nota"><div class="row"><input type="date" id="dt" aria-label="Fecha"><button class="btn">Guardar gasto</button></div></form>
+<section class="card"><div class="mnav"><button class="btn ghost sm" id="pv" type="button" aria-label="Mes anterior">‹</button><h2 id="mt"></h2><button class="btn ghost sm" id="nx" type="button" aria-label="Mes siguiente">›</button></div>
+<div class="big" id="tot" style="margin-top:10px">0 €</div><p class="muted" id="sub"></p>
+<div class="bud" aria-hidden="true"><i id="bb"></i></div><div class="row"><label for="bg" style="margin:0;font-weight:500">Presupuesto mensual</label><input type="number" id="bg" min="0" step="10" placeholder="Ej.: 900" style="max-width:130px"></div></section>
+</div>
+<div class="cols" style="margin-top:14px"><section class="card"><h2>Por categoría</h2><div class="bars" id="bars"></div></section>
+<section class="card"><h2>Movimientos</h2><div id="ls"></div><button class="btn ghost sm" id="csv" type="button" style="margin-top:12px">⬇ Exportar a Excel (CSV)</button></section></div>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de dinero y finanzas</h2><div class="tiles"><a class="tile" href="../dividir-gastos/"><span aria-hidden="true">🤝</span><div><b>Dividir gastos</b><small>Quién debe a quién en viajes y cenas.</small></div></a><a class="tile" href="../calculadora-porcentajes/"><span aria-hidden="true">➗</span><div><b>Porcentajes e IVA</b><small>IVA, descuentos y porcentajes sin errores.</small></div></a><a class="tile" href="../calculadora-prestamo/"><span aria-hidden="true">🏦</span><div><b>Cuota de préstamo</b><small>Cuota mensual de hipoteca o préstamo e intereses.</small></div></a><a class="tile" href="../horas-de-vida/"><span aria-hidden="true">⏳</span><div><b>Horas de Vida</b><small>Cuántas horas de trabajo te cuesta lo que compras.</small></div></a><a class="tile" href="../suscripcionometro/"><span aria-hidden="true">💸</span><div><b>Suscripcionómetro</b><small>Lo que pagas al año en suscripciones.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Necesito conectar mi banco?</summary><p>No. Apuntas los gastos tú, lo que además te hace más consciente de lo que gastas. No hace falta dar datos bancarios ni registrarse.</p></details><details><summary>¿Dónde se guardan mis gastos?</summary><p>En el almacenamiento de tu navegador, solo en ese dispositivo. Para tener una copia, usa «Exportar a Excel». Si borras los datos del navegador, se pierden.</p></details><details><summary>¿Cómo funciona el presupuesto diario?</summary><p>Resta lo gastado a tu presupuesto del mes y lo divide entre los días que quedan. Así sabes cuánto puedes gastar al día sin pasarte.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+const CATS=[['🛒','Súper'],['🏠','Casa'],['🚗','Transporte'],['🍽️','Comer fuera'],['🎉','Ocio'],['👕','Ropa'],['💊','Salud'],['📱','Suscripciones'],['🎁','Regalos'],['📦','Otros']];
+let ex=store.get('gastos',[]),cat='Súper',budget=store.get('gastos_bud',''),view=today().slice(0,7);$('dt').value=today();$('bg').value=budget;
+$('cats').innerHTML=CATS.map(([e,n])=>`<button type="button" class="chip" data-c="${n}">${e} ${n}</button>`).join('');
+const sc=()=>document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat));
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{cat=b.dataset.c;sc()});sc();
+function draw(){const [y,m]=view.split('-').map(Number);{const s=new Date(y,m-1,1).toLocaleDateString("es-ES",{month:"long",year:"numeric"});$("mt").textContent=s[0].toUpperCase()+s.slice(1)}
+ const l=ex.filter(x=>x.d.startsWith(view)).sort((a,b)=>b.d.localeCompare(a.d)),t=l.reduce((a,x)=>a+x.a,0);$('tot').textContent=eur(t);
+ const days=new Date(y,m,0).getDate(),isNow=view===today().slice(0,7),dn=isNow?new Date().getDate():days;
+ $('sub').textContent=`${l.length} gastos · ${eur(t/dn)} al día`+(isNow&&budget?` · te quedan ${eur(budget-t)} para ${days-dn+1} días (${eur(Math.max(0,budget-t)/(days-dn+1))}/día)`:'');
+ $('bb').style.width=budget?Math.min(100,t/budget*100)+'%':'0';$('bb').style.background=budget&&t>budget?'#c0392b':'';
+ const by={};l.forEach(x=>by[x.c]=(by[x.c]||0)+x.a);const mx=Math.max(...Object.values(by),1);
+ $('bars').innerHTML=Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([c,v])=>`<div><span>${CATS.find(x=>x[1]===c)?.[0]||''} ${c}</span><i style="width:${v/mx*100}%"></i><em>${eur(v,0)}</em></div>`).join('')||'<p class="empty">Sin gastos este mes</p>';
+ $('ls').innerHTML=l.slice(0,60).map(x=>`<div class="exp"><span>${CATS.find(c=>c[1]===x.c)?.[0]||''} ${esc(x.n||x.c)}<br><small class="muted">${x.d.split('-').reverse().join('/')}</small></span><b>${eur(x.a)}</b><button class="x" data-id="${x.id}" aria-label="Borrar gasto">✕</button></div>`).join('')||'<p class="empty">Apunta tu primer gasto 👈</p>';
+ $('ls').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{if(confirm('¿Borrar este gasto?')){ex=ex.filter(x=>x.id!=b.dataset.id);store.set('gastos',ex);draw()}})}
+$('f').onsubmit=e=>{e.preventDefault();ex.push({id:Date.now(),a:+$('am').value,c:cat,n:$('no').value.trim(),d:$('dt').value||today()});store.set('gastos',ex);view=($('dt').value||today()).slice(0,7);$('am').value='';$('no').value='';toast('Gasto guardado');draw();$('am').focus()};
+$('bg').oninput=()=>{budget=+$('bg').value||'';store.set('gastos_bud',budget);draw()};
+const mv=k=>{const [y,m]=view.split('-').map(Number),d=new Date(y,m-1+k,1);view=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');draw()};$('pv').onclick=()=>mv(-1);$('nx').onclick=()=>mv(1);
+$('csv').onclick=()=>{const rows=[['Fecha','Categoría','Nota','Importe']].concat(ex.sort((a,b)=>a.d.localeCompare(b.d)).map(x=>[x.d,x.c,(x.n||'').replace(/;/g,','),String(x.a).replace('.',',')]));
+ const b=new Blob(['﻿'+rows.map(r=>r.join(';')).join('\n')],{type:'text/csv'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='gastos.csv';a.click()};
+draw();
+</script>
+</body>
+</html>

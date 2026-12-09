@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contador de palabras y caracteres online gratis (con y sin espacios)</title>
+<meta name="description" content="Cuenta palabras, caracteres con y sin espacios, frases y párrafos al instante. Calcula el tiempo de lectura y comprueba los límites de X, Instagram, LinkedIn o Google.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/contador-palabras/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Contador de palabras y caracteres online gratis (con y sin espacios)">
+<meta property="og:description" content="Cuenta palabras, caracteres con y sin espacios, frases y párrafos al instante. Calcula el tiempo de lectura y comprueba los límites de X, Instagram, LinkedIn o Google.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/contador-palabras/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2b59c3">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔤</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Contador de palabras", "url": "https://kiravsl2018.github.io/utilidades/contador-palabras/", "description": "Cuenta palabras, caracteres con y sin espacios, frases y párrafos al instante. Calcula el tiempo de lectura y comprueba los límites de X, Instagram, LinkedIn o Google.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Productividad y día a día", "item": "https://kiravsl2018.github.io/utilidades/#dia-a-dia"}, {"@type": "ListItem", "position": 3, "name": "Contador de palabras", "item": "https://kiravsl2018.github.io/utilidades/contador-palabras/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se cuentan las palabras?", "acceptedAnswer": {"@type": "Answer", "text": "Cuenta como palabra cada grupo de letras o números separados por espacios o signos. Las palabras con guion o apóstrofo cuentan como una."}}, {"@type": "Question", "name": "¿Cuántos caracteres caben en una meta description?", "acceptedAnswer": {"@type": "Answer", "text": "Google suele mostrar entre 150 y 160 caracteres en ordenador. Por eso usamos 155 como referencia; en móvil puede cortarse antes."}}, {"@type": "Question", "name": "¿Cuánto se tarda en leer 1.000 palabras?", "acceptedAnswer": {"@type": "Answer", "text": "Unos 4 o 5 minutos. Calculamos el tiempo de lectura con una media de 230 palabras por minuto, la habitual en lectura silenciosa de un adulto."}}]}]}</script>
+<style>.lim{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin-top:14px}
+.lim div{background:var(--bg);border-radius:10px;padding:8px 10px;font-size:14px}.lim b{float:right}.lim .over b{color:#c0392b}
+.lim i{display:block;height:4px;border-radius:4px;background:var(--line);margin-top:6px;overflow:hidden}.lim i s{display:block;height:100%;background:var(--acc)}.lim .over i s{background:#c0392b}</style>
+</head>
+<body style="--acc:#2b59c3">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#dia-a-dia">Productividad y día a día</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#dia-a-dia">Productividad y día a día</a> › Contador de palabras</nav>
+<h1>Contador de palabras y caracteres</h1>
+<p class="lead">Pega o escribe tu texto. Todo se cuenta al momento, también el tiempo de lectura y si cabe en cada red social.</p>
+<section class="card"><label for="tx">Tu texto</label><textarea id="tx" rows="9" placeholder="Escribe o pega aquí tu texto…"></textarea>
+<div class="row" style="margin-top:10px"><button class="btn ghost sm" data-c="up" type="button">MAYÚSCULAS</button><button class="btn ghost sm" data-c="low" type="button">minúsculas</button><button class="btn ghost sm" data-c="cap" type="button">Tipo Título</button><button class="btn ghost sm" data-c="sen" type="button">Tipo oración</button><button class="btn ghost sm" data-c="sp" type="button">Quitar espacios dobles</button><button class="btn ghost sm" id="cp" type="button">Copiar</button><button class="btn ghost sm" id="cl" type="button">Borrar</button></div></section>
+<section class="stats" style="margin-top:14px" aria-live="polite"><div class="stat"><b id="w">0</b><small>palabras</small></div><div class="stat"><b id="c">0</b><small>caracteres</small></div><div class="stat"><b id="cn">0</b><small>sin espacios</small></div><div class="stat"><b id="s">0</b><small>frases</small></div><div class="stat"><b id="p">0</b><small>párrafos</small></div><div class="stat"><b id="r">0 min</b><small>de lectura</small></div></section>
+<section class="card" style="margin-top:14px"><h2>¿Cabe?</h2><div class="lim" id="lim"></div></section>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de productividad y día a día</h2><div class="tiles"><a class="tile" href="../mi-dia/"><span aria-hidden="true">✅</span><div><b>Mi Día</b><small>Lista de tareas diaria con tus 3 prioridades.</small></div></a><a class="tile" href="../pomodoro/"><span aria-hidden="true">🍅</span><div><b>Pomodoro</b><small>Temporizador para concentrarte por bloques.</small></div></a><a class="tile" href="../generador-contrasenas/"><span aria-hidden="true">🔐</span><div><b>Generador de contraseñas</b><small>Contraseñas seguras y frases fáciles de recordar.</small></div></a><a class="tile" href="../calculadora-fechas/"><span aria-hidden="true">📅</span><div><b>Calculadora de fechas</b><small>Días entre fechas, laborables y cuentas atrás.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se cuentan las palabras?</summary><p>Cuenta como palabra cada grupo de letras o números separados por espacios o signos. Las palabras con guion o apóstrofo cuentan como una.</p></details><details><summary>¿Cuántos caracteres caben en una meta description?</summary><p>Google suele mostrar entre 150 y 160 caracteres en ordenador. Por eso usamos 155 como referencia; en móvil puede cortarse antes.</p></details><details><summary>¿Cuánto se tarda en leer 1.000 palabras?</summary><p>Unos 4 o 5 minutos. Calculamos el tiempo de lectura con una media de 230 palabras por minuto, la habitual en lectura silenciosa de un adulto.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+const L=[['Post de X',280],['Meta description',155],['Título SEO',60],['Instagram',2200],['LinkedIn',3000],['SMS',160],['Bio de Instagram',150],['YouTube título',100]];
+const tx=$('tx');tx.value=store.get('words','');
+function upd(){const t=tx.value,ch=[...t].length,w=(t.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)||[]).length;
+ $('w').textContent=w.toLocaleString('es-ES');$('c').textContent=ch.toLocaleString('es-ES');$('cn').textContent=[...t.replace(/\s/g,'')].length.toLocaleString('es-ES');
+ $('s').textContent=(t.match(/[^.!?…]+[.!?…]+|[^.!?…]+$/g)||[]).filter(x=>x.trim()).length;$('p').textContent=t.split(/\n\s*\n/).filter(x=>x.trim()).length;
+ const m=w/230;$('r').textContent=m<1?Math.ceil(m*60)+' s':Math.round(m)+' min';
+ $('lim').innerHTML=L.map(([n,l])=>`<div class="${ch>l?'over':''}">${n}<b>${ch}/${l}</b><i><s style="width:${Math.min(100,ch/l*100)}%"></s></i></div>`).join('');store.set('words',t)}
+const C={up:t=>t.toLocaleUpperCase('es'),low:t=>t.toLocaleLowerCase('es'),cap:t=>t.toLocaleLowerCase('es').replace(/(^|\s)(\p{L})/gu,(a,b,c)=>b+c.toLocaleUpperCase('es')),sen:t=>t.toLocaleLowerCase('es').replace(/(^\s*|[.!?]\s+)(\p{L})/gu,(a,b,c)=>b+c.toLocaleUpperCase('es')),sp:t=>t.replace(/[ \t]+/g,' ').replace(/ *\n */g,'\n')};
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{tx.value=C[b.dataset.c](tx.value);upd()});
+$('cp').onclick=()=>copy(tx.value,'Texto copiado');$('cl').onclick=()=>{tx.value='';upd();tx.focus()};
+tx.oninput=upd;upd();
+</script>
+</body>
+</html>

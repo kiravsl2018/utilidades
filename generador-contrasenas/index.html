@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generador de contraseñas seguras online gratis | Aleatorias y fáciles de recordar</title>
+<meta name="description" content="Crea contraseñas seguras al instante con el generador criptográfico de tu navegador. Elige longitud y símbolos o genera una frase de contraseña fácil de recordar. Nada se envía a internet.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/generador-contrasenas/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Generador de contraseñas seguras online gratis | Aleatorias y fáciles de recordar">
+<meta property="og:description" content="Crea contraseñas seguras al instante con el generador criptográfico de tu navegador. Elige longitud y símbolos o genera una frase de contraseña fácil de recordar. Nada se envía a internet.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/generador-contrasenas/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2b59c3">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔐</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Generador de contraseñas", "url": "https://kiravsl2018.github.io/utilidades/generador-contrasenas/", "description": "Crea contraseñas seguras al instante con el generador criptográfico de tu navegador. Elige longitud y símbolos o genera una frase de contraseña fácil de recordar. Nada se envía a internet.", "applicationCategory": "SecurityApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Productividad y día a día", "item": "https://kiravsl2018.github.io/utilidades/#dia-a-dia"}, {"@type": "ListItem", "position": 3, "name": "Generador de contraseñas", "item": "https://kiravsl2018.github.io/utilidades/generador-contrasenas/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es seguro generar contraseñas en una web?", "acceptedAnswer": {"@type": "Answer", "text": "Aquí sí: se crean con crypto.getRandomValues, el generador criptográfico de tu navegador, y no se envían a ningún servidor ni se guardan. Puedes incluso usarla sin conexión."}}, {"@type": "Question", "name": "¿Qué longitud debe tener una contraseña segura?", "acceptedAnswer": {"@type": "Answer", "text": "Al menos 12 caracteres combinando letras, números y símbolos, o una frase de 4 o más palabras al azar. Lo más importante es no repetir la misma contraseña en varios sitios."}}, {"@type": "Question", "name": "¿Qué es una frase de contraseña?", "acceptedAnswer": {"@type": "Answer", "text": "Varias palabras al azar unidas, como «Faro-trigo-nube-lince42». Son largas, difíciles de adivinar y mucho más fáciles de recordar que una mezcla de símbolos."}}]}]}</script>
+<style>.pw{font-family:ui-monospace,Consolas,monospace;font-size:clamp(20px,4vw,28px);background:var(--bg);border-radius:12px;padding:16px;overflow-wrap:anywhere;min-height:64px}
+.meter{height:8px;border-radius:9px;background:var(--bg);overflow:hidden;margin:10px 0 4px}.meter i{display:block;height:100%;width:0;transition:width .3s}
+.opt{display:flex;align-items:center;gap:8px;font-weight:500}.opt input{width:20px;height:20px;accent-color:var(--acc)}
+input[type=range]{padding:0;border:0;accent-color:var(--acc)}</style>
+</head>
+<body style="--acc:#2b59c3">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#dia-a-dia">Productividad y día a día</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#dia-a-dia">Productividad y día a día</a> › Generador de contraseñas</nav>
+<h1>Generador de contraseñas seguras</h1>
+<p class="lead">Se generan en tu dispositivo con el generador criptográfico del navegador. Nunca viajan por internet.</p>
+<section class="card"><div class="chips" role="group" aria-label="Tipo"><button class="chip" data-t="r" aria-pressed="true">Aleatoria</button><button class="chip" data-t="f" aria-pressed="false">Frase fácil de recordar</button></div>
+<div class="pw" id="pw" aria-live="polite" style="margin-top:14px"></div><div class="meter" aria-hidden="true"><i id="mt"></i></div><p class="muted" id="sv" style="font-size:14px"></p>
+<div class="row" style="margin-top:12px"><button class="btn" id="cp" type="button">Copiar</button><button class="btn ghost" id="gn" type="button">↻ Otra</button></div></section>
+<section class="card" style="margin-top:14px" id="ro"><label for="ln">Longitud: <span id="lv"></span></label><input type="range" id="ln" min="8" max="64" value="16">
+<div class="stats" style="margin-top:10px"><label class="opt"><input type="checkbox" id="oU" checked>Mayúsculas</label><label class="opt"><input type="checkbox" id="oL" checked>Minúsculas</label><label class="opt"><input type="checkbox" id="oN" checked>Números</label><label class="opt"><input type="checkbox" id="oS" checked>Símbolos</label><label class="opt"><input type="checkbox" id="oA">Sin caracteres parecidos (O/0, l/1)</label></div></section>
+<section class="card" style="margin-top:14px" id="fo" hidden><label for="wn">Palabras: <span id="wv"></span></label><input type="range" id="wn" min="3" max="8" value="4"></section>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de productividad y día a día</h2><div class="tiles"><a class="tile" href="../mi-dia/"><span aria-hidden="true">✅</span><div><b>Mi Día</b><small>Lista de tareas diaria con tus 3 prioridades.</small></div></a><a class="tile" href="../pomodoro/"><span aria-hidden="true">🍅</span><div><b>Pomodoro</b><small>Temporizador para concentrarte por bloques.</small></div></a><a class="tile" href="../contador-palabras/"><span aria-hidden="true">🔤</span><div><b>Contador de palabras</b><small>Palabras, caracteres y límites de redes.</small></div></a><a class="tile" href="../calculadora-fechas/"><span aria-hidden="true">📅</span><div><b>Calculadora de fechas</b><small>Días entre fechas, laborables y cuentas atrás.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Es seguro generar contraseñas en una web?</summary><p>Aquí sí: se crean con crypto.getRandomValues, el generador criptográfico de tu navegador, y no se envían a ningún servidor ni se guardan. Puedes incluso usarla sin conexión.</p></details><details><summary>¿Qué longitud debe tener una contraseña segura?</summary><p>Al menos 12 caracteres combinando letras, números y símbolos, o una frase de 4 o más palabras al azar. Lo más importante es no repetir la misma contraseña en varios sitios.</p></details><details><summary>¿Qué es una frase de contraseña?</summary><p>Varias palabras al azar unidas, como «Faro-trigo-nube-lince42». Son largas, difíciles de adivinar y mucho más fáciles de recordar que una mezcla de símbolos.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+const W='abeja agua ajo alba alga alma ancla arco arena arpa aura avena azul balsa barco baya bosque brisa bruma buzo cabra cacao calma cama canoa caoba carpa casa cebra cedro cielo cisne clavo cobre cofre cohete colina cometa coral cuerda dado delfin diente duna eco enano faro feria fiesta flor foca fresa fuego gaita gallo gato globo gorra grano grillo guante haba hada helado hielo higo hoja huevo humo isla jarra jirafa joya lago lana lapiz lava leche lento libro lima lince lirio lobo loro luna llave lluvia mango manta mapa mar marco melon menta mesa miel mina mono monte mora muro nave niebla nido nieve noche nube nuez ola oliva olmo oro oso otoño pala palma pan papel pato pera perla pez piano pino pinza playa plaza pluma polvo pomelo puente pulpo queso radio rama rana rayo red reloj rio roble roca rosa rueda sal salsa selva seta silla sol sopa taza te tela tigre tinta tomate toro torre trigo trueno tubo uva vaca vela verde vino violin volcan yate yema yeso zorro'.split(' ');
+let type='r';const rnd=n=>{const a=new Uint32Array(1),lim=Math.floor(4294967296/n)*n;do crypto.getRandomValues(a);while(a[0]>=lim);return a[0]%n};
+function gen(){let p,bits;
+ if(type==='r'){let U='ABCDEFGHIJKLMNOPQRSTUVWXYZ',L='abcdefghijklmnopqrstuvwxyz',N='0123456789',S='!@#$%&*?-_=+.';
+  if($('oA').checked){U=U.replace(/[IO]/g,'');L=L.replace(/[lo]/g,'');N=N.replace(/[01]/g,'')}
+  const sets=[[$('oU'),U],[$('oL'),L],[$('oN'),N],[$('oS'),S]].filter(x=>x[0].checked).map(x=>x[1]);if(!sets.length){$('oL').checked=true;return gen()}
+  const all=sets.join(''),n=+$('ln').value;let a=sets.map(s=>s[rnd(s.length)]);while(a.length<n)a.push(all[rnd(all.length)]);
+  for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}p=a.join('');bits=n*Math.log2(all.length)}
+ else{const n=+$('wn').value,w=[];for(let i=0;i<n;i++)w.push(W[rnd(W.length)]);const ci=rnd(n);w[ci]=w[ci].charAt(0).toUpperCase()+w[ci].slice(1);p=w.join('-')+rnd(100);bits=n*Math.log2(W.length)+6.6}
+ $('pw').textContent=p;const lv=bits<50?['Débil','#c0392b',25]:bits<70?['Aceptable','#d68910',55]:bits<100?['Fuerte','#1d7a4f',80]:['Muy fuerte','#1d7a4f',100];
+ $('mt').style.width=lv[2]+'%';$('mt').style.background=lv[1];
+ const yrs=Math.pow(2,bits-1)/1e10/31557600;$('sv').textContent=`${lv[0]} · ${Math.round(bits)} bits · ${yrs>1e6?'millones de años':yrs>1?Math.round(yrs).toLocaleString('es-ES')+' años':'menos de un año'} para adivinarla a 10.000 millones de intentos por segundo`}
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{type=b.dataset.t;document.querySelectorAll('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('ro').hidden=type!=='r';$('fo').hidden=type==='r';gen()});
+['ln','wn','oU','oL','oN','oS','oA'].forEach(id=>$(id).addEventListener('input',()=>{$('lv').textContent=$('ln').value;$('wv').textContent=$('wn').value;gen()}));
+$('gn').onclick=gen;$('cp').onclick=()=>copy($('pw').textContent,'Contraseña copiada');
+$('lv').textContent=$('ln').value;$('wv').textContent=$('wn').value;gen();
+</script>
+</body>
+</html>

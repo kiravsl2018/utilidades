@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajustar recetas a más o menos personas | Calculadora de ingredientes y equivalencias</title>
+<meta name="description" content="Pega los ingredientes de cualquier receta y recalcula las cantidades para el número de personas que quieras. Incluye equivalencias de tazas y cucharadas a gramos y mililitros.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/ajustar-recetas/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Ajustar recetas a más o menos personas | Calculadora de ingredientes y equivalencias">
+<meta property="og:description" content="Pega los ingredientes de cualquier receta y recalcula las cantidades para el número de personas que quieras. Incluye equivalencias de tazas y cucharadas a gramos y mililitros.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/ajustar-recetas/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#b8641c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍳</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Ajustar recetas", "url": "https://kiravsl2018.github.io/utilidades/ajustar-recetas/", "description": "Pega los ingredientes de cualquier receta y recalcula las cantidades para el número de personas que quieras. Incluye equivalencias de tazas y cucharadas a gramos y mililitros.", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Casa y cocina", "item": "https://kiravsl2018.github.io/utilidades/#casa"}, {"@type": "ListItem", "position": 3, "name": "Ajustar recetas", "item": "https://kiravsl2018.github.io/utilidades/ajustar-recetas/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se adapta una receta a más personas?", "acceptedAnswer": {"@type": "Answer", "text": "Se multiplican todas las cantidades por el número de personas que quieres dividido entre las personas de la receta original. Para pasar de 4 a 6, por 1,5."}}, {"@type": "Question", "name": "¿Hay que cambiar también el tiempo de horno?", "acceptedAnswer": {"@type": "Answer", "text": "No se escala igual que los ingredientes. Un molde más grande suele necesitar algo más de tiempo y un poco menos de temperatura. Vigila el horneado la primera vez."}}, {"@type": "Question", "name": "¿Cuántos gramos tiene una taza?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del ingrediente: una taza (240 ml) de harina pesa unos 125 g y una de azúcar unos 200 g. Consulta la tabla de equivalencias."}}]}]}</script>
+<style>.out{white-space:pre-wrap;background:var(--bg);border-radius:12px;padding:14px;min-height:140px;font-size:16px;line-height:1.7}.out b{color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:15px}td{padding:7px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:600}</style>
+</head>
+<body style="--acc:#b8641c">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#casa">Casa y cocina</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#casa">Casa y cocina</a> › Ajustar recetas</nav>
+<h1>Ajustar una receta a más o menos personas</h1>
+<p class="lead">Pega los ingredientes, di para cuántos era y para cuántos la quieres. Las cantidades se recalculan solas.</p>
+<div class="cols"><section class="card stack"><label for="tx">Ingredientes (uno por línea)</label><textarea id="tx" rows="9"></textarea>
+<div class="row"><label style="flex:1">Era para<input type="number" id="a" value="4" min="1"></label><label style="flex:1">La quiero para<input type="number" id="b" value="6" min="1"></label></div>
+<div class="chips"><button class="chip" data-k="0.5" type="button">La mitad</button><button class="chip" data-k="2" type="button">El doble</button><button class="chip" data-k="3" type="button">El triple</button></div></section>
+<section class="card"><h2>Receta ajustada</h2><div class="out" id="out" aria-live="polite" style="margin-top:10px"></div><button class="btn ghost sm" id="cp" type="button" style="margin-top:10px">Copiar</button></section></div>
+<section class="card" style="margin-top:14px"><h2>Equivalencias de cocina</h2><p class="muted" style="font-size:14px">Valores aproximados: 1 taza = 240 ml.</p><table><tbody>
+<tr><td>1 taza de harina</td><td>≈ 125 g</td></tr><tr><td>1 taza de azúcar</td><td>≈ 200 g</td></tr><tr><td>1 taza de arroz</td><td>≈ 190 g</td></tr><tr><td>1 taza de mantequilla</td><td>≈ 225 g</td></tr><tr><td>1 cucharada sopera</td><td>15 ml</td></tr><tr><td>1 cucharadita de postre</td><td>5 ml</td></tr><tr><td>1 cucharada de aceite</td><td>≈ 14 g</td></tr><tr><td>1 cucharada de azúcar</td><td>≈ 12 g</td></tr><tr><td>1 sobre de levadura química</td><td>16 g</td></tr><tr><td>1 onza (oz)</td><td>28,35 g</td></tr></tbody></table></section>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de casa y cocina</h2><div class="tiles"><a class="tile" href="../lista-compra/"><span aria-hidden="true">🛒</span><div><b>Lista de la compra</b><small>Ordenada por pasillos y fácil de compartir.</small></div></a><a class="tile" href="../planta-perfecta/"><span aria-hidden="true">🌿</span><div><b>Planta Perfecta</b><small>Test: la planta de interior ideal para tu casa.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se adapta una receta a más personas?</summary><p>Se multiplican todas las cantidades por el número de personas que quieres dividido entre las personas de la receta original. Para pasar de 4 a 6, por 1,5.</p></details><details><summary>¿Hay que cambiar también el tiempo de horno?</summary><p>No se escala igual que los ingredientes. Un molde más grande suele necesitar algo más de tiempo y un poco menos de temperatura. Vigila el horneado la primera vez.</p></details><details><summary>¿Cuántos gramos tiene una taza?</summary><p>Depende del ingrediente: una taza (240 ml) de harina pesa unos 125 g y una de azúcar unos 200 g. Consulta la tabla de equivalencias.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+const EX='500 g de harina\n250 ml de leche\n3 huevos\n1/2 cucharadita de sal\n1 sobre de levadura (16 g)\n100 g de azúcar\n1,5 cucharadas de aceite';
+$('tx').value=store.get('recipe',EX);
+const FR={'½':.5,'¼':.25,'¾':.75,'⅓':1/3,'⅔':2/3};
+const fmt=n=>{const r=Math.round(n*100)/100,w=Math.floor(r),f=r-w,map=[[.25,'¼'],[.5,'½'],[.75,'¾'],[1/3,'⅓'],[2/3,'⅔']];for(const [v,s] of map)if(Math.abs(f-v)<.02&&w<10)return (w?w+' ':'')+s;return r.toLocaleString('es-ES')};
+function scale(line,k){return line.replace(/(\d+)\s+(\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:[.,]\d+)?)|([½¼¾⅓⅔])/,(m,a,b,c,d,e,f,g)=>{let v=a?+a+ b/c:d?d/e:f?+f.replace(',','.'):FR[g];const n=v*k;const unitEggish=/huevo|diente|sobre|lata|unidad/i.test(line);return '<b>'+(unitEggish&&n>=1?String(Math.round(n*2)/2).replace('.',','):fmt(n))+'</b>'})}
+function upd(){const k=(+$('b').value||1)/(+$('a').value||1);store.set('recipe',$('tx').value);$('out').innerHTML=$('tx').value.split('\n').map(l=>l.trim()?scale(esc(l),k):'').join('\n')}
+document.querySelectorAll('[data-k]').forEach(c=>c.onclick=()=>{$('b').value=Math.max(1,Math.round(+$('a').value*+c.dataset.k*100)/100);upd()});
+['tx','a','b'].forEach(i=>$(i).addEventListener('input',upd));$('cp').onclick=()=>copy($('out').innerText,'Receta copiada');upd();
+</script>
+</body>
+</html>

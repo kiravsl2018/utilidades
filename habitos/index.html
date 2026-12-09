@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seguimiento de hábitos gratis: marca cada día y no rompas la racha</title>
+<meta name="description" content="Crea tus hábitos (beber agua, leer, hacer ejercicio…), márcalos cada día y mira tu racha y tu progreso del mes. Gratis, sin registro y funciona como una app en el móvil.">
+<link rel="canonical" href="https://kiravsl2018.github.io/utilidades/habitos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utilidades">
+<meta property="og:title" content="Seguimiento de hábitos gratis: marca cada día y no rompas la racha">
+<meta property="og:description" content="Crea tus hábitos (beber agua, leer, hacer ejercicio…), márcalos cada día y mira tu racha y tu progreso del mes. Gratis, sin registro y funciona como una app en el móvil.">
+<meta property="og:url" content="https://kiravsl2018.github.io/utilidades/habitos/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#c2417a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Rachas de hábitos", "url": "https://kiravsl2018.github.io/utilidades/habitos/", "description": "Crea tus hábitos (beber agua, leer, hacer ejercicio…), márcalos cada día y mira tu racha y tu progreso del mes. Gratis, sin registro y funciona como una app en el móvil.", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Salud y bienestar", "item": "https://kiravsl2018.github.io/utilidades/#salud"}, {"@type": "ListItem", "position": 3, "name": "Rachas de hábitos", "item": "https://kiravsl2018.github.io/utilidades/habitos/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto se tarda en crear un hábito?", "acceptedAnswer": {"@type": "Answer", "text": "Un estudio del University College de Londres (Lally y otros, 2009) encontró una media de 66 días, con mucha variación entre personas y hábitos. Saltarse un día suelto no arruinó el proceso."}}, {"@type": "Question", "name": "¿Puedo marcar días pasados?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, puedes marcar o desmarcar cualquiera de los últimos 7 días por si se te olvidó apuntarlo."}}, {"@type": "Question", "name": "¿Se guardan mis hábitos?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en tu navegador. Añade la web a la pantalla de inicio del móvil para abrirla como una app cada día."}}]}]}</script>
+<style>.hb{padding:14px 0;border-bottom:1px solid var(--line)}.hb:last-child{border:0}
+.hh{display:flex;align-items:center;gap:10px}.hh b{flex:1;font-size:17px;overflow-wrap:anywhere}.st{font-weight:800;color:var(--acc);white-space:nowrap}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}
+.day{font:inherit;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:6px 0;cursor:pointer;text-align:center;font-size:12px;color:var(--mute)}
+.day b{display:block;font-size:16px;color:var(--ink)}.day[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}.day[aria-pressed=true] b{color:#fff}
+.day.t{box-shadow:0 0 0 2px color-mix(in srgb,var(--acc) 35%,transparent)}
+.month{display:flex;gap:3px;margin-top:8px;flex-wrap:wrap}.month i{width:10px;height:10px;border-radius:3px;background:var(--line)}.month i.on{background:var(--acc)}</style>
+</head>
+<body style="--acc:#c2417a">
+<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#salud">Salud y bienestar</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#salud">Salud y bienestar</a> › Rachas de hábitos</nav>
+<h1>Rachas de hábitos</h1>
+<p class="lead">Un toque al día por hábito. Ver la racha crecer es la mejor motivación para no saltártelo.</p>
+<section class="card"><div id="hl"></div>
+<form class="row" id="f" style="margin-top:14px"><input id="hn" placeholder="Nuevo hábito (ej. leer 10 minutos)" maxlength="50" required aria-label="Nuevo hábito"><button class="btn">Añadir</button></form>
+<div class="chips" id="sug" style="margin-top:10px" aria-label="Sugerencias"></div></section>
+<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
+<section class="more"><h2>Más de salud y bienestar</h2><div class="tiles"><a class="tile" href="../calculadora-sueno/"><span aria-hidden="true">😴</span><div><b>Calculadora de sueño</b><small>A qué hora dormir para despertar descansado.</small></div></a><a class="tile" href="../respira/"><span aria-hidden="true">🫁</span><div><b>Respira</b><small>Respiración guiada para calmarte en 2 minutos.</small></div></a></div></section>
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cuánto se tarda en crear un hábito?</summary><p>Un estudio del University College de Londres (Lally y otros, 2009) encontró una media de 66 días, con mucha variación entre personas y hábitos. Saltarse un día suelto no arruinó el proceso.</p></details><details><summary>¿Puedo marcar días pasados?</summary><p>Sí, puedes marcar o desmarcar cualquiera de los últimos 7 días por si se te olvidó apuntarlo.</p></details><details><summary>¿Se guardan mis hábitos?</summary><p>Sí, en tu navegador. Añade la web a la pantalla de inicio del móvil para abrirla como una app cada día.</p></details></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<script src="../assets/app.js"></script>
+<script>
+let H=store.get('habits',null);if(!H)H=[{n:'💧 Beber 8 vasos de agua',d:[]},{n:'🚶 Caminar 30 minutos',d:[]}];const save=()=>store.set('habits',H);
+const SUG=['📖 Leer 10 minutos','🧘 Meditar 5 minutos','📵 Sin móvil en la cama','🥗 Comer fruta o verdura','🏋️ Hacer ejercicio','😴 Dormir antes de las 23:30','💸 No gastar en caprichos','✍️ Escribir un diario'];
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const ago=k=>{const d=new Date();d.setDate(d.getDate()-k);return d};
+function streak(h){let s=0,k=h.d.includes(today())?0:1;while(h.d.includes(iso(ago(k)))){s++;k++}return s}
+function draw(){$('hl').innerHTML=H.length?H.map((h,i)=>{const s=streak(h),m=[...Array(30)].map((_,k)=>`<i class="${h.d.includes(iso(ago(29-k)))?'on':''}"></i>`).join('');
+ return `<div class="hb"><div class="hh"><b>${esc(h.n)}</b><span class="st">${s?'🔥 '+s+(s===1?' día':' días'):'Empieza hoy'}</span><button class="x" data-r="${i}" aria-label="Borrar hábito ${esc(h.n)}">✕</button></div>
+ <div class="days">${[6,5,4,3,2,1,0].map(k=>{const d=ago(k),id=iso(d);return `<button class="day ${k?'':'t'}" data-h="${i}" data-d="${id}" aria-pressed="${h.d.includes(id)}" aria-label="${d.toLocaleDateString('es-ES',{weekday:'long',day:'numeric'})}">${d.toLocaleDateString('es-ES',{weekday:'short'}).slice(0,2)}<b>${d.getDate()}</b></button>`}).join('')}</div>
+ <div class="month" title="Últimos 30 días" aria-label="${h.d.filter(x=>x>=iso(ago(29))).length} de 30 días">${m}</div></div>`}).join(''):'<p class="empty">Añade tu primer hábito 👇</p>';
+ document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{const h=H[b.dataset.h],d=b.dataset.d;h.d=h.d.includes(d)?h.d.filter(x=>x!==d):[...h.d,d];save();draw();if(d===today()&&h.d.includes(d)){const s=streak(h);if(s&&s%7===0)toast('¡'+s+' días seguidos! 🔥');else toast('¡Hecho!')}});
+ document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{if(confirm('¿Borrar este hábito y su historial?')){H.splice(b.dataset.r,1);save();draw()}});
+ $('sug').innerHTML=SUG.filter(s=>!H.some(h=>h.n===s)).slice(0,5).map(s=>`<button class="chip" type="button">+ ${s}</button>`).join('');
+ $('sug').querySelectorAll('button').forEach(b=>b.onclick=()=>{H.push({n:b.textContent.slice(2),d:[]});save();draw()})}
+$('f').onsubmit=e=>{e.preventDefault();H.push({n:$('hn').value.trim(),d:[]});$('hn').value='';save();draw()};
+draw();
+</script>
+</body>
+</html>
