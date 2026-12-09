@@ -187,3 +187,4 @@ footer a{color:inherit}
 @media(max-width:860px){.L-app{padding-bottom:calc(84px + env(safe-area-inset-bottom))}.ap-tabs{left:0;right:0;bottom:0;transform:none;border-radius:0;border-width:var(--bw) 0 0;justify-content:space-around;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(0,0,0,.08)}}
 @media(min-width:861px){.L-side{background:linear-gradient(90deg,var(--top) 0 calc(250px - var(--bw)),var(--line) 0 250px,transparent 0)}.sb{box-shadow:none;background:transparent}}
 @media(max-width:860px){.sb{flex-wrap:nowrap;gap:12px}.sb .lg{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:flex}.sb .home{flex:none;white-space:nowrap}}
+.ap-home{width:auto;height:auto;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;white-space:nowrap}

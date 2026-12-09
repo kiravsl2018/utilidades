@@ -76,7 +76,7 @@ def render(t, sid, sname, siblings, faq, tiles):
     if L == "app":
         tabs = "".join(f'<a href="../{x["slug"]}/"><span aria-hidden="true">{x["emoji"]}</span><small>{e(x["name"].split()[0])}</small></a>' for x in siblings[:3])
         return f'''<div class="L-app">
-<header class="ap-bar"><div class="wrap">{logo}<a class="ap-home" href="../" aria-label="Todas las herramientas">⌂</a></div></header>
+<header class="ap-bar"><div class="wrap">{logo}<a class="ap-home" href="../">← Utilidades</a></div></header>
 <main class="wrap ap-main"><div class="ap-hero">{hero}</div>{body}{AD}{faqs}{more}</main>
 <nav class="ap-tabs" aria-label="Accesos rápidos"><a class="on" href="./" aria-current="page"><span aria-hidden="true">{emoji}</span><small>{e(t["name"].split()[0])}</small></a>{tabs}<a href="../"><span aria-hidden="true">☰</span><small>Todas</small></a></nav>{foot}</div>'''
 
