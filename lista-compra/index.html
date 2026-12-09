@@ -13,15 +13,24 @@
 <meta property="og:url" content="https://kiravsl2018.github.io/utilidades/lista-compra/">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#b8641c">
+<meta name="theme-color" content="#e8d9bf">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
 <link rel="manifest" href="../manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@400;700&display=swap">
 <link rel="stylesheet" href="../assets/app.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Lista de la compra", "url": "https://kiravsl2018.github.io/utilidades/lista-compra/", "description": "Haz la lista de la compra en segundos: se ordena sola por secciones del súper, recuerda lo que compras siempre y se comparte por WhatsApp. Gratis y sin registro.", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Casa y cocina", "item": "https://kiravsl2018.github.io/utilidades/#casa"}, {"@type": "ListItem", "position": 3, "name": "Lista de la compra", "item": "https://kiravsl2018.github.io/utilidades/lista-compra/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo sabe la sección de cada producto?", "acceptedAnswer": {"@type": "Answer", "text": "Reconoce cientos de productos habituales y los coloca en su sección (fruta, lácteos, limpieza…). Lo que no reconoce va a «Otros»."}}, {"@type": "Question", "name": "¿Puedo añadir varios productos a la vez?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Escríbelos separados por comas, por ejemplo: «leche, huevos, pan», y se añaden todos."}}, {"@type": "Question", "name": "¿Cómo la comparto con mi pareja o mi familia?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa «Compartir lista» y envíala por WhatsApp o cualquier app. Se envía solo lo que falta por comprar, ordenado por secciones."}}]}]}</script>
-<style>.grp h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin:14px 0 2px}
-.it{flex:1;min-width:0;overflow-wrap:anywhere}.addbar{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2}</style>
+<style>
+:root{--bg:#e8d9bf;--card:#fffdf7;--soft:#f6efe0;--top:#d8c5a3;--ink:#2d2a22;--mute:#6e6553;--line:#d9cdb3;--acc:#2f7d32;--bfont:Nunito,sans-serif;--hfont:'Patrick Hand',cursive;--hw:400;--r:6px;}
+body{background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1px);background-size:6px 6px}
+h1{font-size:clamp(40px,6vw,56px);letter-spacing:0}h2{font-size:28px;letter-spacing:0}.grp h3{font-family:'Patrick Hand',cursive;font-size:20px;letter-spacing:0;text-transform:none}
+.card{box-shadow:0 2px 0 #cbb994,0 8px 20px rgba(80,60,20,.12);background-image:repeating-linear-gradient(transparent 0 39px,#e9e2d0 39px 40px)}.addbar{background:#e8d9bf}
+.grp h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin:14px 0 2px}
+.it{flex:1;min-width:0;overflow-wrap:anywhere}.addbar{position:sticky;top:0;background:var(--soft);padding:10px 0;z-index:2}
+.tile small{color:inherit;opacity:.8}
+</style>
 </head>
-<body style="--acc:#b8641c">
+<body>
 <header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#casa">Casa y cocina</a></div></header>
 <main class="wrap">
 <nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#casa">Casa y cocina</a> › Lista de la compra</nav>
@@ -31,7 +40,7 @@
 <div class="cols"><section class="card"><div id="ls"></div><div class="row" style="margin-top:14px"><button class="btn" id="sh" type="button">Compartir lista</button><button class="btn ghost" id="cl" type="button">Quitar lo comprado</button></div></section>
 <section class="card"><h2>Lo de siempre</h2><p class="muted" style="font-size:14px;margin:4px 0 10px">Lo que más compras. Toca para añadirlo.</p><div class="chips" id="fq"></div></section></div>
 <div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
-<section class="more"><h2>Más de casa y cocina</h2><div class="tiles"><a class="tile" href="../ajustar-recetas/"><span aria-hidden="true">🍳</span><div><b>Ajustar recetas</b><small>Recalcula ingredientes para más o menos raciones.</small></div></a><a class="tile" href="../planta-perfecta/"><span aria-hidden="true">🌿</span><div><b>Planta Perfecta</b><small>Test: la planta de interior ideal para tu casa.</small></div></a></div></section>
+<section class="more"><h2>Más de casa y cocina</h2><div class="tiles"><a class="tile" href="../ajustar-recetas/" style="background:#fbeeee;color:#b3261e;border-color:#fbeeee"><span aria-hidden="true">🍳</span><div><b>Ajustar recetas</b><small>Recalcula ingredientes para más o menos raciones.</small></div></a><a class="tile" href="../planta-perfecta/" style="background:#1f3d2b;color:#fff;border-color:#1f3d2b"><span aria-hidden="true">🌿</span><div><b>Planta Perfecta</b><small>Test: la planta de interior ideal para tu casa.</small></div></a></div></section>
 <section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo sabe la sección de cada producto?</summary><p>Reconoce cientos de productos habituales y los coloca en su sección (fruta, lácteos, limpieza…). Lo que no reconoce va a «Otros».</p></details><details><summary>¿Puedo añadir varios productos a la vez?</summary><p>Sí. Escríbelos separados por comas, por ejemplo: «leche, huevos, pan», y se añaden todos.</p></details><details><summary>¿Cómo la comparto con mi pareja o mi familia?</summary><p>Pulsa «Compartir lista» y envíala por WhatsApp o cualquier app. Se envía solo lo que falta por comprar, ordenado por secciones.</p></details></section>
 </main>
 <footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>

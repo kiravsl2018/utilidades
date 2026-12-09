@@ -9,7 +9,7 @@ h1="Control de gastos del mes",
 lead="Apunta cada gasto en 5 segundos. Al final de mes sabrás exactamente a dónde se fue tu dinero.",
 css=r""".bars div{display:grid;grid-template-columns:120px 1fr 80px;gap:8px;align-items:center;font-size:14px;margin:6px 0}
 .bars i{display:block;height:12px;border-radius:6px;background:var(--acc)}.bars em{font-style:normal;text-align:right;font-weight:600}
-.bud{height:14px;border-radius:9px;background:var(--bg);overflow:hidden;margin:8px 0}.bud i{display:block;height:100%;background:var(--acc)}
+.bud{height:14px;border-radius:9px;background:var(--soft);overflow:hidden;margin:8px 0}.bud i{display:block;height:100%;background:var(--acc)}
 .exp{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.exp span{flex:1;min-width:0;overflow-wrap:anywhere}.exp b{white-space:nowrap}
 .mnav{display:flex;align-items:center;gap:8px}.mnav h2{min-width:170px;text-align:center}
 @media(max-width:500px){.bars div{grid-template-columns:90px 1fr 70px}}""",
@@ -53,10 +53,10 @@ title="Dividir gastos entre amigos: quién debe a quién | Calculadora gratis",
 desc="Apunta quién pagó qué en un viaje, una cena o el piso compartido y calcula al instante quién debe a quién con el menor número de pagos. Gratis y sin registro.",
 h1="Dividir gastos entre amigos",
 lead="Apunta quién pagó cada cosa. Te decimos quién debe a quién con el mínimo de transferencias.",
-css=r""".pp{display:inline-flex;align-items:center;gap:4px;background:var(--bg);border-radius:999px;padding:4px 6px 4px 12px;margin:3px}
-.pay{display:flex;align-items:center;gap:10px;padding:12px;border-radius:12px;background:color-mix(in srgb,var(--acc) 8%,#fff);margin-bottom:8px;font-size:17px}.pay b{color:var(--acc)}
+css=r""".pp{display:inline-flex;align-items:center;gap:4px;background:var(--soft);border-radius:999px;padding:4px 6px 4px 12px;margin:3px}
+.pay{display:flex;align-items:center;gap:10px;padding:12px;border-radius:12px;background:color-mix(in srgb,var(--acc) 8%,var(--card));margin-bottom:8px;font-size:17px}.pay b{color:var(--acc)}
 .exp{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.exp span{flex:1;min-width:0}
-.who{display:flex;flex-wrap:wrap;gap:6px}.who label{font-weight:500;display:flex;gap:4px;align-items:center;background:var(--bg);padding:4px 10px;border-radius:999px;margin:0}.who input{width:16px;height:16px;accent-color:var(--acc)}""",
+.who{display:flex;flex-wrap:wrap;gap:6px}.who label{font-weight:500;display:flex;gap:4px;align-items:center;background:var(--soft);padding:4px 10px;border-radius:999px;margin:0}.who input{width:16px;height:16px;accent-color:var(--acc)}""",
 body=r"""<div class="cols">
 <section class="card stack"><h2>1. ¿Quiénes sois?</h2><form class="row" id="pf"><input id="pn" placeholder="Nombre" maxlength="20" required aria-label="Nombre"><button class="btn">Añadir</button></form><div id="pl"></div>
 <h2 style="margin-top:18px">2. ¿Qué se ha pagado?</h2>

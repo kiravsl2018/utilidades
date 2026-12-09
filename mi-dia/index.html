@@ -13,17 +13,26 @@
 <meta property="og:url" content="https://kiravsl2018.github.io/utilidades/mi-dia/">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#2b59c3">
+<meta name="theme-color" content="#fdfbf4">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✅</text></svg>">
 <link rel="manifest" href="../manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;800&display=swap">
 <link rel="stylesheet" href="../assets/app.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Mi Día", "url": "https://kiravsl2018.github.io/utilidades/mi-dia/", "description": "Lista de tareas diaria gratuita y sin registro. Marca tus 3 prioridades, añade el resto y lo que no termines pasa solo al día siguiente. Se guarda en tu móvil.", "applicationCategory": "ProductivityApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Productividad y día a día", "item": "https://kiravsl2018.github.io/utilidades/#dia-a-dia"}, {"@type": "ListItem", "position": 3, "name": "Mi Día", "item": "https://kiravsl2018.github.io/utilidades/mi-dia/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Se guardan mis tareas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, en tu propio navegador. Si vuelves mañana desde el mismo móvil u ordenador, seguirán ahí. No se envían a ningún servidor."}}, {"@type": "Question", "name": "¿Qué pasa con lo que no termino?", "acceptedAnswer": {"@type": "Answer", "text": "Al día siguiente, las tareas pendientes se pasan solas a la lista de hoy y las terminadas desaparecen."}}, {"@type": "Question", "name": "¿Por qué solo 3 prioridades?", "acceptedAnswer": {"@type": "Answer", "text": "Porque con más de tres ya no son prioridades. Elegir pocas obliga a decidir qué importa de verdad y aumenta las posibilidades de hacerlas."}}]}]}</script>
-<style>.prio li{background:color-mix(in srgb,var(--acc) 7%,#fff);border-radius:12px;padding:10px 12px;border:0;margin-bottom:6px}
+<style>
+:root{--bg:#fdfbf4;--card:#fffef9;--soft:#f3efe2;--top:#fdfbf4;--ink:#1f2a44;--mute:#6b6f7d;--line:#d9d3c0;--acc:#2846a8;--bfont:Nunito,sans-serif;--hfont:Caveat,cursive;--hw:700;--r:4px;--rb:6px;}
+body{background-image:repeating-linear-gradient(transparent 0 31px,#dfe6f3 31px 32px);background-attachment:local}
+h1{font-size:clamp(44px,7vw,64px);letter-spacing:0}h2{font-size:30px;letter-spacing:0}
+.card{border-left:3px solid #e2574c;box-shadow:2px 3px 0 #e6e0cc}.top{border-bottom:2px solid #e2574c}
+.prio li{background:color-mix(in srgb,var(--acc) 7%,var(--card));border-radius:12px;padding:10px 12px;border:0;margin-bottom:6px}
 .prio .n{font-weight:800;color:var(--acc);width:20px}
-.prog{height:10px;background:var(--bg);border-radius:9px;overflow:hidden;margin:6px 0 14px}.prog i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
-.li-t{flex:1;min-width:0;overflow-wrap:anywhere}</style>
+.prog{height:10px;background:var(--soft);border-radius:9px;overflow:hidden;margin:6px 0 14px}.prog i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.li-t{flex:1;min-width:0;overflow-wrap:anywhere}
+.tile small{color:inherit;opacity:.8}
+</style>
 </head>
-<body style="--acc:#2b59c3">
+<body>
 <header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#dia-a-dia">Productividad y día a día</a></div></header>
 <main class="wrap">
 <nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#dia-a-dia">Productividad y día a día</a> › Mi Día</nav>
@@ -38,7 +47,7 @@
 </div>
 <p class="muted" id="carry" style="margin-top:12px"></p>
 <div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
-<section class="more"><h2>Más de productividad y día a día</h2><div class="tiles"><a class="tile" href="../pomodoro/"><span aria-hidden="true">🍅</span><div><b>Pomodoro</b><small>Temporizador para concentrarte por bloques.</small></div></a><a class="tile" href="../contador-palabras/"><span aria-hidden="true">🔤</span><div><b>Contador de palabras</b><small>Palabras, caracteres y límites de redes.</small></div></a><a class="tile" href="../generador-contrasenas/"><span aria-hidden="true">🔐</span><div><b>Generador de contraseñas</b><small>Contraseñas seguras y frases fáciles de recordar.</small></div></a><a class="tile" href="../calculadora-fechas/"><span aria-hidden="true">📅</span><div><b>Calculadora de fechas</b><small>Días entre fechas, laborables y cuentas atrás.</small></div></a></div></section>
+<section class="more"><h2>Más de productividad y día a día</h2><div class="tiles"><a class="tile" href="../pomodoro/" style="background:#e8443a;color:#fff;border-color:#e8443a"><span aria-hidden="true">🍅</span><div><b>Pomodoro</b><small>Temporizador para concentrarte por bloques.</small></div></a><a class="tile" href="../contador-palabras/" style="background:#f4f1ea;color:#111;border-color:#f4f1ea"><span aria-hidden="true">🔤</span><div><b>Contador de palabras</b><small>Palabras, caracteres y límites de redes.</small></div></a><a class="tile" href="../generador-contrasenas/" style="background:#0b0f0c;color:#39ff88;border-color:#0b0f0c"><span aria-hidden="true">🔐</span><div><b>Generador de contraseñas</b><small>Contraseñas seguras y frases fáciles de recordar.</small></div></a><a class="tile" href="../calculadora-fechas/" style="background:#eef3ff;color:#3b5bdb;border-color:#eef3ff"><span aria-hidden="true">📅</span><div><b>Calculadora de fechas</b><small>Días entre fechas, laborables y cuentas atrás.</small></div></a></div></section>
 <section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Se guardan mis tareas?</summary><p>Sí, en tu propio navegador. Si vuelves mañana desde el mismo móvil u ordenador, seguirán ahí. No se envían a ningún servidor.</p></details><details><summary>¿Qué pasa con lo que no termino?</summary><p>Al día siguiente, las tareas pendientes se pasan solas a la lista de hoy y las terminadas desaparecen.</p></details><details><summary>¿Por qué solo 3 prioridades?</summary><p>Porque con más de tres ya no son prioridades. Elegir pocas obliga a decidir qué importa de verdad y aumenta las posibilidades de hacerlas.</p></details></section>
 </main>
 <footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>

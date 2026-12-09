@@ -10,7 +10,7 @@ lead="Un toque al día por hábito. Ver la racha crecer es la mejor motivación 
 css=r""".hb{padding:14px 0;border-bottom:1px solid var(--line)}.hb:last-child{border:0}
 .hh{display:flex;align-items:center;gap:10px}.hh b{flex:1;font-size:17px;overflow-wrap:anywhere}.st{font-weight:800;color:var(--acc);white-space:nowrap}
 .days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}
-.day{font:inherit;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:6px 0;cursor:pointer;text-align:center;font-size:12px;color:var(--mute)}
+.day{font:inherit;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:6px 0;cursor:pointer;text-align:center;font-size:12px;color:var(--mute)}
 .day b{display:block;font-size:16px;color:var(--ink)}.day[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}.day[aria-pressed=true] b{color:#fff}
 .day.t{box-shadow:0 0 0 2px color-mix(in srgb,var(--acc) 35%,transparent)}
 .month{display:flex;gap:3px;margin-top:8px;flex-wrap:wrap}.month i{width:10px;height:10px;border-radius:3px;background:var(--line)}.month i.on{background:var(--acc)}""",
@@ -44,8 +44,8 @@ desc="Descubre a qué hora acostarte para despertar entre dos ciclos de sueño y
 h1="¿A qué hora debo acostarme?",
 lead="El sueño va en ciclos de unos 90 minutos. Despertar al final de uno, y no en mitad, ayuda a levantarse con menos pesadez.",
 css=r""".times{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
-.tm{background:var(--bg);border-radius:14px;padding:14px;text-align:center}.tm b{display:block;font-size:30px;font-variant-numeric:tabular-nums}.tm small{color:var(--mute)}
-.tm.best{background:color-mix(in srgb,var(--acc) 12%,#fff);outline:2px solid var(--acc)}""",
+.tm{background:var(--soft);border-radius:14px;padding:14px;text-align:center}.tm b{display:block;font-size:30px;font-variant-numeric:tabular-nums}.tm small{color:var(--mute)}
+.tm.best{background:color-mix(in srgb,var(--acc) 12%,var(--card));outline:2px solid var(--acc)}""",
 body=r"""<div class="cols">
 <section class="card"><h2>⏰ Me quiero despertar a las…</h2><input type="time" id="w" value="07:00" style="margin-top:10px;font-size:24px" aria-label="Hora de despertar"><p class="muted" style="margin-top:10px">Acuéstate a una de estas horas:</p><div class="times" id="wr"></div></section>
 <section class="card"><h2>🛏️ Si me acuesto…</h2><div class="row" style="margin-top:10px"><input type="time" id="b" style="font-size:24px" aria-label="Hora de acostarse"><button class="btn ghost" id="now" type="button">Ahora</button></div><p class="muted" style="margin-top:10px">Pon la alarma a una de estas horas:</p><div class="times" id="br"></div></section></div>
@@ -70,8 +70,8 @@ desc="Ejercicios de respiración guiada con animación para calmar la ansiedad, 
 h1="Respiración guiada",
 lead="Elige un ejercicio, sigue el círculo y respira con él. Dos o tres minutos bastan para notar la diferencia.",
 css=r""".stage{display:grid;place-items:center;min-height:340px;position:relative}
-.orb{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 35% 35%,color-mix(in srgb,var(--acc) 45%,#fff),var(--acc));transform:scale(1);transition-property:transform;transition-timing-function:ease-in-out;box-shadow:0 0 60px color-mix(in srgb,var(--acc) 40%,transparent)}
-.ph{position:absolute;font-size:22px;font-weight:700;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.25);text-align:center}.ph small{display:block;font-size:15px;font-weight:500}
+.orb{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 35%,color-mix(in srgb,var(--acc) 45%,var(--card)),var(--acc));transform:scale(1);transition-property:transform;transition-timing-function:ease-in-out;box-shadow:0 0 60px color-mix(in srgb,var(--acc) 40%,transparent)}
+.ph{position:absolute;font-size:19px;font-weight:700;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.25);text-align:center}.ph small{display:block;font-size:15px;font-weight:500}
 .ctl{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}""",
 body=r"""<section class="card"><div class="chips" id="pt" role="group" aria-label="Ejercicio" style="justify-content:center"></div><p class="muted" id="pd" style="text-align:center;margin-top:10px"></p>
 <div class="stage" aria-live="polite"><div class="orb" id="orb"></div><div class="ph" id="ph">Pulsa empezar</div></div>
@@ -101,7 +101,7 @@ desc="Haz la lista de la compra en segundos: se ordena sola por secciones del s�
 h1="Lista de la compra",
 lead="Escribe lo que falta y se ordena solo por secciones del súper. En la tienda, toca para tachar.",
 css=r""".grp h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin:14px 0 2px}
-.it{flex:1;min-width:0;overflow-wrap:anywhere}.addbar{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2}""",
+.it{flex:1;min-width:0;overflow-wrap:anywhere}.addbar{position:sticky;top:0;background:var(--soft);padding:10px 0;z-index:2}""",
 body=r"""<div class="addbar"><form class="row" id="f"><input id="in" placeholder="Ej.: leche, 2 kg de patatas, pan…" maxlength="60" autocomplete="off" aria-label="Producto" list="hist"><button class="btn">Añadir</button></form><datalist id="hist"></datalist></div>
 <div class="cols"><section class="card"><div id="ls"></div><div class="row" style="margin-top:14px"><button class="btn" id="sh" type="button">Compartir lista</button><button class="btn ghost" id="cl" type="button">Quitar lo comprado</button></div></section>
 <section class="card"><h2>Lo de siempre</h2><p class="muted" style="font-size:14px;margin:4px 0 10px">Lo que más compras. Toca para añadirlo.</p><div class="chips" id="fq"></div></section></div>""",
@@ -141,7 +141,7 @@ title="Ajustar recetas a más o menos personas | Calculadora de ingredientes y e
 desc="Pega los ingredientes de cualquier receta y recalcula las cantidades para el número de personas que quieras. Incluye equivalencias de tazas y cucharadas a gramos y mililitros.",
 h1="Ajustar una receta a más o menos personas",
 lead="Pega los ingredientes, di para cuántos era y para cuántos la quieres. Las cantidades se recalculan solas.",
-css=r""".out{white-space:pre-wrap;background:var(--bg);border-radius:12px;padding:14px;min-height:140px;font-size:16px;line-height:1.7}.out b{color:var(--acc)}
+css=r""".out{white-space:pre-wrap;background:var(--soft);border-radius:12px;padding:14px;min-height:140px;font-size:16px;line-height:1.7}.out b{color:var(--acc)}
 table{width:100%;border-collapse:collapse;font-size:15px}td{padding:7px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:600}""",
 body=r"""<div class="cols"><section class="card stack"><label for="tx">Ingredientes (uno por línea)</label><textarea id="tx" rows="9"></textarea>
 <div class="row"><label style="flex:1">Era para<input type="number" id="a" value="4" min="1"></label><label style="flex:1">La quiero para<input type="number" id="b" value="6" min="1"></label></div>
@@ -168,7 +168,7 @@ title="Sorteo de amigo invisible online gratis | Sin registro y con enlace secre
 desc="Organiza el amigo invisible en un minuto: añade a los participantes, evita parejas que no quieras y envía a cada uno su enlace secreto por WhatsApp. Gratis y sin registro.",
 h1="Sorteo de amigo invisible",
 lead="Añade a los participantes, haz el sorteo y envía a cada persona su enlace. Solo verá a quién le toca regalar a ella.",
-css=r""".pp{display:inline-flex;align-items:center;gap:4px;background:var(--bg);border-radius:999px;padding:4px 6px 4px 12px;margin:3px}
+css=r""".pp{display:inline-flex;align-items:center;gap:4px;background:var(--soft);border-radius:999px;padding:4px 6px 4px 12px;margin:3px}
 .lk{display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}.lk b{flex:1}
 .reveal{text-align:center;padding:40px 20px}.gift{font-size:80px;cursor:pointer;background:none;border:0;transition:transform .3s}.gift:hover{transform:scale(1.1) rotate(-5deg)}
 .who{font-size:clamp(36px,8vw,60px);font-weight:800;color:var(--acc)}""",

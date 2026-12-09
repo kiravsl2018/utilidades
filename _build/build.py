@@ -6,6 +6,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from tools_productividad import TOOLS as T1
 from tools_dinero import TOOLS as T2
 from tools_vida import TOOLS as T3
+from themes import THEMES, LEGACY_TILES
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://kiravsl2018.github.io/utilidades/"
@@ -36,9 +37,14 @@ ALL.sort(key=lambda t: ORDER.index(t["sec"]))
 e = html.escape
 
 
+def tilestyle(t):
+    bg, ink = THEMES[t["slug"]]["tile"] if t["slug"] in THEMES else LEGACY_TILES[t["slug"]]
+    return f' style="background:{bg};color:{ink};border-color:{bg}"'
+
+
 def tiles(items):
     return "".join(
-        f'<a class="tile" href="../{t["slug"]}/"><span aria-hidden="true">{t["emoji"]}</span><div><b>{e(t["name"])}</b><small>{e(t["short"])}</small></div></a>'
+        f'<a class="tile" href="../{t["slug"]}/"{tilestyle(t)}><span aria-hidden="true">{t["emoji"]}</span><div><b>{e(t["name"])}</b><small>{e(t["short"])}</small></div></a>'
         for t in items)
 
 
@@ -57,6 +63,9 @@ def page(t):
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]}]}
     siblings = [x for x in ALL if x["sec"] == t["sec"] and x["slug"] != t["slug"]]
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"])
+    th = THEMES[t["slug"]]
+    fonts = "&".join("family=" + f for f in th["fonts"])
+    color = th["tile"][0]
     icon = f"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>{t['emoji']}</text></svg>"
     return f"""<!DOCTYPE html>
 <html lang="es">
@@ -76,11 +85,18 @@ def page(t):
 <meta name="theme-color" content="{color}">
 <link rel="icon" href="{icon}">
 <link rel="manifest" href="../manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?{fonts}&display=swap">
 <link rel="stylesheet" href="../assets/app.css">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-{('<style>' + t['css'] + '</style>') if t.get('css') else ''}
+<style>
+:root{{{th["v"]}}}
+{th["css"]}
+{t.get("css", "")}
+.tile small{{color:inherit;opacity:.8}}
+</style>
 </head>
-<body style="--acc:{color}">
+<body>
 <header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>{BRAND}</a><a class="sec" href="../#{sid}">{e(sname)}</a></div></header>
 <main class="wrap">
 <nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#{sid}">{e(sname)}</a> › {e(t["name"])}</nav>
@@ -106,7 +122,7 @@ def hub():
     for sid, sname, color, sdesc in SECTIONS:
         items = [t for t in ALL if t["sec"] == sid]
         cards = "".join(
-            f'<a class="tile" href="{t["slug"]}/" data-q="{e((t["name"] + " " + t["short"]).lower())}"><span aria-hidden="true">{t["emoji"]}</span><div><b>{e(t["name"])}</b><small>{e(t["short"])}</small></div></a>'
+            f'<a class="tile" href="{t["slug"]}/"{tilestyle(t)} data-q="{e((t["name"] + " " + t["short"]).lower())}"><span aria-hidden="true">{t["emoji"]}</span><div><b>{e(t["name"])}</b><small>{e(t["short"])}</small></div></a>'
             for t in items)
         secs += f'<section class="hsec" id="{sid}" style="--acc:{color}"><div class="hh"><h2>{e(sname)}</h2><p class="muted">{e(sdesc)}</p></div><div class="tiles">{cards}</div></section>\n'
     nav = "".join(f'<a href="#{s[0]}" style="--acc:{s[2]}">{e(s[1])}</a>' for s in SECTIONS)
@@ -144,6 +160,8 @@ def hub():
 .hh{{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}}
 .hh h2{{color:var(--acc)}}
 .tile.hide{{display:none}}
+.hsec .tile small{{color:inherit;opacity:.82}}
+.hsec .tile{{transition:transform .15s}}.hsec .tile:hover{{transform:translateY(-3px)}}
 .why{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 40px}}
 @media (max-width:720px){{.why{{grid-template-columns:minmax(0,1fr)}}}}
 </style>

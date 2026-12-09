@@ -7,9 +7,9 @@ title="Lista de tareas diaria online gratis | Mi Día: organiza tu día en 1 min
 desc="Lista de tareas diaria gratuita y sin registro. Marca tus 3 prioridades, añade el resto y lo que no termines pasa solo al día siguiente. Se guarda en tu móvil.",
 h1="Mi Día: tus tareas de hoy, sin complicaciones",
 lead="Elige las 3 cosas que harían que hoy sea un buen día. Lo que no termines pasa solo a mañana.",
-css=r""".prio li{background:color-mix(in srgb,var(--acc) 7%,#fff);border-radius:12px;padding:10px 12px;border:0;margin-bottom:6px}
+css=r""".prio li{background:color-mix(in srgb,var(--acc) 7%,var(--card));border-radius:12px;padding:10px 12px;border:0;margin-bottom:6px}
 .prio .n{font-weight:800;color:var(--acc);width:20px}
-.prog{height:10px;background:var(--bg);border-radius:9px;overflow:hidden;margin:6px 0 14px}.prog i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.prog{height:10px;background:var(--soft);border-radius:9px;overflow:hidden;margin:6px 0 14px}.prog i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
 .li-t{flex:1;min-width:0;overflow-wrap:anywhere}""",
 body=r"""<div class="cols">
 <section class="card"><h2>⭐ Las 3 importantes</h2><p class="muted" style="font-size:14px;margin:4px 0 10px">Si solo haces esto, el día habrá merecido la pena.</p><ul class="list prio" id="pl"></ul>
@@ -50,7 +50,7 @@ lead="Trabaja 25 minutos sin distracciones, descansa 5. Cada 4 bloques, un desca
 css=r""".timer{text-align:center;padding:30px 20px}
 .clock{font-size:clamp(72px,18vw,140px);font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1}
 .mode{display:flex;justify-content:center;gap:6px;margin-bottom:20px}
-.ring{height:8px;background:var(--bg);border-radius:9px;overflow:hidden;margin:20px auto;max-width:420px}.ring i{display:block;height:100%;background:var(--acc);width:0}
+.ring{height:8px;background:var(--soft);border-radius:9px;overflow:hidden;margin:20px auto;max-width:420px}.ring i{display:block;height:100%;background:var(--acc);width:0}
 .ctl{display:flex;justify-content:center;gap:10px}.ctl .btn{min-width:130px;font-size:18px}
 .dots{font-size:22px;letter-spacing:4px;margin-top:16px}""",
 body=r"""<section class="card timer" aria-live="polite">
@@ -90,7 +90,7 @@ desc="Cuenta palabras, caracteres con y sin espacios, frases y párrafos al inst
 h1="Contador de palabras y caracteres",
 lead="Pega o escribe tu texto. Todo se cuenta al momento, también el tiempo de lectura y si cabe en cada red social.",
 css=r""".lim{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin-top:14px}
-.lim div{background:var(--bg);border-radius:10px;padding:8px 10px;font-size:14px}.lim b{float:right}.lim .over b{color:#c0392b}
+.lim div{background:var(--soft);border-radius:10px;padding:8px 10px;font-size:14px}.lim b{float:right}.lim .over b{color:#c0392b}
 .lim i{display:block;height:4px;border-radius:4px;background:var(--line);margin-top:6px;overflow:hidden}.lim i s{display:block;height:100%;background:var(--acc)}.lim .over i s{background:#c0392b}""",
 body=r"""<section class="card"><label for="tx">Tu texto</label><textarea id="tx" rows="9" placeholder="Escribe o pega aquí tu texto…"></textarea>
 <div class="row" style="margin-top:10px"><button class="btn ghost sm" data-c="up" type="button">MAYÚSCULAS</button><button class="btn ghost sm" data-c="low" type="button">minúsculas</button><button class="btn ghost sm" data-c="cap" type="button">Tipo Título</button><button class="btn ghost sm" data-c="sen" type="button">Tipo oración</button><button class="btn ghost sm" data-c="sp" type="button">Quitar espacios dobles</button><button class="btn ghost sm" id="cp" type="button">Copiar</button><button class="btn ghost sm" id="cl" type="button">Borrar</button></div></section>
@@ -118,8 +118,8 @@ title="Generador de contraseñas seguras online gratis | Aleatorias y fáciles d
 desc="Crea contraseñas seguras al instante con el generador criptográfico de tu navegador. Elige longitud y símbolos o genera una frase de contraseña fácil de recordar. Nada se envía a internet.",
 h1="Generador de contraseñas seguras",
 lead="Se generan en tu dispositivo con el generador criptográfico del navegador. Nunca viajan por internet.",
-css=r""".pw{font-family:ui-monospace,Consolas,monospace;font-size:clamp(20px,4vw,28px);background:var(--bg);border-radius:12px;padding:16px;overflow-wrap:anywhere;min-height:64px}
-.meter{height:8px;border-radius:9px;background:var(--bg);overflow:hidden;margin:10px 0 4px}.meter i{display:block;height:100%;width:0;transition:width .3s}
+css=r""".pw{font-family:ui-monospace,Consolas,monospace;font-size:clamp(20px,4vw,28px);background:var(--soft);border-radius:12px;padding:16px;overflow-wrap:anywhere;min-height:64px}
+.meter{height:8px;border-radius:9px;background:var(--soft);overflow:hidden;margin:10px 0 4px}.meter i{display:block;height:100%;width:0;transition:width .3s}
 .opt{display:flex;align-items:center;gap:8px;font-weight:500}.opt input{width:20px;height:20px;accent-color:var(--acc)}
 input[type=range]{padding:0;border:0;accent-color:var(--acc)}""",
 body=r"""<section class="card"><div class="chips" role="group" aria-label="Tipo"><button class="chip" data-t="r" aria-pressed="true">Aleatoria</button><button class="chip" data-t="f" aria-pressed="false">Frase fácil de recordar</button></div>

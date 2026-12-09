@@ -13,16 +13,24 @@
 <meta property="og:url" content="https://kiravsl2018.github.io/utilidades/calculadora-sueno/">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#c2417a">
+<meta name="theme-color" content="#1e1b4b">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>😴</text></svg>">
 <link rel="manifest" href="../manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap">
 <link rel="stylesheet" href="../assets/app.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculadora de sueño", "url": "https://kiravsl2018.github.io/utilidades/calculadora-sueno/", "description": "Descubre a qué hora acostarte para despertar entre dos ciclos de sueño y levantarte descansado, o a qué hora poner la alarma si te vas a dormir ahora.", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Utilidades", "item": "https://kiravsl2018.github.io/utilidades/"}, {"@type": "ListItem", "position": 2, "name": "Salud y bienestar", "item": "https://kiravsl2018.github.io/utilidades/#salud"}, {"@type": "ListItem", "position": 3, "name": "Calculadora de sueño", "item": "https://kiravsl2018.github.io/utilidades/calculadora-sueno/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto dura un ciclo de sueño?", "acceptedAnswer": {"@type": "Answer", "text": "Entre 80 y 120 minutos según la persona y la noche; 90 minutos es la media que se usa como referencia. Cada ciclo pasa por sueño ligero, profundo y REM."}}, {"@type": "Question", "name": "¿Cuántas horas debe dormir un adulto?", "acceptedAnswer": {"@type": "Answer", "text": "La American Academy of Sleep Medicine recomienda 7 horas o más a los adultos. Por eso destacamos las opciones de 5 y 6 ciclos (7,5 y 9 horas)."}}, {"@type": "Question", "name": "¿Es una recomendación médica?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es una guía orientativa. Si te cuesta dormir o te despiertas cansado a menudo, consulta con un profesional sanitario."}}]}]}</script>
-<style>.times{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
-.tm{background:var(--bg);border-radius:14px;padding:14px;text-align:center}.tm b{display:block;font-size:30px;font-variant-numeric:tabular-nums}.tm small{color:var(--mute)}
-.tm.best{background:color-mix(in srgb,var(--acc) 12%,#fff);outline:2px solid var(--acc)}</style>
+<style>
+:root{--bg:#0f0c29;--card:rgba(255,255,255,.06);--soft:rgba(255,255,255,.07);--field:rgba(255,255,255,.08);--top:transparent;--ink:#e8e9ff;--mute:#a5a8d6;--line:rgba(255,255,255,.14);--acc:#a5b4fc;--acc-ink:#1e1b4b;--bfont:Quicksand,sans-serif;--r:22px;--scheme:dark;}
+body{background:radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 70%,#fff,transparent),radial-gradient(1px 1px at 85% 60%,#fff,transparent),radial-gradient(1px 1px at 10% 85%,#fff,transparent),radial-gradient(1.2px 1.2px at 55% 45%,#fff,transparent),linear-gradient(180deg,#0f0c29,#302b63 60%,#24243e);background-size:400px 400px,500px 500px,450px 450px,380px 380px,520px 520px,600px 600px,100% 100%;background-color:#24243e}
+h1::after{content:' 🌙'}.card{backdrop-filter:blur(8px)}
+.times{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.tm{background:var(--soft);border-radius:14px;padding:14px;text-align:center}.tm b{display:block;font-size:30px;font-variant-numeric:tabular-nums}.tm small{color:var(--mute)}
+.tm.best{background:color-mix(in srgb,var(--acc) 12%,var(--card));outline:2px solid var(--acc)}
+.tile small{color:inherit;opacity:.8}
+</style>
 </head>
-<body style="--acc:#c2417a">
+<body>
 <header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#salud">Salud y bienestar</a></div></header>
 <main class="wrap">
 <nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#salud">Salud y bienestar</a> › Calculadora de sueño</nav>
@@ -33,7 +41,7 @@
 <section class="card"><h2>🛏️ Si me acuesto…</h2><div class="row" style="margin-top:10px"><input type="time" id="b" style="font-size:24px" aria-label="Hora de acostarse"><button class="btn ghost" id="now" type="button">Ahora</button></div><p class="muted" style="margin-top:10px">Pon la alarma a una de estas horas:</p><div class="times" id="br"></div></section></div>
 <p class="muted" style="margin-top:12px">Incluye unos <label style="display:inline;font-weight:400"><input type="number" id="f" value="15" min="0" max="60" style="width:70px;padding:4px 8px"> minutos</label> en quedarte dormido. Las opciones destacadas son las recomendadas para un adulto (7,5 o 9 horas).</p>
 <div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
-<section class="more"><h2>Más de salud y bienestar</h2><div class="tiles"><a class="tile" href="../habitos/"><span aria-hidden="true">🔥</span><div><b>Rachas de hábitos</b><small>Marca tus hábitos cada día y no rompas la racha.</small></div></a><a class="tile" href="../respira/"><span aria-hidden="true">🫁</span><div><b>Respira</b><small>Respiración guiada para calmarte en 2 minutos.</small></div></a></div></section>
+<section class="more"><h2>Más de salud y bienestar</h2><div class="tiles"><a class="tile" href="../habitos/" style="background:#ff7a45;color:#fff;border-color:#ff7a45"><span aria-hidden="true">🔥</span><div><b>Rachas de hábitos</b><small>Marca tus hábitos cada día y no rompas la racha.</small></div></a><a class="tile" href="../respira/" style="background:#d9f2ee;color:#1f7a6e;border-color:#d9f2ee"><span aria-hidden="true">🫁</span><div><b>Respira</b><small>Respiración guiada para calmarte en 2 minutos.</small></div></a></div></section>
 <section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cuánto dura un ciclo de sueño?</summary><p>Entre 80 y 120 minutos según la persona y la noche; 90 minutos es la media que se usa como referencia. Cada ciclo pasa por sueño ligero, profundo y REM.</p></details><details><summary>¿Cuántas horas debe dormir un adulto?</summary><p>La American Academy of Sleep Medicine recomienda 7 horas o más a los adultos. Por eso destacamos las opciones de 5 y 6 ciclos (7,5 y 9 horas).</p></details><details><summary>¿Es una recomendación médica?</summary><p>No. Es una guía orientativa. Si te cuesta dormir o te despiertas cansado a menudo, consulta con un profesional sanitario.</p></details></section>
 </main>
 <footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
