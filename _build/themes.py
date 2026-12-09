@@ -35,7 +35,7 @@ h1::before{content:'> ';color:var(--acc)}.card{border-color:#1f3a29;box-shadow:0
 # Calendario de pared
 "calculadora-fechas": dict(fonts=["Manrope:wght@400;600;800"], tile=("#eef3ff", "#3b5bdb"),
  v="--bg:#eef3ff;--card:#fff;--soft:#f3f6ff;--top:#3b5bdb;--ink:#1b2340;--mute:#5d6685;--line:#d7def5;--acc:#3b5bdb;--bfont:Manrope,sans-serif;--r:18px;",
- css=""".top .brand,.top .sec{color:#fff}.top .brand i{background:#fff;color:#3b5bdb}.top .sec{background:rgba(255,255,255,.18)}
+ css=""".top .lg,.top .sec{color:#fff}.top .lg i{background:#fff;color:#3b5bdb}.top .sec{background:rgba(255,255,255,.18)}
 .card{border-top:10px solid #e8590c;box-shadow:0 10px 30px rgba(59,91,219,.10)}.crumbs,.crumbs a{color:#5d6685}"""),
 
 # Fintech oscura
@@ -58,15 +58,14 @@ input,select,textarea,.chip{border:2px solid #111}.pay{border:2px solid #111}"""
 
 # Banca clásica: marfil, verde y oro
 "calculadora-prestamo": dict(fonts=["Playfair+Display:wght@600;800", "Source+Sans+3:wght@400;600;700"], tile=("#0e3b2e", "#d8b764"),
- v="--bg:#f8f5ee;--card:#fff;--soft:#f3efe4;--top:#0e3b2e;--ink:#1d2b25;--mute:#6b6a5e;--line:#e3dccb;--acc:#0e3b2e;--bfont:'Source Sans 3',sans-serif;--hfont:'Playfair Display',serif;--r:6px;--rb:4px;",
- css=""".top .brand,.top .sec{color:#f1e3b8}.top .brand i{background:#d8b764;color:#0e3b2e}.top .sec{background:rgba(216,183,100,.15)}
+ v="--bg:#f8f5ee;--card:#fff;--soft:#f3efe4;--top:#0e3b2e;--ink:#1d2b25;--mute:#6b6a5e;--line:#e3dccb;--acc:#0e3b2e;--mast-ink:#f1e3b8;--bfont:'Source Sans 3',sans-serif;--hfont:'Playfair Display',serif;--r:6px;--rb:4px;",
+ css=""".top .lg,.top .sec{color:#f1e3b8}.top .lg i{background:#d8b764;color:#0e3b2e}.top .sec{background:rgba(216,183,100,.15)}
 .card{border-top:3px solid #b08d3c}.big{color:#0e3b2e}footer{color:#d9d2bc}footer a{color:#d9d2bc}"""),
 
 # Degradado cálido, tarjetas muy redondas
 "habitos": dict(fonts=["Poppins:wght@400;600;800"], tile=("#ff7a45", "#fff"),
  v="--bg:#fff1e8;--card:#fff;--soft:#fff3ec;--top:transparent;--ink:#2b1d1a;--mute:#7a6560;--line:#f6dcd0;--acc:#ff5e3a;--bfont:Poppins,sans-serif;--r:28px;--rb:16px;--bw:0px;--shadow:0 14px 40px rgba(255,94,58,.15);",
- css="""body{background:linear-gradient(160deg,#ffb48a 0%,#ff8fa3 38%,#fff1e8 38.1%)}.top .brand,.top .sec,.crumbs,.crumbs a,h1,.lead{color:#fff}
-.lead{opacity:.95}.top .sec{background:rgba(255,255,255,.25)}.top .brand i{background:#fff;color:#ff5e3a}"""),
+ css="""body{--band:linear-gradient(135deg,#ffb48a,#ff8fa3);--band-ink:#fff}"""),
 
 # Cielo nocturno con estrellas
 "calculadora-sueno": dict(fonts=["Quicksand:wght@500;700"], tile=("#1e1b4b", "#c7d2fe"),
@@ -95,9 +94,9 @@ h1{font-size:clamp(40px,6vw,56px);letter-spacing:0}h2{font-size:28px;letter-spac
 
 # Navidad: rojo intenso con nieve
 "amigo-invisible": dict(fonts=["Berkshire+Swash", "Mulish:wght@400;700;800"], tile=("#8b1e2d", "#ffe7a8"),
- v="--bg:#8b1e2d;--card:#fffaf2;--soft:#f6ecdf;--top:#6d1422;--ink:#2a1a14;--mute:#76645a;--line:#eadbc8;--acc:#1b6b45;--bfont:Mulish,sans-serif;--hfont:'Berkshire Swash',cursive;--hw:400;--r:18px;",
+ v="--bg:#8b1e2d;--card:#fffaf2;--soft:#f6ecdf;--top:#6d1422;--ink:#2a1a14;--mute:#76645a;--line:#eadbc8;--acc:#1b6b45;--band:transparent;--band-ink:#fff3dc;--bfont:Mulish,sans-serif;--hfont:'Berkshire Swash',cursive;--hw:400;--r:18px;",
  css="""body{background-image:radial-gradient(#ffffff55 1.5px,transparent 2px),radial-gradient(#ffffff33 1px,transparent 1.5px);background-size:46px 46px,23px 23px;background-position:0 0,11px 17px}
-.top .brand,.top .sec,.crumbs,.crumbs a,h1,.lead,.more h2,.faq h2,.faq summary,footer,footer a{color:#fff3dc}.faq details p{color:#f2d7c4}details{border-color:rgba(255,255,255,.2)}
+.top .lg,.top .sec,.crumbs,.crumbs a,h1,.lead,.more h2,.faq h2,.faq summary,footer,footer a{color:#fff3dc}.faq details p{color:#f2d7c4}details{border-color:rgba(255,255,255,.2)}
 .top .sec{background:rgba(255,255,255,.12)}.tile{background:#fffaf2}h1{font-size:clamp(38px,6vw,58px);letter-spacing:0}.card h2{font-family:Mulish,sans-serif;font-weight:800}
 .ad{color:#fff3dc;border-color:rgba(255,255,255,.3)}.who{font-family:'Berkshire Swash',cursive;color:#b3261e}"""),
 

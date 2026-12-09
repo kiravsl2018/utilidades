@@ -30,16 +30,12 @@
 .ring{height:8px;background:var(--soft);border-radius:9px;overflow:hidden;margin:20px auto;max-width:420px}.ring i{display:block;height:100%;background:var(--acc);width:0}
 .ctl{display:flex;justify-content:center;gap:10px}.ctl .btn{min-width:130px;font-size:18px}
 .dots{font-size:22px;letter-spacing:4px;margin-top:16px}
-.tile small{color:inherit;opacity:.8}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>Utilidades</a><a class="sec" href="../#dia-a-dia">Productividad y día a día</a></div></header>
-<main class="wrap">
-<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#dia-a-dia">Productividad y día a día</a> › Pomodoro</nav>
-<h1>Temporizador Pomodoro</h1>
-<p class="lead">Trabaja 25 minutos sin distracciones, descansa 5. Cada 4 bloques, un descanso largo. Así de simple.</p>
-<section class="card timer" aria-live="polite">
+<div class="L-center">
+<div class="c-bar"><a class="home" href="../">← Todas las herramientas</a><a class="lg" href="./"><span aria-hidden="true">🍅</span>Pomodoro</a><span></span></div>
+<main class="c-main"><div class="c-hero"><h1>Temporizador Pomodoro</h1><p class="lead">Trabaja 25 minutos sin distracciones, descansa 5. Cada 4 bloques, un descanso largo. Así de simple.</p></div><section class="card timer" aria-live="polite">
 <div class="mode chips" role="group" aria-label="Modo"><button class="chip" data-m="w">Concentración</button><button class="chip" data-m="s">Descanso</button><button class="chip" data-m="l">Descanso largo</button></div>
 <div class="clock" id="clk">25:00</div>
 <div class="ring" aria-hidden="true"><i id="rg"></i></div>
@@ -47,12 +43,9 @@
 <div class="dots" id="dots" aria-label="Sesiones de hoy"></div><p class="muted" id="cnt"></p>
 </section>
 <details class="card" style="margin-top:14px"><summary>⚙️ Ajustar tiempos</summary><div class="stats" style="margin-top:12px">
-<label>Concentración (min)<input type="number" id="cw" min="1" max="120"></label><label>Descanso (min)<input type="number" id="cs" min="1" max="60"></label><label>Descanso largo (min)<input type="number" id="cl" min="1" max="60"></label></div></details>
-<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
-<section class="more"><h2>Más de productividad y día a día</h2><div class="tiles"><a class="tile" href="../mi-dia/" style="background:#fdfbf4;color:#2846a8;border-color:#fdfbf4"><span aria-hidden="true">✅</span><div><b>Mi Día</b><small>Lista de tareas diaria con tus 3 prioridades.</small></div></a><a class="tile" href="../contador-palabras/" style="background:#f4f1ea;color:#111;border-color:#f4f1ea"><span aria-hidden="true">🔤</span><div><b>Contador de palabras</b><small>Palabras, caracteres y límites de redes.</small></div></a><a class="tile" href="../generador-contrasenas/" style="background:#0b0f0c;color:#39ff88;border-color:#0b0f0c"><span aria-hidden="true">🔐</span><div><b>Generador de contraseñas</b><small>Contraseñas seguras y frases fáciles de recordar.</small></div></a><a class="tile" href="../calculadora-fechas/" style="background:#eef3ff;color:#3b5bdb;border-color:#eef3ff"><span aria-hidden="true">📅</span><div><b>Calculadora de fechas</b><small>Días entre fechas, laborables y cuentas atrás.</small></div></a></div></section>
-<section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Qué es la técnica Pomodoro?</summary><p>Un método de gestión del tiempo creado por Francesco Cirillo: trabajas en bloques de 25 minutos sin interrupciones, seguidos de 5 minutos de descanso. Cada cuatro bloques haces un descanso más largo, de 15 a 30 minutos.</p></details><details><summary>¿Suena si cambio de pestaña?</summary><p>Sí. El temporizador sigue contando aunque estés en otra pestaña y te avisa con un sonido y, si lo permites, con una notificación.</p></details><details><summary>¿Puedo cambiar los 25 minutos?</summary><p>Sí, en «Ajustar tiempos». Mucha gente prefiere bloques de 50 minutos con 10 de descanso para tareas que piden más concentración.</p></details></section>
-</main>
-<footer><div class="wrap"><span>© 2026 Utilidades · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+<label>Concentración (min)<input type="number" id="cw" min="1" max="120"></label><label>Descanso (min)<input type="number" id="cs" min="1" max="60"></label><label>Descanso largo (min)<input type="number" id="cl" min="1" max="60"></label></div></details></main>
+<div class="c-after"><div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div><section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Qué es la técnica Pomodoro?</summary><p>Un método de gestión del tiempo creado por Francesco Cirillo: trabajas en bloques de 25 minutos sin interrupciones, seguidos de 5 minutos de descanso. Cada cuatro bloques haces un descanso más largo, de 15 a 30 minutos.</p></details><details><summary>¿Suena si cambio de pestaña?</summary><p>Sí. El temporizador sigue contando aunque estés en otra pestaña y te avisa con un sonido y, si lo permites, con una notificación.</p></details><details><summary>¿Puedo cambiar los 25 minutos?</summary><p>Sí, en «Ajustar tiempos». Mucha gente prefiere bloques de 50 minutos con 10 de descanso para tareas que piden más concentración.</p></details></section><section class="more"><h2>Más de productividad y día a día</h2><div class="tiles"><a class="tile" href="../mi-dia/"><span aria-hidden="true">✅</span><div><b>Mi Día</b><small>Lista de tareas diaria con tus 3 prioridades.</small></div></a><a class="tile" href="../contador-palabras/"><span aria-hidden="true">🔤</span><div><b>Contador de palabras</b><small>Palabras, caracteres y límites de redes.</small></div></a><a class="tile" href="../generador-contrasenas/"><span aria-hidden="true">🔐</span><div><b>Generador de contraseñas</b><small>Contraseñas seguras y frases fáciles de recordar.</small></div></a><a class="tile" href="../calculadora-fechas/"><span aria-hidden="true">📅</span><div><b>Calculadora de fechas</b><small>Días entre fechas, laborables y cuentas atrás.</small></div></a></div></section></div>
+<footer class="c-foot">Pomodoro · Gratis, sin registro. Tus datos se quedan en tu dispositivo. · <a href="../">Más herramientas</a></footer></div>
 <script src="../assets/app.js"></script>
 <script>
 let cfg=store.get('pomo_cfg',{w:25,s:5,l:15}),st=store.get('pomo_day',{date:today(),n:0});if(st.date!==today())st={date:today(),n:0};

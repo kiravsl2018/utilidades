@@ -6,7 +6,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from tools_productividad import TOOLS as T1
 from tools_dinero import TOOLS as T2
 from tools_vida import TOOLS as T3
-from themes import THEMES, LEGACY_TILES
+from themes import THEMES
+from layouts import render
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://kiravsl2018.github.io/utilidades/"
@@ -37,14 +38,9 @@ ALL.sort(key=lambda t: ORDER.index(t["sec"]))
 e = html.escape
 
 
-def tilestyle(t):
-    bg, ink = THEMES[t["slug"]]["tile"] if t["slug"] in THEMES else LEGACY_TILES[t["slug"]]
-    return f' style="background:{bg};color:{ink};border-color:{bg}"'
-
-
 def tiles(items):
     return "".join(
-        f'<a class="tile" href="../{t["slug"]}/"{tilestyle(t)}><span aria-hidden="true">{t["emoji"]}</span><div><b>{e(t["name"])}</b><small>{e(t["short"])}</small></div></a>'
+        f'<a class="tile" href="../{t["slug"]}/"><span aria-hidden="true">{t["emoji"]}</span><div><b>{e(t["name"])}</b><small>{e(t["short"])}</small></div></a>'
         for t in items)
 
 
@@ -93,21 +89,10 @@ def page(t):
 :root{{{th["v"]}}}
 {th["css"]}
 {t.get("css", "")}
-.tile small{{color:inherit;opacity:.8}}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="../"><i>U</i>{BRAND}</a><a class="sec" href="../#{sid}">{e(sname)}</a></div></header>
-<main class="wrap">
-<nav class="crumbs" aria-label="Migas de pan"><a href="../">Inicio</a> › <a href="../#{sid}">{e(sname)}</a> › {e(t["name"])}</nav>
-<h1>{t["h1"]}</h1>
-<p class="lead">{t["lead"]}</p>
-{t["body"]}
-<div class="ad" role="complementary" aria-label="Publicidad">Espacio publicitario</div>
-<section class="more"><h2>Más de {e(sname.lower())}</h2><div class="tiles">{tiles(siblings)}</div></section>
-<section class="faq"><h2>Preguntas frecuentes</h2>{faq}</section>
-</main>
-<footer><div class="wrap"><span>© 2026 {BRAND} · Gratis, sin registro. Tus datos se quedan en tu dispositivo.</span><span><a href="../">Todas las herramientas</a> · Algunos enlaces pueden ser de afiliado</span></div></footer>
+{render(t, sid, sname, siblings, faq, tiles(siblings))}
 <script src="../assets/app.js"></script>
 <script>
 {t["js"]}
@@ -122,7 +107,7 @@ def hub():
     for sid, sname, color, sdesc in SECTIONS:
         items = [t for t in ALL if t["sec"] == sid]
         cards = "".join(
-            f'<a class="tile" href="{t["slug"]}/"{tilestyle(t)} data-q="{e((t["name"] + " " + t["short"]).lower())}"><span aria-hidden="true">{t["emoji"]}</span><div><b>{e(t["name"])}</b><small>{e(t["short"])}</small></div></a>'
+            f'<a class="tile" href="{t["slug"]}/" data-q="{e((t["name"] + " " + t["short"]).lower())}"><span aria-hidden="true">{t["emoji"]}</span><div><b>{e(t["name"])}</b><small>{e(t["short"])}</small></div></a>'
             for t in items)
         secs += f'<section class="hsec" id="{sid}" style="--acc:{color}"><div class="hh"><h2>{e(sname)}</h2><p class="muted">{e(sdesc)}</p></div><div class="tiles">{cards}</div></section>\n'
     nav = "".join(f'<a href="#{s[0]}" style="--acc:{s[2]}">{e(s[1])}</a>' for s in SECTIONS)
@@ -160,8 +145,6 @@ def hub():
 .hh{{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}}
 .hh h2{{color:var(--acc)}}
 .tile.hide{{display:none}}
-.hsec .tile small{{color:inherit;opacity:.82}}
-.hsec .tile{{transition:transform .15s}}.hsec .tile:hover{{transform:translateY(-3px)}}
 .why{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 40px}}
 @media (max-width:720px){{.why{{grid-template-columns:minmax(0,1fr)}}}}
 </style>
